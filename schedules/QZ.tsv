@@ -1,0 +1,147 @@
+number	element	level	content
+QZ	schedule		Pathology
+QZ 1-39	range		Reference Works. General Works
+QZ 1	caption	1	Organizations. Societies (General or not elsewhere classified)
+QZ 1	cutter		(Cutter from name of organization or society)
+QZ 1	table_g		Table G
+QZ 1	usage		Monographs and Serials
+QZ 1	note1		Includes membership lists issued serially or separately. Classify directories in QZ 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see QZ 23-24.
+QZ 4	caption	1	General works
+QZ 4	note1		Classify works on both the specialty and pathologic processes here. Classify works on the specialty only in QZ 21. Classify works on pathologic processes only in QZ 140. Classify material on comparative pathology in QZ 33.
+QZ 5-7	subheading	1	Collected works (General)
+QZ 5	caption	2	By several authors
+QZ 7	caption	2	By individual authors
+QZ 9	caption	1	Addresses. Essays. Lectures (General)
+QZ 11	caption	1	History
+QZ 11	table_g		Table G
+QZ 11.1	caption	2	General coverage
+QZ 11.1	table_g		Not Table G
+QZ 11.5	caption	1	Paleopathology
+QZ 13	caption	1	Dictionaries. Encyclopedias
+QZ 13	usage		Monographs and Serials
+QZ 15	caption	1	Classification. Terminology
+QZ 15	usage		Monographs and Serials
+QZ 16	caption	1	Tables. Statistics. Surveys
+QZ 16	table_g		Table G
+QZ 16	usage		Monographs and Serials
+QZ 16.1	caption	2	General coverage
+QZ 16.1	table_g		Not Table G
+QZ 16.1	usage		Monographs and Serials
+QZ 17	caption	1	Atlases. Pictorial works
+QZ 17	note1		Classify here atlases on tissue pathology in disease.
+QZ 18	caption	1	Education
+QZ 18	note1		Classify here works about education.
+QZ 18.2	caption	1	Educational materials
+QZ 18.2	usage		Monographs and Serials
+QZ 18.2	note1		Classify here educational materials, e.g., outlines, questions and answers, programmed instruction, computer-assisted instruction, etc., regardless of format. Classify textbooks, regardless of format, by subject.
+QZ 19	caption	1	Schools, departments, and faculties of pathology
+QZ 19	table_g		Table G
+QZ 19	usage		Monographs and Serials
+QZ 19	note1		Include here works on schools of clinical pathology; also include here works on the history of schools of pathology. Classify courses of study, catalogs, etc., in W 19.5.
+QZ 19.1	caption	2	General coverage
+QZ 19.1	table_g		Not Table G
+QZ 19.1	usage		Monographs and Serials
+QZ 20.5	caption	1	Research (General)
+QZ 20.5	note1		Classify material on cancer research in QZ 206.
+QZ 21	caption	1	Pathology and oncology as professions. Ethics. Peer review
+QZ 22	caption	1	Directories
+QZ 22	table_g		Table G
+QZ 22	usage		Monographs and Serials
+QZ 22.1	caption	2	General coverage
+QZ 22.1	table_g		Not Table G
+QZ 22.1	usage		Monographs and Serials
+QZ 23-24	subheading	1	Laboratories, academies, institutes, etc. Cancer hospitals
+QZ 23	caption	2	Collective
+QZ 24	caption	2	Individual
+QZ 24	cutter		(Cutter from name of institution)
+QZ 25	caption	1	Laboratory manuals. Technique
+QZ 26	caption	1	Equipment and supplies
+QZ 26	usage		Monographs and Serials
+QZ 26	note1		Classify catalogs here.
+QZ 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+QZ 26.5	note1		Classify works on use for special subjects by subject.
+QZ 27-28	subheading	1	Museums, exhibitions, etc.
+QZ 27	caption	2	Collective
+QZ 28	caption	2	Individual
+QZ 28	cutter		(Cutter from name of institution)
+QZ 28	table_g		Table G
+QZ 32	caption	1	Laws
+QZ 32	table_g		Table G
+QZ 32	usage		Monographs and Serials
+QZ 32.1	caption	2	General coverage
+QZ 32.1	table_g		Not Table G
+QZ 32.1	usage		Monographs and Serials
+QZ 32.3	caption	2	Discussion of law
+QZ 32.3	table_g		Table G
+QZ 32.3	usage		Monographs and Serials
+QZ 32.4	caption	3	General coverage
+QZ 32.4	table_g		Not Table G
+QZ 32.4	usage		Monographs and Serials
+QZ 33	caption	1	Comparative pathology
+QZ 35	caption	1	Postmortem examination
+QZ 35	note1		Classify works on examination of dead bodies for medicolegal purposes in W 800-867.
+QZ 39	caption	1	Handbooks. Resource guides
+QZ 39	usage		Monographs and Serials
+QZ 40-105	range		Pathogenesis. Etiology
+QZ 40	caption	1	Pathogenesis. Etiology
+QZ 40	note1		Classify here works on causative factors and development. Classify works on diagnosis, therapy, etc., of the resultant disease with the disease or system.
+QZ 42	caption	2	Iatrogenic disease (General). Medication errors
+QZ 45	caption	2	[This number not used]
+QZ 50	caption	2	Genetic causes of disease
+QZ 50	note1		Classify works on pathologic genetic processes in QU 477. Classify genetic causes of neoplasms in QZ 210.
+QZ 52	caption	3	Genetic services
+QZ 53	caption	2	Age factors. Sex factors
+QZ 53	note1		Classify works on age factors or sex factors relating to a particular disease, with the disease.
+QZ 55	caption	2	Trauma (Physical)
+QZ 57	caption	2	[This number not used]
+QZ 59	caption	2	Chemical agents (General)
+QZ 59	note1		Classify works on specific chemical agents in QV.
+QZ 65	caption	2	Bacteria. Fungi. Viruses (General)
+QZ 65	note1		Classify works on specific organisms in QW.
+QZ 85	caption	2	Animal parasites
+QZ 105	caption	2	Diet
+QZ 109	caption	3	[This number not used]
+QZ 109	note1		Classify works on vitamin deficiencies as a cause of disease in QZ 105.
+QZ 140-180	range		Pathologic Processes
+QZ 140	caption	1	Pathologic processes (General)
+QZ 150	caption	2	Inflammation
+QZ 160	caption	2	Physiological stress
+QZ 170	caption	2	Circulatory disorders
+QZ 180	caption	2	Degenerative processes
+QZ 190	caption	2	[This number not used]
+QZ 200-380	range		Neoplasms
+QZ 200	caption	1	Neoplasms (General)
+QZ 200	note1		Classify works on neoplasms by site where possible, otherwise by tissue if applicable.
+QZ 201	caption	2	Popular works
+QZ 201	note1		Classify here popular works on neoplasms in general. Classify popular works on neoplasms by site in the appropriate schedule.
+QZ 202	caption	2	Etiology
+QZ 203	caption	2	Neoplastic processes
+QZ 204	caption	2	Precancerous conditions. Tumor virus infections
+QZ 206	caption	2	Research (General). Experimental neoplasms
+QZ 206	note1		Classify here all works on experimental neoplasms regardless of type or site.
+QZ 210	caption	2	Genetic aspects
+QZ 210	note1		Include here works on neoplastic genes and proteins.
+QZ 220	caption	2	Epidemiology
+QZ 220	table_g		Table G
+QZ 220.1	caption	3	General coverage
+QZ 220.1	table_g		Not Table G
+QZ 241	caption	2	Diagnosis. Diagnostic methods
+QZ 250	caption	2	Prevention and control
+QZ 266	caption	2	Therapy
+QZ 267	caption	3	Drug therapy
+QZ 268	caption	3	Surgical techniques
+QZ 269	caption	3	Radiotherapy
+QZ 270	caption	3	Combined modality therapy
+QZ 275	caption	2	Pediatric oncology. Adolescent oncology (General)
+QZ 275	note1		Classify here all aspects of pediatric and adolescent neoplasms in general; classify works on particular neoplasms with the neoplasm. Classify works on neoplasms by site or tissue if applicable.
+QZ 310-380	range		Specific Types of Neoplasms
+QZ 310	caption	2	Complex and mixed. Germ cell and embryonal
+QZ 320	caption	2	[This number not used]
+QZ 330	caption	2	[This number not used]
+QZ 340	caption	2	Connective, muscle, and vascular tissues
+QZ 345	caption	3	Sarcoma
+QZ 350	caption	2	[This number not used]
+QZ 350	note1		Classify works on hematologic neoplasms and lymphoma in WH 525. Classify works on leukemia in WH 250.
+QZ 360	caption	2	Melanoma (General or not elsewhere classified)
+QZ 365	caption	2	Glandular and epithelial tissue. Carcinoma (General or not elsewhere classified)
+QZ 380	caption	2	Nerve tissue

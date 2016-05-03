@@ -1,0 +1,354 @@
+number	element	level	content
+WM	schedule		Psychiatry
+WM	schedule.note1		Classify here works on specific mental disorders of childhood, adolescence, or old age unless specifically instructed to do otherwise.
+WM	schedule.note2		Classify material on medicolegal psychiatry in W 740.
+WM	schedule.note3		Classify general works on child psychiatry in WS 350.
+WM	schedule.note4		Classify general works on adolescent psychiatry in WS 463.
+WM	schedule.note5		Classify general works on geriatric psychiatry in WT 150.
+WM	schedule.note6		Classify works on psychiatric nursing in general and on specific psychiatric diseases in WY 160.
+WM 1-110	range		Reference Works. General Works
+WM 1	caption	1	Organizations. Societies (General or not elsewhere classified)
+WM 1	cutter		(Cutter from name of organization or society)
+WM 1	table_g		Table G
+WM 1	usage		Monographs and Serials
+WM 1	note1		Includes membership lists issued serially or separately. Classify directories in WM 22. Classify annual reports, journals, etc., in W1. For academies and institutes, see WM 23-24.
+WM 5-7	subheading	1	Collected works (General)
+WM 5	caption	2	By several authors
+WM 7	caption	2	By individual authors
+WM 9	caption	1	Addresses. Essays. Lectures (General)
+WM 11	caption	1	History
+WM 11	table_g		Table G
+WM 11.1	caption	2	General coverage
+WM 11.1	table_g		Not Table G
+WM 13	caption	1	Dictionaries. Encyclopedias
+WM 13	usage		Monographs and Serials
+WM 15	caption	1	Classification. Terminology
+WM 15	usage		Monographs and Serials
+WM 16	caption	1	Tables. Statistics. Surveys
+WM 16	table_g		Table G
+WM 16	usage		Monographs and Serials
+WM 16.1	caption	2	General coverage
+WM 16.1	table_g		Not Table G
+WM 16.1	usage		Monographs and Serials
+WM 17	caption	1	Atlases. Pictorial works
+WM 18	caption	1	Education
+WM 18	note1		Classify here works about education.
+WM 18.2	caption	1	Educational materials
+WM 18.2	usage		Monographs and Serials
+WM 18.2	note1		Classify here educational materials, e.g., outlines, questions and answers, programmed instruction, computer-assisted instruction, etc., regardless of format. Classify textbooks, regardless of format, by subject.
+WM 19	caption	1	Schools, departments, and faculties of psychiatry
+WM 19	table_g		Table G
+WM 19	usage		Monographs and Serials
+WM 19	note1		Include here works on the history of schools. Classify courses of study, catalogs, etc., in W 19.5.
+WM 19.1	caption	2	General coverage
+WM 19.1	table_g		Not Table G
+WM 19.1	usage		Monographs and Serials
+WM 19.5	caption	1	Graduate and continuing education in psychiatry (including fellowships, internships, residencies, etc.)
+WM 20	caption	1	Research (General)
+WM 20	note1		Classify here works about research in general. Classify works about research on a particular subject by subject.
+WM 21	caption	1	Mental health careers and professions. Types of practice. Peer review. Ethics
+WM 21	note1		Classify works for and about psychiatric aides in WY 160.
+WM 22	caption	1	Directories
+WM 22	table_g		Table G
+WM 22	usage		Monographs and Serials
+WM 22.1	caption	2	General coverage
+WM 22.1	table_g		Not Table G
+WM 22.1	usage		Monographs and Serials
+WM 23-24	subheading	1	Laboratories, academies, institutes, etc.
+WM 23	caption	2	Collective
+WM 24	caption	2	Individual
+WM 24	cutter		(Cutter form name of institution)
+WM 25	caption	1	Experimental psychiatric techniques
+WM 26	caption	1	Equipment and supplies
+WM 26	note1		Classify catalogs in W 26.
+WM 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+WM 26.5	note1		Classify works on use for special subject by subject.
+WM 27-28	subheading	1	Hospitals, clinics, dispensaries, etc.
+WM 27-28	subheading.note1		Classify works limited to psychiatric hospitals for children in WS 27-28.
+WM 27	caption	2	Collective
+WM 27	table_g		Table G
+WM 27.1	caption	3	General coverage
+WM 27.1	table_g		Not Table G
+WM 28	caption	2	Individual
+WM 28	cutter		(Cutter from name of hospital)
+WM 28	table_g		Table G
+WM 28.5-28.6	subheading	1	Museums, exhibitions, etc.
+WM 28.5	caption	2	Collective
+WM 28.6	caption	2	Individual
+WM 28.6	cutter		(Cutter from name of museum, etc.)
+WM 28.6	table_g		Table G
+WM 29	caption	1	Community mental health centers. Rehabilitation centers. Treatment facilities and programs, etc.
+WM 29	table_g		Table G
+WM 29.1	caption	2	General coverage
+WM 29.1	table_g		Not Table G
+WM 29.5	caption	1	Patients. Attitude and compliance. Satisfaction
+WM 30	caption	1	Mental health services
+WM 30	table_g		Table G
+WM 30	note1		Cf. WM 401 for general works on crisis intervention; WA 305 for special population groups.
+WM 30.1	caption	2	General coverage
+WM 30.1	table_g		Not Table G
+WM 30.2	caption	2	Administration of services and health personnel
+WM 30.5	caption	2	Psychiatric social work
+WM 30.6	caption	1	Community psychiatry. Community mental health services (General)
+WM 31	caption	2	Socioeconomic and environmental factors in mental illness
+WM 31.5	caption	2	Preventive measures in psychiatry
+WM 32	caption	1	Laws
+WM 32	table_g		Table G
+WM 32	usage		Monographs and Serials
+WM 32	note1		(e.g., Commitment)
+WM 32	note2		Cf. W 740 Forensic psychiatry.
+WM 32.1	caption	2	General coverage
+WM 32.1	table_g		Not Table G
+WM 32.1	usage		Monographs and Serials
+WM 32.1	note1		Include international law.
+WM 33	caption	2	Discussion of law
+WM 33	table_g		Table G
+WM 33	usage		Monographs and Serials
+WM 33.1	caption	3	General coverage
+WM 33.1	table_g		Not Table G
+WM 33.1	usage		Monographs and Serials
+WM 34	caption	1	Handbooks. Resource guides
+WM 34	usage		Monographs and Serials
+WM 35	caption	1	Practices in the care of the mentally ill
+WM 35	note1		Classify here works on ward attendance, restraints, and techniques in home care, etc. Cf. WY 160 Psychiatric nursing.
+WM 40	caption	1	Case reports (General)
+WM 40	note1		Classify here case books, biographies, and autobiographies of the mentally ill. Classify case histories limited to one disease with the disease. Classify biographies of mentally ill health professionals in WZ 100. Classify works on famous persons in WZ 313. Classify symbolic case reports in WM 49.
+WM 49	caption	1	Art and literature as related to psychiatry. Symbolic case reports
+WM 49	note1		(e.g., Electra, Hamlet, Oedipus, Don Juan, etc.)
+WM 55	caption	1	Psychological counseling
+WM 58	caption	1	[This number not used]
+WM 58	note1		Classify psychiatry social work in WM 30.5.
+WM 61	caption	1	Pastoral care
+WM 62	caption	1	Interpersonal relations of mental health professionals. Attitude
+WM 62	note1		Classify here works on relations with patients and other professionals.
+WM 64	caption	1	Referral and consultation (General)
+WM 75	caption	1	Popular works (General)
+WM 90	caption	1	Psychophysiologic disorders. Psychosomatic medicine (General)
+WM 90	note1		Classify here works on the profession. Classify general works on psychophysiologic sex disorders in WM 611.
+WM 100	caption	1	General works
+WM 100	note1		Classify works on specialty and on the specialty and diseases here. Classify works on diseases alone in WM 140.
+WM 101	caption	1	Mental health (General)
+WM 101	note1		Classify popular works in WM 75.
+WM 102	caption	1	Biological psychiatry. Neuropsychiatry
+WM 105	caption	1	Clinical psychology
+WM 105	note1		Classify works on counseling in WM 55.
+WM 110	caption	1	Military psychiatry
+WM 140-167	range		Mental Disorders. Diagnosis. Behavioral Symptoms
+WM 140	caption	1	Mental disorders (General)
+WM 141	caption	1	Psychiatric examination. Diagnosis
+WM 143	caption	2	Psychological interview
+WM 145	caption	1	Psychological tests (General or not elsewhere classified)
+WM 145	note1		Classify works on intelligence tests in BF 431-432.5.
+WM 145.5	caption	2	Specific tests, A-Z
+WM 145.5.B4	caption	3	Bender-Gestalt test
+WM 145.5.C3	caption	3	[This number not used]
+WM 145.5.C3	note1		Classify works on Cattell personality factor questionnaire in WM 145.5.M6.
+WM 145.5.I5	caption	3	Ink blot tests
+WM 145.5.M6	caption	3	Personality inventory
+WM 145.5.N4	caption	3	Neuropsychological tests
+WM 145.5.P8	caption	3	Projective techniques
+WM 145.5.R7	caption	3	Rorschach test
+WM 145.5.R8	caption	3	[This number not used]
+WM 145.5.R8	note1		Classify Rosenzweig picture-frustration study in WM 145.5.P8
+WM 145.5.S9	caption	3	[This number not used]
+WM 145.5.S9	note1		Classify Szondi test in WM 145.5.P8
+WM 145.5.T3	caption	3	Thematic apperception test
+WM 145.5.W9	caption	3	Word association tests
+WM 165	caption	1	Behavioral symptoms (General or not elsewhere classified)
+WM 165	note1		Classify here works on behavioral symptoms for which there are no classification numbers for related disorders. Classify specific symptoms with related disorders, e.g., Anxiety with Anxiety disorders in WM 172; Depression with Depressive disorder in WM 171.
+WM 167	caption	1	Psychological aspects of crime victims
+WM 167	note1		Classify specific symptoms with related disorders, e.g., Post-traumatic stress with post-traumatic stress disorders in WM 172.5; Depression with depressive disorder in WM 171.5. Classify works on children in WS 350.
+WM 170-197	range		Neurotic Disorders
+WM 170	caption	1	Neurotic disorders (General or not elsewhere classified)
+WM 171	caption	2	Affective symptoms. Mood disorders
+WM 171	note1		Cf. WM 171.5 Manic depressive psychoses.
+WM 171.5	caption	3	Depression. Depressive disorder
+WM 172	caption	3	Anxiety. Anxiety disorders
+WM 172.4	caption	3	Psychological stress
+WM 172.5	caption	4	Stress disorders
+WM 173	caption	2	Hysteria and associated disorders
+WM 173.5	caption	3	Conversion disorder
+WM 173.6	caption	3	Dissociative disorders
+WM 173.7	caption	4	Amnesia and other memory disorders
+WM 174	caption	2	Neurasthenia. Mental fatigue
+WM 175	caption	2	Eating disorders
+WM 175	note1		Classify here eating disorders regardless of age group. WS 115-130 for nutrition disorders of children and infants.
+WM 176	caption	2	Obsessive-compulsive disorders. Compulsive behavior. Obsessive behavior
+WM 178	caption	2	Phobic disorders. Hypochondriasis. Sick role. Factitious disorders
+WM 178	note1		Classify works on sick role associated with a particular disease with the disease.
+WM 184	caption	2	Combat disorders
+WM 188	caption	1	Sleep disorders and associated conditions
+WM 188	note1		Classify here material on the psychological aspects of sleep disorders. Include popular works. Cf. WL 108 Physiology of sleep and sleep disorders.
+WM 190	caption	1	Personality disorders (General or not elsewhere classified)
+WM 190	note1		(e.g., Inadequate personality. Passive-dependent personality)
+WM 190.5	caption	2	Special topics, A-Z
+WM 190.5.A2	caption	3	Antisocial personality disorder
+WM 190.5.B5	caption	3	Borderline personality disorder
+WM 190.5.C5	caption	3	Compulsive personality disorder
+WM 190.5.D3	caption	3	Dependent personality disorder. Codependency
+WM 190.5.I6	caption	3	Impulse control disorders. Gambling. Fire setting behavior
+WM 193	caption	1	Defense mechanisms
+WM 193	note1		Cf. WM 173.5 Conversion reaction; WS 350.8.D3 Defense mechanism in children.
+WM 193.5	caption	2	Special topics, A-Z
+WM 193.5.A2	caption	3	Acting out
+WM 193.5.D3	caption	3	Denial (Psychology)
+WM 193.5.D5	caption	3	Displacement (Psychology)
+WM 193.5.P3	caption	3	Perceptual defense
+WM 193.5.P7	caption	3	Projection
+WM 193.5.R1	caption	3	Rationalization
+WM 193.5.R2	caption	3	Regression
+WM 193.5.R4	caption	3	Repression
+WM 193.5.S8	caption	3	Sublimation. Fantasy
+WM 197	caption	1	Psychogenic aspects of movement disorders (General or not elsewhere classified)
+WM 197	note1		Classify the neurological aspects of movement disorders in WL 390; classify specific disorders by subject, e.g., Apraxia WL 340.
+WM 200-220	range		Psychotic Disorders
+WM 200	caption	1	Psychotic disorders (General or not elsewhere classified)
+WM 202	caption	2	[This number not used]
+WM 203	caption	2	Schizophrenia and schizophrenic syndromes
+WM 203.5	caption	2	Autistic disorder
+WM 203.5	note1		Classify here works on the adult alone. Classify works dealing with autistic disorder in both children and adults or in children alone at WS 350.8.P4.
+WM 204	caption	2	Cognition and perceptual disorders associated with psychoses
+WM 205	caption	3	Paranoid disorders
+WM 207	caption	2	Psychotic affective disorders
+WM 207	note1		Classify works on non-psychotic affective symptoms in WM 171.
+WM 210	caption	2	[This number not used]
+WM 210	note1		Classify works on antisocial personality in WM 190.5.A2.
+WM 220	caption	2	Organic psychoses. Dementia
+WM 220	note1		Classify here works on psychoses associated with infections, convulsive disorders, neurologic disorders, etc. Classify works on Alzheimer disease and senile dementia at WT 155.
+WM 270-290	range		Substance-Related Disorders
+WM 270-290	range.note1		When treated as chemicals, classify the substances in QV.
+WM 270	caption	1	Substance-related disorders
+WM 270	note1		(e.g., Substance dependence. Substance abuse)
+WM 274	caption	2	Alcohol-related disorders
+WM 275	caption	2	Amphetamine-related disorders
+WM 276	caption	2	Marijuana abuse
+WM 280	caption	2	Cocaine-related disorders
+WM 284	caption	2	Opioid-related disorders
+WM 286	caption	3	Opium dependence. Morphine dependence
+WM 288	caption	3	Heroin dependence
+WM 290	caption	2	Tobacco use disorder
+WM 300-308	range		Intellectual Disability
+WM 300	caption	1	Intellectual disability. Down syndrome
+WM 300	note1		Classify works on intellectual disability of children in WS 107. Classify works on education of the intellectually disabled in LC 4601-4640.4.
+WM 302	caption	2	Case studies. Biographical accounts
+WM 304	caption	2	Diagnosis. Evaluation. Prognosis
+WM 307	caption	2	Special problems, A-Z
+WM 307.C6	caption	3	Communication
+WM 307.M5	caption	3	Mental disorders
+WM 307.S3	caption	3	Sex problems (General)
+WM 307.S6	caption	3	Social problems (General)
+WM 308	caption	2	Rehabilitation and training (General)
+WM 400-460.7	range		Therapies
+WM 400	caption	1	Therapy of mental disorders (General or not elsewhere classified)
+WM 400	note1		Cf. WL 370 Psychosurgery.
+WM 401	caption	2	Emergency psychiatric services. Crisis intervention
+WM 401	note1		Classify here works on interventions for victims of rape and other crimes. Classify works on community mental health programs in WM 30.
+WM 402	caption	2	Drug therapy
+WM 405	caption	2	Physical therapy (General or not elsewhere classified)
+WM 405	note1		(e.g., Induced hyperthermia)
+WM 410	caption	3	Convulsive therapy. Insulin shock therapy
+WM 412	caption	4	Electroconvulsive therapy. Electronarcosis
+WM 415	caption	2	Hypnosis
+WM 420	caption	2	Psychotherapy (General or not elsewhere classified)
+WM 420	note1		Classify works on psychotherapy in childhood in WS 350.2, in adolescence in WS 463, and in old age in WT 150.
+WM 420.5	caption	3	Special types, A-Z
+WM 420.5.A2	caption	4	Abreaction. Catharsis
+WM 420.5.G3	caption	4	Gestalt therapy
+WM 420.5.I3	caption	4	Imagery (Psychotherapy)
+WM 420.5.N3	caption	4	Narrative therapy
+WM 420.5.N4	caption	4	Neurolinguistic therapy
+WM 420.5.N8	caption	4	Person-centered therapy
+WM 420.5.P3	caption	4	Personal construct therapy
+WM 420.5.P5	caption	4	Psychotherapy, Brief
+WM 420.5.P7	caption	4	Psychotherapy, Multiple
+WM 420.5.P75	caption	4	Psychotherapy, Psychodynamic
+WM 420.5.P8	caption	4	Psychotherapy, Rational-Emotive
+WM 425	caption	2	Behavior therapy
+WM 425.5	caption	3	Special types, A-Z
+WM 425.5.A9	caption	4	Aversive therapy
+WM 425.5.B6	caption	4	Biofeedback (Psychology)
+WM 425.5.B6	note1		Classify general works on biofeedback in WL 103.3.
+WM 425.5.C6	caption	4	Cognitive therapy
+WM 425.5.D4	caption	4	Psychologic desensitization. Implosive therapy
+WM 425.5.R3	caption	4	Relaxation therapy
+WM 426	caption	2	Self-help groups
+WM 427	caption	2	Spiritual and religious therapy
+WM 427	note1		Cf. WB 885 for general works.
+WM 428	caption	2	Socioenvironmental therapy
+WM 430	caption	3	Group psychotherapy
+WM 430.5	caption	4	Special types, A-Z
+WM 430.5.F2	caption	5	Family therapy
+WM 430.5.H2	caption	5	Disabled
+WM 430.5.M3	caption	5	Marital therapy
+WM 430.5.P8	caption	5	Psychodrama
+WM 430.5.S3	caption	5	Sensitivity training groups. Encounter groups
+WM 430.5.S3	note1		Cf. HM 1086 for general sociological works.
+WM 440	caption	3	Milieu therapy. Therapeutic community
+WM 445	caption	3	Residential treatment (General)
+WM 450	caption	2	Activity therapy. Sensory art therapies
+WM 450.5	caption	3	Special types, A-Z
+WM 450.5.A6	caption	4	Animal assisted therapy
+WM 450.5.A8	caption	4	Art therapy
+WM 450.5.B5	caption	4	Bibliotherapy
+WM 450.5.D2	caption	4	Dance therapy
+WM 450.5.M8	caption	4	Music therapy
+WM 450.5.O2	caption	4	Occupational therapy
+WM 450.5.P5	caption	4	Photography
+WM 450.5.P7	caption	4	Play therapy
+WM 450.5.P7	note1		Cf. WS 350.4 for play therapy with children.
+WM 450.5.R4	caption	4	Recreation therapy
+WM 450.5.R4	note1		Classify general works on recreation therapy in WB 556.
+WM 450.5.V5	caption	4	Videotherapy
+WM 450.5.W9	caption	4	Writing
+WM 460	caption	2	Psychoanalysis
+WM 460.2	caption	2	Psychoanalytic theory (General or not elsewhere classified)
+WM 460.5	caption	2	Special topics associated with psychoanalysis, psychoanalytic theory, therapy or interpretation, A-Z
+WM 460.5.B7	caption	4	Bonding, Human-Pet
+WM 460.5.C5	caption	4	Communication
+WM 460.5.C7	caption	4	Creativity
+WM 460.5.D8	caption	4	Dreams. Symbolism
+WM 460.5.E3	caption	4	Ego. Self
+WM 460.5.E8	caption	4	Existentialism. Logotherapy
+WM 460.5.E9	caption	4	Extraversion. Introversion
+WM 460.5.F8	caption	4	Free association
+WM 460.5.F9	caption	4	Freudian theory
+WM 460.5.I4	caption	4	Identification
+WM 460.5.I5	caption	4	Individuation
+WM 460.5.J9	caption	4	Jungian theory
+WM 460.5.L2	caption	4	Language
+WM 460.5.M5	caption	4	Memory
+WM 460.5.M6	caption	4	Motivation
+WM 460.5.O2	caption	4	Object attachment
+WM 460.5.P3	caption	4	Personality
+WM 460.5.P5	caption	4	Pleasure-pain principle
+WM 460.5.P7	caption	4	Political systems
+WM 460.5.R2	caption	4	Reinforcement
+WM 460.5.R3	caption	4	Religion. Church
+WM 460.5.S3	caption	4	Sex
+WM 460.5.S8	caption	4	Superego. Morals
+WM 460.5.T7	caption	4	Transactional analysis
+WM 460.5.U6	caption	4	Unconscious. Id
+WM 460.5.W6	caption	4	Women
+WM 460.6	caption	3	Psychoanalytic therapy
+WM 460.7	caption	3	Psychoanalytic interpretation
+WM 475-611	range		Other Disorders
+WM 475	caption	1	Communication disorders. Speech-language pathology
+WM 475	note1		Classify works on communication disorders of neurologic origins in WL 340.2.
+WM 475.3	caption	2	Speech therapy. Language therapy
+WM 475.3	note1		Cf. WL 340.3 for therapy of disorders of neurologic origin.
+WM 475.5	caption	2	Aphasia
+WM 475.5	note1		Classify works on aphasia of neurologic origin in WL 340.5.
+WM 475.6	caption	2	Dyslexia
+WM 475.6	note1		Classify works on dyslexia of neurologic origin in WL 340.6.
+WM 475.7	caption	2	Stuttering
+WM 600	caption	1	Social behavior disorders (General)
+WM 600	note1		Cf. WS 350.8.S6 for works about children.
+WM 605	caption	1	Criminal psychology and psychiatry
+WM 607	caption	1	Incest
+WM 610	caption	1	Paraphilic disorders (General or not elsewhere classified)
+WM 611	caption	1	Psychiatric aspects of sexuality (General or not elsewhere classified)
+WM 611	note1		Cf. WJ 712 Disorders of sex development; WP 610 Female sexual adjustment.
+WM 612	caption	1	[This number not used]
+WM 612	note1		Classify masturbation in HQ 447; WM 611.
+WM 615	caption	1	[This number not used]
+WM 615	note1		Classify homosexuality in HQ 75-76.8; WM 611.

@@ -1,0 +1,222 @@
+number	element	level	content
+QU	schedule		Biochemistry. Cell Biology and Genetics
+QU	schedule.note1		Classify genetic causes of disease in QZ 50.
+QU	schedule.note2		Classify microbial genetics in QW 51.
+QU	schedule.note3		Classify viral genetics in QW 160.
+QU	schedule.note4		Classify plant genetics in QK.
+QU 1-54	range		Reference Works. General Works
+QU 1	caption	1	Organizations. Societies (General or not elsewhere classified)
+QU 1	cutter		(Cutter from name of organization or society)
+QU 1	table_g		Table G
+QU 1	usage		Monographs and Serials
+QU 1	note1		Includes membership lists issued serially or separately. Classify directories in QU 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see QU 23-24.
+QU 4	caption	1	General works
+QU 5-7	subheading	1	Collected works (General)
+QU 5	caption	2	By several authors
+QU 7	caption	2	By individual authors
+QU 9	caption	1	Addresses. Essays. Lectures (General)
+QU 11	caption	1	History
+QU 11	table_g		Table G
+QU 11.1	caption	2	General coverage
+QU 11.1	table_g		Not Table G
+QU 13	caption	1	Dictionaries. Encyclopedias
+QU 13	usage		Monographs and Serials
+QU 15	caption	1	Classification. Terminology
+QU 15	usage		Monographs and Serials
+QU 16	caption	1	Tables. Statistics. Surveys
+QU 16	table_g		Table G
+QU 16	usage		Monographs and Serials
+QU 16	note1		Classify nutrition tables or food value tables in QU 145-145.5. Classify nutrition surveys in QU 146.
+QU 16.1	caption	2	General coverage
+QU 16.1	table_g		Not Table G
+QU 16.1	usage		Monographs and Serials
+QU 17	caption	1	Atlases. Pictorial works
+QU 18	caption	1	Education
+QU 18	note1		Classify here works about education.
+QU 18.2	caption	1	Educational materials
+QU 18.2	usage		Monographs and Serials
+QU 18.2	note1		Classify here educational materials, e.g., outlines, questions and answers, programmed instruction, computer-assisted instruction, etc., regardless of format. Classify textbooks, regardless of format, by subject.
+QU 19	caption	1	Schools, departments, and faculties of biochemistry, cell biology, or genetics
+QU 19	table_g		Table G
+QU 19	usage		Monographs and Serials
+QU 19	note1		Include here works on the history of schools. Classify courses of study, catalogs, etc., in W 19.5.
+QU 19.1	caption	2	General coverage
+QU 19.1	table_g		Not Table G
+QU 19.1	usage		Monographs and Serials
+QU 20	caption	1	Research (General)
+QU 20	note1		Classify here works about research in general. Classify works about research on a particular subject by subject.
+QU 21	caption	1	Biochemistry as a profession. Cell biology and genetics as a profession. Ethics. Peer review
+QU 22	caption	1	Directories
+QU 22	table_g		Table G
+QU 22	usage		Monographs and Serials
+QU 22.1	caption	2	General coverage
+QU 22.1	table_g		Not Table G
+QU 22.1	usage		Monographs and Serials
+QU 23-24	subheading	1	Laboratories, academies, institutes, etc.
+QU 23	caption	2	Collective
+QU 24	caption	2	Individual
+QU 24	cutter		(Cutter from name of institution)
+QU 25	caption	1	Laboratory manuals. Technique
+QU 26	caption	1	Equipment and supplies
+QU 26	usage		Monographs and Serials
+QU 26	note1		Classify catalogs here.
+QU 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+QU 26.5	note1		Classify works on use for special subjects by subject.
+QU 28.5-28.6	subheading	1	Museums, exhibitions, etc.
+QU 28.5	caption	2	Collective
+QU 28.6	caption	2	Individual
+QU 28.6	cutter		(Cutter from name of institution)
+QU 28.6	table_g		Table G
+QU 32	caption	1	Laws
+QU 32	table_g		Table G
+QU 32	usage		Monographs and Serials
+QU 32.1	caption	2	General coverage
+QU 32.1	table_g		Not Table G
+QU 32.1	usage		Monographs and Serials
+QU 33	caption	2	Discussion of law
+QU 33	table_g		Table G
+QU 33	usage		Monographs and Serials
+QU 33.1	caption	3	General coverage
+QU 33.1	table_g		Not Table G
+QU 33.1	usage		Monographs and Serials
+QU 34	caption	1	Biochemical phenomena. Molecular biology (General or not elsewhere classified)
+QU 34	note1		Classify here works on binding sites, diffusion, energy transfer, osmosis, etc., when related to biochemistry in general.
+QU 39	caption	1	Handbooks. Resource guides
+QU 39	usage		Monographs and Serials
+QU 45	caption	1	Macromolecular substances (General or not elsewhere classified)
+QU 50	caption	1	Chemistry of food substances (General)
+QU 54	caption	1	Nitrogen and related compounds (General or not elsewhere classified)
+QU 55-70	range		Proteins. Amino Acids. Peptides
+QU 55	caption	1	Proteins (General or not elsewhere classified)
+QU 55	note1		Classify here works on proteins in general or those in foods. Classify works on those that are localized, by site, e.g., eye proteins in WW 101; on those that are enzymes or coenzymes in QU 135-141 or with the system acted upon; on blood proteins in WH or in clinical pathology QY 455; on immunoglobulins in QW 601; on other immunoproteins in appropriate QW number.
+QU 55.2	caption	2	Carrier proteins. Intracellular signaling peptides and proteins. Intercellular signaling peptides and proteins
+QU 55.3	caption	2	Cytoskeletal proteins. Scleroproteins
+QU 55.4	caption	2	Dietary proteins
+QU 55.5	caption	2	Glycoproteins
+QU 55.6	caption	2	Heat-shock proteins. Molecular chaperones
+QU 55.7	caption	2	Membrane proteins. Cell surface receptors
+QU 55.8	caption	2	Metalloproteins
+QU 55.9	caption	2	Protein phenomena
+QU 55.95	caption	2	Protein engineering
+QU 56	caption	1	Nucleoproteins
+QU 57	caption	1	Nucleosides. Nucleotides
+QU 58	caption	1	Nucleic acids and derivatives (General or not elsewhere classified)
+QU 58	note1		Classify works on derivatives acting on blood and blood formation in QV 185.
+QU 58.5	caption	2	DNA
+QU 58.7	caption	2	RNA
+QU 60	caption	1	Amino acids (General or not elsewhere classified)
+QU 61	caption	1	Amines. Amidines (General or not elsewhere classified)
+QU 61	note1		Classify works on catecholamines in WK 725; on amino alcohols in QV 82-84.
+QU 62	caption	1	Amides (General or not elsewhere classified)
+QU 65	caption	1	Heterocyclic compounds(General or not elsewhere classified)
+QU 68	caption	1	Peptides (General or not elsewhere classified)
+QU 70	caption	1	Nitrogen fixation
+QU 75-99	range		Carbohydrates. Lipids
+QU 75	caption	1	Carbohydrates
+QU 78	caption	2	Glycosides
+QU 81	caption	2	Monosaccharides
+QU 81	note1		Cf. QY 470 Blood glucose
+QU 83	caption	2	Polysaccharides and derivatives
+QU 84	caption	2	Sugar acids. Sugar alcohols. Sugar phosphates (General or not elsewhere classified)
+QU 85	caption	1	Lipids (General or not elsewhere classified)
+QU 85	note1		Cf. QY 465 under Blood chemical analysis.
+QU 85.6	caption	2	Lipid metabolism (General or not elsewhere classified)
+QU 86	caption	2	Fats. Oils
+QU 87	caption	2	Hypolipidemic agents
+QU 90	caption	2	Fatty acids
+QU 91	caption	3	Prostaglandins
+QU 93	caption	2	Phospholipids
+QU 95	caption	2	Steroids. Sterols. Terpenes
+QU 98	caption	1	Carboxylic acids and their salts and esters (General or not elsewhere classified)
+QU 99	caption	1	Aldehydes (General or not elsewhere classified)
+QU 100-133	range		Biochemistry of the Human Body
+QU 100	caption	1	Body composition
+QU 102	caption	2	Biological factors
+QU 105	caption	2	Body fluids
+QU 105	note1		Classify here works on acid-base equilibrium, hydrogen-ion concentration, and water-electrolyte balance in body fluids. Cf. WD 220 Water-electrolyte imbalance, etc.
+QU 107	caption	2	Growth substances. Growth inhibitors (General or not elsewhere classified)
+QU 107	note1		Classify works on growth hormone at WK 515.
+QU 110	caption	2	Biological pigments (General or not elsewhere classified)
+QU 120	caption	1	Metabolism
+QU 120	note1		Classify works on metabolism of a particular substance with the substance, e.g., Metabolism of proteins in QU 55.
+QU 125	caption	2	Energy metabolism. Calorimetry
+QU 130	caption	1	Inorganic chemicals (General or not elsewhere classified)
+QU 130	note1		Cf. QY 480 under Blood chemical analysis.
+QU 130.2	caption	2	Metals (General or not elsewhere classified)
+QU 130.4	caption	2	Minerals
+QU 130.5	caption	2	Trace elements
+QU 131	caption	1	Organometallic compounds. Organophosphorus compounds (General or not elsewhere classified)
+QU 133	caption	1	Colloids (General or not elsewhere classified)
+QU 135-144	range		Enzymes
+QU 135	caption	1	Enzymes. Coenzymes (General or not elsewhere classified)
+QU 135	note1		Classify works on enzyme deficiency in WD 105 or with the diseases resulting. Classify works on general enzyme therapy in WB 330.
+QU 136	caption	2	Hydrolases (General or not elsewhere classified)
+QU 137	caption	2	Isomerases (General or not elsewhere classified)
+QU 138	caption	2	Ligases (General or not elsewhere classified)
+QU 139	caption	2	Lyases (General or not elsewhere classified)
+QU 140	caption	2	Oxidoreductases (General or not elsewhere classified)
+QU 141	caption	2	Transferases (General or not elsewhere classified)
+QU 142	caption	2	Enzyme precursors (General or not elsewhere classified)
+QU 143	caption	1	Enzyme inhibitors (General or not elsewhere classified)
+QU 144	caption	1	Enzyme reactivators (General or not elsewhere classified)
+QU 145-220	range		Nutrition. Vitamins
+QU 145	caption	1	Nutrition (General or not elsewhere classified)
+QU 145	note1		Classify works on infant nutrition in WS 115-125; on child nutrition in WS 115-130; on geriatric nutrition in WT 115; on maternal and prenatal nutrition in WQ 175; on sports and exercise nutrition in QT 263.
+QU 145.3	caption	2	Nutritional requirements
+QU 145.5	caption	2	Nutritive values of food
+QU 145.7	caption	1	Nutrition policy
+QU 145.7	table_g		Table G
+QU 145.72	caption	2	General coverage
+QU 145.72	table_g		Not Table G
+QU 146	caption	1	Nutrition surveys
+QU 146	table_g		Table G
+QU 146.1	caption	2	General coverage
+QU 146.1	table_g		Not Table G
+QU 160	caption	1	Vitamins. Vitamin requirements
+QU 160	note1		Cf. QY 350 Assay of vitamins; QZ 105 Vitamin deficiencies; SF 98.V5 Vitamins in animal nutrition; WD 105 Deficiency diseases.
+QU 165	caption	2	Fat soluble vitamins
+QU 167	caption	3	Vitamin A
+QU 173	caption	3	Vitamin D
+QU 179	caption	3	Vitamin E
+QU 181	caption	3	Vitamin K
+QU 185	caption	2	Water soluble vitamins
+QU 187	caption	3	Vitamin B complex (General)
+QU 188	caption	4	Folic acid
+QU 189	caption	4	Thiamine
+QU 191	caption	4	Riboflavin
+QU 193	caption	4	Nicotinic acids. Nicotinamide
+QU 194	caption	4	Vitamin B12
+QU 195	caption	4	Other factors associated with B vitamins
+QU 210	caption	3	Ascorbic acid
+QU 220	caption	1	Flavonoids
+QU 300-560	range		Cell Biology and Genetics
+QU 300-375	range		Cells
+QU 300	caption	1	General works
+QU 300	note1		Cf. QY 95 Cytological techniques. Classify works on cells of a particular tissue or organ with the tissue or organ.
+QU 325	caption	1	Stem cells
+QU 325	note1		Include here general works on stem cell transplantation. Classify works on stem cells of a specific tissue or organ with the tissue or organ.
+QU 328	caption	2	Embryonic stem cells
+QU 350	caption	1	Cellular structures
+QU 375	caption	1	Cell physiology
+QU 375	note1		Classify physiology of specific cell with the cell.
+QU 450-560	range		Genetics
+QU 450	caption	1	General works
+QU 450	note1		Classify microbial genetics in QW 51. Classify viral genetics in QW 160. Classify plant genetics in QK. Cf. QZ 52 Genetic services.
+QU 460	caption	1	Genomics
+QU 465	caption	1	Molecular medicine
+QU 470	caption	1	Genetic structures
+QU 475	caption	1	Genetic processes
+QU 477	caption	2	Pathologic genetic processes
+QU 477	note1		Classify genetic causes of disease in QZ 50.
+QU 500	caption	1	Genetic phenomena
+QU 500	note1		Classify works on genetics in general in QU 450.
+QU 550	caption	1	Genetic techniques (General or not elsewhere classified)
+QU 550.5	caption	2	Specific techniques, A-Z
+QU 550.5.C4	caption	3	Chromosome mapping
+QU 550.5.C5	caption	3	Cloning
+QU 550.5.D6	caption	3	DNA fingerprinting
+QU 550.5.G4	caption	3	Gene expression profiling
+QU 550.5.G47	caption	3	Genetic engineering
+QU 550.5.M8	caption	3	Mutagenicity tests
+QU 550.5.P6	caption	3	Polymerase chain reaction
+QU 560	caption	1	Genetic therapy

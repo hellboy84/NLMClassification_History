@@ -1,0 +1,156 @@
+number	element	level	content
+WV	schedule		Otolaryngology
+WV	schedule.note1		Note that the numbers WV 1-39 are assigned to works on the specialties otology, rhinology, and laryngology when treated individually as well as in combination.
+WV	schedule.note2		Classify works on otolaryngological nursing and nursing of patients with specific diseases of the ear, nose, or throat in WY 158.5.
+WV 1-101	range		Reference Works. General Works
+WV 1	caption	1	Organizations. Societies (General or not elsewhere classified)
+WV 1	cutter		(Cutter from name of organization or society)
+WV 1	table_g		Table G
+WV 1	usage		Monographs and Serials
+WV 1	note1		Includes membership lists issued serially or separately. Classify directories in WV 22. Classify annual reports, journals, etc., in W1. For academies and institutes, see WV 23-24.
+WV 5-7	subheading	1	Collected works (General)
+WV 5	caption	2	By several authors
+WV 7	caption	2	By individual authors
+WV 9	caption	1	Addresses. Essays. Lectures (General)
+WV 11	caption	1	History
+WV 11	table_g		Table G
+WV 11.1	caption	2	General coverage
+WV 11.1	table_g		Not Table G
+WV 13	caption	1	Dictionaries. Encyclopedias
+WV 13	usage		Monographs and Serials
+WV 15	caption	1	Classification. Terminology
+WV 15	usage		Monographs and Serials
+WV 16	caption	1	Tables. Statistics. Surveys
+WV 16	table_g		Table G
+WV 16	usage		Monographs and Serials
+WV 16.1	caption	2	General coverage
+WV 16.1	table_g		Not Table G
+WV 16.1	usage		Monographs and Serials
+WV 17	caption	1	Atlases. Pictorial works
+WV 17	note1		Classify here also atlases on a specific organ.
+WV 18	caption	1	Education
+WV 18	note1		Classify here works about education.
+WV 18.2	caption	1	Educational materials
+WV 18.2	usage		Monographs and Serials
+WV 18.2	note1		Classify here educational materials, e.g., outlines, questions and answers, programmed instruction, computer-assisted instruction, etc., regardless of format. Classify textbooks, regardless of format, by subject.
+WV 19	caption	1	Schools, departments, and faculties of otolaryngology
+WV 19	table_g		Table G
+WV 19	usage		Monographs and Serials
+WV 19	note1		Include here works on the history of schools. Classify courses of study, catalogs, etc., in W 19.5.
+WV 19.1	caption	2	General coverage
+WV 19.1	table_g		Not Table G
+WV 19.1	usage		Monographs and Serials
+WV 20	caption	1	Research (General)
+WV 20	note1		Classify here works about research in general. Classify works about research on a particular subject by subject.
+WV 21	caption	1	Otolaryngology as a profession. Ethics. Peer review
+WV 22	caption	1	Directories
+WV 22	table_g		Table G
+WV 22	usage		Monographs and Serials
+WV 22.1	caption	2	General coverage
+WV 22.1	table_g		Not Table G
+WV 22.1	usage		Monographs and Serials
+WV 23-24	subheading	1	Laboratories, academies, institutes, etc.
+WV 23	caption	2	Collective
+WV 24	caption	2	Individual
+WV 24	cutter		(Cutter from name of institution)
+WV 25	caption	1	Laboratory manuals. Technique
+WV 26	caption	1	Equipment and supplies
+WV 26	note1		Classify catalogs in W 26.
+WV 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+WV 26.5	note1		Classify works on use for special subjects by subject.
+WV 27-28	subheading	1	Hospitals, clinics, dispensaries, etc.
+WV 27	caption	2	Collective
+WV 27	table_g		Table G
+WV 27.1	caption	3	General coverage
+WV 27.1	table_g		Not Table G
+WV 28	caption	2	Individual
+WV 28	cutter		(Cutter from name of hospital)
+WV 28	table_g		Table G
+WV 28.5-28.6	subheading	1	Museums, exhibitions, etc.
+WV 28.5	caption	2	Collective
+WV 28.6	caption	2	Individual
+WV 28.6	cutter		(Cutter from name of museum, etc.)
+WV 28.6	table_g		Table G
+WV 32	caption	1	Laws. Estimation of disability for compensation
+WV 32	table_g		Table G
+WV 32	usage		Monographs and Serials
+WV 32.1	caption	2	General coverage
+WV 32.1	table_g		Not Table G
+WV 32.1	usage		Monographs and Serials
+WV 33	caption	2	Discussion of law
+WV 33	table_g		Table G
+WV 33	usage		Monographs and Serials
+WV 33.1	caption	3	General coverage
+WV 33.1	table_g		Not Table G
+WV 33.1	usage		Monographs and Serials
+WV 39	caption	1	Handbooks. Resource guides
+WV 39	usage		Monographs and Serials
+WV 100	caption	1	General works
+WV 100	note1		Classify works on specialty and on the specialty and diseases here. Classify works on diseases alone in WV 140.
+WV 101	caption	1	Anatomy. Physiology. Biochemistry. Embryology. Abnormalities
+WV 140-190	range		Diseases. Therapeutics
+WV 140	caption	1	Otorhinolaryngologic diseases (General)
+WV 150	caption	2	ENT signs, symptoms, and diagnosis. Monitoring
+WV 168	caption	1	ENT surgery
+WV 168	note1		Classify works on surgery of a particular organ with the organ.
+WV 180	caption	1	Intracranial complications of ENT diseases
+WV 190	caption	1	Otorhinolaryngologic neoplasms (General)
+WV 200-290	range		Ear
+WV 200	caption	1	General works
+WV 201	caption	1	Anatomy. Physiology
+WV 201	note1		Cf. WV 272 for physiology and testing of hearing.
+WV 210	caption	1	Examination. Diagnosis. Diagnostic methods (General)
+WV 220	caption	1	External ear
+WV 222	caption	2	Ear canal. Foreign bodies. Cerumen
+WV 225	caption	1	Tympanic membrane
+WV 230	caption	1	Middle ear. Eustachian tube. Petrous bone
+WV 232	caption	2	Otitis media (including aerotitis)
+WV 233	caption	2	Mastoid region
+WV 250	caption	1	Labyrinth
+WV 255	caption	2	Vestibular apparatus
+WV 255	note1		Classify works on motion sickness in WD 630.
+WV 258	caption	2	Meniere's disease
+WV 265	caption	1	Otosclerosis
+WV 270	caption	1	Audiology. Hearing. Hearing disorders. Deafness
+WV 271	caption	2	Deafness and other hearing disorders in children
+WV 272	caption	2	Physiology of hearing. Auditory perception. Tinnitus. Function tests
+WV 274	caption	2	Hearing devices. Cochlear implants. Cochlear implantation
+WV 276	caption	2	Treatment of deafness
+WV 280	caption	2	Deaf-mutism
+WV 290	caption	1	Neoplasms
+WV 290	note1		Classify works on neoplasms of specific parts of the ear with the part.
+WV 300-358	range		Nose and Paranasal Sinuses
+WV 300	caption	1	General works
+WV 300	note1		Classify works on nasopharyngeal diseases in WV 410.
+WV 301	caption	1	Anatomy. Physiology. Olfaction
+WV 310	caption	1	External nose
+WV 312	caption	2	Plastic surgery
+WV 320	caption	1	Nasal septum
+WV 324	caption	1	[This number not used]
+WV 324	note1		Classify nasal fossae, turbinates in WV 301.
+WV 335	caption	1	Rhinitis
+WV 335	note1		Cf. WC 510 Common cold.
+WV 340	caption	1	Paranasal sinuses
+WV 345	caption	2	Maxillary
+WV 350	caption	2	Frontal
+WV 355	caption	2	Ethmoid
+WV 358	caption	2	Sphenoid
+WV 400-440	range		Pharyngeal Region
+WV 400	caption	1	General works
+WV 400	note1		Classify works on nasopharyngeal diseases in WV 410.
+WV 401	caption	1	Anatomy. Physiology
+WV 410	caption	1	Pharynx. Uvula. Palate
+WV 410	note1		Classify works relating to respiration and the pharynx in WF 490.
+WV 430	caption	1	Palatine Tonsil
+WV 440	caption	1	Cleft lip. Cleft palate
+WV 500-540	range		Larynx
+WV 500	caption	1	General works (including speech and organic disorders)
+WV 500	note1		Classify works on neurological speech disorders in WL 340.2-340.6; on psychogenic speech disorders in WM 475-475.6.
+WV 501	caption	1	Anatomy. Physiology. Physiology of speech
+WV 505	caption	1	Laryngoscopy
+WV 510	caption	1	Inflammation
+WV 520	caption	1	Neoplasms
+WV 530	caption	1	Vocal cords
+WV 535	caption	2	Paralysis
+WV 540	caption	1	Surgery. Laryngectomy. Alaryngeal voice production
+WV 540	note1		Classify works on artificial larynx here.

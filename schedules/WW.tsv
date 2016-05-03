@@ -1,0 +1,186 @@
+number	element	level	content
+WW	schedule		Ophthalmology
+WW	schedule.note1		Classify works on ophthalmic nursing and nursing of patients with specific ophthalmic diseases in WY 157.6.
+WW 1-100	range		Reference Works. General Works
+WW 1	caption	1	Organizations. Societies (General or not elsewhere classified)
+WW 1	cutter		(Cutter from name of organization or society)
+WW 1	table_g		Table G
+WW 1	usage		Monographs and Serials
+WW 1	note1		Includes membership lists issued serially or separately. Classify directories in WW 22. Classify annual reports, journals, etc., in W1. For academies and institutes, see WW 23-24.
+WW 5-7	subheading	1	Collected works (General)
+WW 5	caption	2	By several authors
+WW 7	caption	2	By individual authors
+WW 9	caption	1	Addresses. Essays. Lectures (General)
+WW 11	caption	1	History of ophthalmology and optometry
+WW 11	table_g		Table G
+WW 11.1	caption	2	General coverage
+WW 11.1	table_g		Not Table G
+WW 13	caption	1	Dictionaries. Encyclopedias
+WW 13	usage		Monographs and Serials
+WW 15	caption	1	Classification. Terminology
+WW 15	usage		Monographs and Serials
+WW 16	caption	1	Tables. Statistics. Surveys
+WW 16	table_g		Table G
+WW 16	usage		Monographs and Serials
+WW 16	note1		Classify tables used in optical dispensing calculations in WW 352.
+WW 16.1	caption	2	General coverage
+WW 16.1	table_g		Not Table G
+WW 16.1	usage		Monographs and Serials
+WW 17	caption	1	Atlases. Pictorial works
+WW 17	note1		Classify here also atlases on a specific part of the eye.
+WW 18	caption	1	Education
+WW 18	note1		Classify here works about education.
+WW 18.2	caption	1	Educational materials
+WW 18.2	usage		Monographs and Serials
+WW 18.2	note1		Classify here educational materials, e.g., outlines, questions and answers, programmed instruction, computer-assisted instruction, etc., regardless of format. Classify textbooks, regardless of format, by subject.
+WW 19	caption	1	Schools, departments, and faculties of ophthalmology
+WW 19	table_g		Table G
+WW 19	usage		Monographs and Serials
+WW 19	note1		Include here works on the history of schools. Classify courses of study, catalogs, etc., in W 19.5.
+WW 19.1	caption	2	General coverage
+WW 19.1	table_g		Not Table G
+WW 19.1	usage		Monographs and Serials
+WW 20	caption	1	Research (General)
+WW 20	note1		Classify here works about research in general. Classify works about research on a particular subject by subject.
+WW 21	caption	1	Ophthalmology as a profession. Ethics. Peer review
+WW 21	note1		Classify works on optometry and opticianry in WW 721.
+WW 21.5	caption	1	Ophthalmic assistants
+WW 22	caption	1	Directories
+WW 22	table_g		Table G
+WW 22	usage		Monographs and Serials
+WW 22	note1		Classify directories of optometrists and/or opticians in WW 722.
+WW 22.1	caption	2	General coverage
+WW 22.1	table_g		Not Table G
+WW 22.1	usage		Monographs and Serials
+WW 23-24	subheading	1	Laboratories, academies, institutes, eye banks, etc.
+WW 23	caption	2	Collective
+WW 24	caption	2	Individual
+WW 24	cutter		(Cutter from name of institution)
+WW 24	note1		Classify works on organ banks in WO 23-24; works on tissue banks in QS 23-24.
+WW 25	caption	1	Laboratory manuals. Technique
+WW 26	caption	1	Equipment and supplies
+WW 26	note1		Classify catalogs in W 26.
+WW 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+WW 26.5	note1		Classify works on use for special subjects by subject.
+WW 27-28	subheading	1	Hospitals, clinics, dispensaries, etc.
+WW 27	caption	2	Collective
+WW 27	table_g		Table G
+WW 27.1	caption	3	General coverage
+WW 27.1	table_g		Not Table G
+WW 28	caption	2	Individual
+WW 28	cutter		(Cutter from name of hospital)
+WW 28	table_g		Table G
+WW 28.5-28.6	subheading	1	Museums, exhibitions, etc.
+WW 28.5	caption	2	Collective
+WW 28.6	caption	2	Individual
+WW 28.6	cutter		(Cutter from name of museum, etc.)
+WW 28.6	table_g		Table G
+WW 32	caption	1	Laws. Estimation of disability for compensation
+WW 32	table_g		Table G
+WW 32	usage		Monographs and Serials
+WW 32.1	caption	2	General coverage
+WW 32.1	table_g		Not Table G
+WW 32.1	usage		Monographs and Serials
+WW 33	caption	2	Discussion of law
+WW 33	table_g		Table G
+WW 33	usage		Monographs and Serials
+WW 33.1	caption	3	General coverage
+WW 33.1	table_g		Not Table G
+WW 33.1	usage		Monographs and Serials
+WW 39	caption	1	Handbooks. Resource guides
+WW 39	usage		Monographs and Serials
+WW 80	caption	1	Popular works (General)
+WW 100	caption	1	General works
+WW 100	note1		Classify works on specialty and on the specialty and diseases here. Classify works on diseases alone in WW 140.
+WW 101-290	range		Eye
+WW 101-113	range		Anatomy. Physiology. Hygiene
+WW 101	caption	1	Anatomy. Histology. Embryology. Biochemistry. Abnormalities
+WW 103	caption	1	Physiology of the eye. Vision (General)
+WW 105	caption	2	Visual perception. Space perception
+WW 105	note1		Cf. WW 150 Color perception.
+WW 109	caption	2	Ocular accommodation. Ocular adaptation
+WW 113	caption	1	[This number not used]
+WW 113	note1		Cf. WW 80 Popular works. Classify prevention of vision disorders in WW 140; eye protective devices in WW 26.
+WW 140-160	range		Diseases. Color Perception
+WW 140	caption	1	Eye diseases. Vision disorders (General or not elsewhere classified)
+WW 140	note1		Classify works on eye infections or hypersensitivity diseases in WW 160.
+WW 141	caption	2	Examination. Diagnosis. Diagnostic methods (General). Monitoring
+WW 141	note1		Classify works on the examination of a part with the part.
+WW 143	caption	3	Objective methods
+WW 143	note1		(e.g., Ophthalmoscopy. Slit lamp microscopy. Tonometry)
+WW 143	note2		Classify works on electronystagmography in WW 410; on electroretinography in WW 270; on gonioscopy in WW 210; on retinography in WW 300.
+WW 145	caption	3	Subjective methods. Evaluation of function
+WW 145	note1		(e.g., Visual acuity testing. Visual field tests)
+WW 149	caption	2	Neoplasms
+WW 149	note1		Classify works on neoplasms of parts of the eye with the part.
+WW 150	caption	1	Color perception. Color blindness
+WW 150	note1		Cf. WW 105 Visual perception
+WW 160	caption	1	Eye infections. Hypersensitivity diseases (General or not elsewhere classified)
+WW 160	note1		Classify here diseases or infections whether caused by bacteria, parasites, or viruses or hypersensitivity. Classify works on eye diseases in general in WW 140.
+WW 166-170	range		Therapeutics. Eye Banks
+WW 166	caption	1	Ocular therapeutics
+WW 166	note1		Cf. WW 168 Ophthalmological surgery.
+WW 168	caption	1	Ophthalmological surgery (General)
+WW 168	note1		Classify works on surgery for a particular disorder with the disorder. Cf. WW 340 Refractive surgery.
+WW 170	caption	1	Eye bank procedures (including those for specific parts of the eye)
+WW 170	note1		Classify material on eye banks in WW 23-24.
+WW 202-290	range		Eye Structures and their Diseases
+WW 202	caption	1	Orbit
+WW 205	caption	1	Eyelids. Eyebrows
+WW 205	note1		Cf. WR 390-465 Skin appendage diseases.
+WW 208	caption	1	Lacrimal apparatus
+WW 210	caption	1	Anterior chamber. Posterior chamber. Aqueous humor (Eyeball)
+WW 212	caption	1	Conjunctiva
+WW 215	caption	2	Trachoma
+WW 220	caption	1	Cornea
+WW 230	caption	1	Sclera
+WW 240	caption	1	Uvea. Iris. Ciliary body
+WW 245	caption	2	Choroid
+WW 250	caption	1	Vitreous body
+WW 260	caption	1	Crystalline lens. Cataract
+WW 270	caption	1	Retina
+WW 276	caption	1	Blindness. Amblyopia
+WW 280	caption	1	Optic nerve
+WW 290	caption	1	Glaucoma
+WW 300-340	range		Refraction. Errors of Refraction
+WW 300	caption	1	General works
+WW 310	caption	1	Astigmatism
+WW 320	caption	1	Myopia
+WW 340	caption	1	Refractive surgery
+WW 350-358	range		Corrective Devices
+WW 350	caption	1	Optical dispensing. Spectacle fitting. Opticianry
+WW 350	note1		Classify works on optometry and opticianry as specialties in WW 704-722.1.
+WW 352	caption	2	Principles. Calculations. Tables
+WW 354	caption	2	Frames. Eyeglasses
+WW 354	note1		Classify works on intraocular lenses in WW 358 or if exclusively for cataract therapy, in WW 260.
+WW 355	caption	3	Contact lenses
+WW 358	caption	1	Prosthesis
+WW 400-460	range		Neuromuscular Mechanism. Neurologic Manifestations of Disease
+WW 400	caption	1	General works
+WW 405	caption	1	Orthoptics (General)
+WW 410	caption	1	Disorders of ocular motility
+WW 415	caption	2	Strabismus
+WW 460	caption	1	Disorders due to diseases of the central nervous system. Neurologic manifestations of eye diseases (General)
+WW 475-480	range		Manifestations of Disease. Poor Vision
+WW 475	caption	1	Eye manifestations of general disease
+WW 475	note1		Classify works on eye manifestations of specific diseases with disease.
+WW 480	caption	1	Medical aspects of reading problems associated with poor vision.
+WW 505-525	range		Occupational Ophthalmology. Eye Injuries
+WW 505	caption	1	Occupational ophthalmology
+WW 525	caption	1	Foreign bodies. Injuries. Toxic injuries
+WW 600-620	range		Age Groups
+WW 600	caption	1	Pediatric ophthalmology and optometry (General or not elsewhere classified)
+WW 600	note1		Classify works on particular disorders with the disorder. Classify pediatric ophthalmologic surgical procedures in WW 168.
+WW 620	caption	1	Geriatric ophthalmology and optometry (General or not elsewhere classified)
+WW 620	note1		Classify works on particular disorders with the disorder. Classify geriatric ophthalmologic surgical procedures in WW 168.
+WW 704-722.1	range		Optometry
+WW 704	caption	1	General works. Office management
+WW 704	note1		Classify works on the specific functions of the optometrist in the WW number for the function; on functions of the optician in WW 350-355.
+WW 721	caption	1	Optometry and opticianry as professions. Ethics. Peer review
+WW 721	note1		Classify works on history of the professions in WW 11-11.1.
+WW 722	caption	1	Directories
+WW 722	table_g		Table G
+WW 722	usage		Monographs and Serials
+WW 722.1	caption	2	General coverage
+WW 722.1	table_g		Not Table G
+WW 722.1	usage		Monographs and Serials

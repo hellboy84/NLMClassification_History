@@ -1,0 +1,287 @@
+number	element	level	content
+WB	schedule		Practice of Medicine
+WB 1-117	range		Reference Works. General Works
+WB 1	caption	1	Organizations. Societies (General or not elsewhere classified)
+WB 1	cutter		(Cutter from name of organization or society)
+WB 1	table_g		Table G
+WB 1	usage		Monographs and Serials
+WB 1	note1		Includes membership lists issued serially or separately. Classify directories in WB 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see WB 23-24.
+WB 5-7	subheading	1	Collected works (on clinical medicine, diagnosis, special therapeutic systems)
+WB 5-7	subheading.note1		Classify collected works on a specific subject with the subject. Cf. W5-7 on the medical profession.
+WB 5	caption	2	By several authors
+WB 7	caption	2	By individual authors
+WB 9	caption	1	Addresses. Essays. Lectures (General)
+WB 11	caption	1	[This number not used]
+WB 11	note1		History of a specific topic is classed with the topic. Classify the history of medical practice in WZ.
+WB 13	caption	1	Encyclopedias
+WB 13	note1		Classify dictionaries in W 13.
+WB 15	caption	1	Classification. Terminology
+WB 15	usage		Monographs and Serials
+WB 15	note1		Classify works that consist of general medical nomenclature or terminology in W 15.
+WB 16	caption	1	Tables. Statistics. Surveys
+WB 16	table_g		Table G
+WB 16	usage		Monographs and Serials
+WB 16.1	caption	2	General coverage
+WB 16.1	table_g		Not Table G
+WB 16.1	usage		Monographs and Serials
+WB 17	caption	1	Atlases. Pictorial works
+WB 17	note1		(e.g., those on special devices or forms of therapy, such as Acupuncture.)
+WB 17	note2		Cf. QZ 17 for tissue pathology of disease.
+WB 18	caption	1	Education
+WB 18	note1		Classify here materials on education in the special systems of therapeutics or other topics specific to this schedule. Classify materials on general medical education in W 18.
+WB 18.2	caption	1	Educational materials
+WB 18.2	usage		Monographs and Serials
+WB 18.2	note1		Classify here educational materials, e.g., outlines, questions and answers, programmed instruction, computer-assisted instruction, etc., regardless of format. Classify textbooks, regardless of format, by subject.
+WB 22	caption	1	Directories (of health resorts and/or special systems of therapeutics)
+WB 22	table_g		Table G
+WB 22	usage		Monographs and Serials
+WB 22.1	caption	2	General coverage
+WB 22.1	table_g		Not Table G
+WB 22.1	usage		Monographs and Serials
+WB 23-24	subheading	1	Academies, institutes, etc.
+WB 23-24	subheading.note1		Classify works on research laboratories in general in W 23-24. Classify works on clinical laboratories in general in QY 23-24. Classify works on specific types of laboratories in the appropriate schedule, e.g., hospital laboratories in WX 207.
+WB 23	caption	2	Collective
+WB 24	caption	2	Individual
+WB 24	cutter		(Cutter from name of institution)
+WB 25	caption	1	Technique of research in internal medicine
+WB 25	note1		Classify works on technique of research limited to a particular subject with the subject.
+WB 26	caption	1	Equipment and supplies
+WB 26	note1		Classify medical and surgical supply and instrument catalogs in W 26. Classify works on self help devices in WB 320.
+WB 26.5	caption	1	[This number not used]
+WB 26.5	note1		Classify works on medical informatics, data processing or computers used in medicine in W 26.5 or by subject.
+WB 27-28	subheading	1	Hospitals, dispensaries and clinics for specialized types of therapy, e.g., Homeopathy. Diathermy. Hydrotherapy
+WB 27-28	subheading.note1		Classify works on general hospitals in WX; others in specialty numbers.
+WB 27	caption	2	Collective
+WB 27	table_g		Table G
+WB 27.1	caption	3	General coverage
+WB 27.1	table_g		Not Table G
+WB 28	caption	2	Individual
+WB 28	cutter		(Cutter from name of hospital)
+WB 28	table_g		Table G
+WB 28.5-28.6	subheading	1	Museums, exhibitions, etc.
+WB 28.5	caption	2	Collective
+WB 28.6	caption	2	Individual
+WB 28.6	cutter		(Cutter from name of museum, etc.)
+WB 28.6	table_g		Table G
+WB 29	caption	1	Rehabilitation centers. Residential facilities. Sheltered workshops
+WB 29	note1		Cf. WM 29-29.1 Mental health facilities.
+WB 32	caption	1	Laws relating to special systems of therapeutics
+WB 32	table_g		Table G
+WB 32	usage		Monographs and Serials
+WB 32.1	caption	2	General coverage
+WB 32.1	table_g		Not Table G
+WB 32.1	usage		Monographs and Serials
+WB 33	caption	2	Discussion of law
+WB 33	table_g		Table G
+WB 33	usage		Monographs and Serials
+WB 33.1	caption	3	General coverage
+WB 33.1	table_g		Not Table G
+WB 33.1	usage		Monographs and Serials
+WB 39	caption	1	Handbooks. Resource guides
+WB 39	usage		Monographs and Serials
+WB 50	caption	1	Medical practice
+WB 50	table_g		Table G
+WB 50	note1		Includes works dealing with private practice. Classify works on health services in general in W 84-84.3.
+WB 50.1	caption	2	General coverage
+WB 50.1	table_g		Not Table G
+WB 55	caption	1	Traditional medicine (General or not elsewhere classified)
+WB 55	note1		Classify here works dealing with traditional medicine as currently practiced. Use WZ for the history of traditional medicine.
+WB 55.A3	caption	2	African traditional medicine
+WB 55.A7	caption	1	Arabic medicine
+WB 55.A9	caption	1	Ayurvedic medicine
+WB 55.C4	caption	1	Chinese traditional medicine
+WB 55.F3	caption	1	East Asian traditional medicine
+WB 55.K3	caption	1	Kampo medicine
+WB 55.K6	caption	1	Korean traditional medicine
+WB 55.M6	caption	1	Mongolian traditional medicine
+WB 55.T5	caption	1	Tibetan traditional medicine
+WB 55.U5	caption	1	Unani medicine
+WB 60	caption	1	Bioethics. Clinical ethics. Clinical ethics committees
+WB 60	note1		Classify works on hospital clinical ethics committees in WX 150.
+WB 65	caption	1	Euthanasia. Assisted suicide
+WB 100	caption	1	General works
+WB 101	caption	1	Ambulatory care (General)
+WB 101	note1		Cf. WX 205 Hospital outpatient clinics, ambulatory care facilities.
+WB 102	caption	1	Clinical medicine
+WB 102.5	caption	2	Evidence-based practice
+WB 103	caption	1	Behavioral medicine
+WB 104	caption	1	Medical psychology
+WB 105	caption	1	Emergency medicine. Medical emergencies
+WB 105	note1		Classify works on emergency hospital service in WX 215; on first aid in WA 292.
+WB 107	caption	1	Wilderness medicine
+WB 110	caption	1	General practice (including family practice)
+WB 110	note1		Classify works on general or family practice as a specialty in W 89.
+WB 112	caption	1	Osteopathic medicine
+WB 113	caption	1	Integrative medicine
+WB 115	caption	1	Internal medicine
+WB 116	caption	1	Military medicine
+WB 117	caption	1	Medical uses of non-ionizing radiation (General)
+WB 117	note1		Cf. WB 288 for diagnostic use; WB 480 for therapeutic use.
+WB 120-130	range		Home Health Care. Works about Medicine for the Layperson
+WB 120	caption	1	Household medical books. Self-care for the layperson
+WB 120	note1		Classify works about consumer health information at WA 590.
+WB 130	caption	1	General works for laypersons
+WB 130	note1		Classify here works on general medicine for a non-medical audience.
+WB 141-293	range		Diagnosis
+WB 141-142	range		General Diagnosis
+WB 141	caption	1	General works
+WB 141	note1		Cf. QY 4 General works on clinical pathology.
+WB 141.4	caption	1	Health status
+WB 141.5	caption	1	Differential diagnosis
+WB 142	caption	1	Prognosis. Monitoring
+WB 143-182	range		Signs and Symptoms
+WB 143	caption	1	Signs and symptoms
+WB 146	caption	2	Asthenia. Cachexia. Fatigue
+WB 152	caption	2	Chills. Fever
+WB 158	caption	2	Dehydration. Edema
+WB 176	caption	2	Pain
+WB 182	caption	2	Syncope. Coma
+WB 200-288	range		Physical Diagnosis
+WB 200	caption	1	Physical diagnosis (General)
+WB 205	caption	2	Technique of physical examination
+WB 270	caption	3	Temperature
+WB 275	caption	3	Inspection. Palpation
+WB 278	caption	3	Auscultation. Percussion
+WB 280	caption	3	Blood pressure
+WB 282	caption	3	Pulse
+WB 284	caption	3	Respiration
+WB 286	caption	3	Body weights and measures
+WB 288	caption	2	Diagnostic uses of non-ionizing radiation
+WB 289	caption	1	[This number not used]
+WB 289	note1		Classify diagnostic use of ultrasonics in WN 208.
+WB 290-293	range		Medical History. Clinical Reports
+WB 290	caption	1	Medical history taking
+WB 290	note1		Classify works on medical record libraries and hospital records in WX 173.
+WB 293	caption	1	Collections of clinical case reports
+WB 293	note1		Classify here miscellaneous collections. Classify case reports limited to one disease with the disease.
+WB 300-962	range		Therapeutics
+WB 300-395	range		General Therapeutics
+WB 300	caption	1	General works
+WB 305	caption	1	Instructions or non-drug prescriptions for devices or therapy (General)
+WB 305	note1		Classify specific devices or therapies by subject.
+WB 310	caption	1	Hospice care. Palliative care. Terminal care
+WB 310	note1		Cf. W 85.5 Right to die; WY 152 Nursing care of terminal patients.
+WB 320	caption	1	Rehabilitation (General)
+WB 320	note1		Classify here works on physical and medical rehabilitation in general as well as those that include educational, social, and vocational rehabilitation. Classify works on specific types, by type, e.g., Physical therapy WB 460. Classify works with no medical slant in HD 7255-7256.
+WB 320.5	caption	2	Rehabilitation research
+WB 325	caption	1	Aftercare
+WB 325	note1		Cf. WM 29-29.1 for mental patients; WO 183 Postoperative care; WY 100 Nursing care.
+WB 327	caption	1	Self care
+WB 330	caption	1	Drug therapy
+WB 330	note1		Cf. QV Pharmacology.
+WB 340	caption	1	Drug Administration
+WB 342	caption	2	Inhalation. Intranasal
+WB 344	caption	2	Rectal
+WB 346	caption	2	Cutaneous
+WB 350	caption	2	Oral. Enteral
+WB 354	caption	2	Injections. Infusions
+WB 356	caption	1	Blood transfusion
+WB 365	caption	1	Various other therapeutic and diagnostic procedures (General or not elsewhere classified)
+WB 369	caption	2	Acupuncture. Acupuncture therapy. Moxibustion
+WB 369.5	caption	3	Specific techniques, A-Z
+WB 369.5.A17	caption	4	Acupressure
+WB 369.5.A18	caption	4	Acupuncture Analgesia
+WB 369.5.E2	caption	4	Ear acupuncture
+WB 369.5.E4	caption	4	Electroacupuncture
+WB 369.5.M5	caption	4	Meridians. Acupuncture points
+WB 369.5.M9	caption	4	Moxibustion
+WB 371	caption	2	Cupping. Counterirritation
+WB 371	note1		(e.g., Mustard plasters)
+WB 373	caption	2	Punctures (General or not elsewhere classified)
+WB 375	caption	1	[This number not used]
+WB 377	caption	3	Spinal, cisternal and ventricular puncture
+WB 379	caption	2	Biopsy
+WB 381	caption	2	Phlebotomy. Bloodletting
+WB 391	caption	2	Tissue therapy (Historical). Organotherapy
+WB 395	caption	2	Sex reassignment procedures
+WB 395	note1		Classify here works on surgical and non-surgical procedures. Classify works limited to sex reassignment surgery in WO 620.
+WB 400-449	range		Diet Therapy and Nutrition Therapy
+WB 400	caption	2	Dietetics. Diet therapy. Nutrition therapy
+WB 400	note1		Classify works on diets to be used with particular diseases with the disease. Classify works on normal dietary practice in QT 235. Classify works on nutrition and food values in QU 145-145.5. Classify works on diet therapy in children in WS 366. Classify works on nutrition therapy in children in WS 115-130; in the aged WT 115.
+WB 405	caption	3	Dietary cookbooks (General)
+WB 410	caption	3	Special methods of feeding, e.g., parenteral; tube
+WB 420	caption	3	Fasting
+WB 422	caption	3	Macrobiotic diet
+WB 424	caption	3	Low sodium diets. Salt-free diets. Dietary use in health and disease
+WB 425	caption	3	Fat control. Dietary use in health and disease
+WB 425	note1		Classify works on weight reduction diets in WD 210-212.
+WB 426	caption	3	Meat diets. Protein control
+WB 427	caption	3	Carbohydrate control
+WB 428	caption	3	Milk diets. Calcium control
+WB 430	caption	3	Vegetable diets. Fruit diets
+WB 431	caption	3	Edible grains. Seeds. Breads
+WB 432	caption	3	Raw food diets
+WB 433	caption	3	Beverages
+WB 438	caption	4	Coffee. Tea. Chocolate
+WB 442	caption	4	Water. Mineral waters
+WB 442	note1		Classify general works on hydrotherapy in WB 520.
+WB 444	caption	4	Wines. Liquors. Cordials. Beer
+WB 447	caption	3	Miscellaneous food preparations
+WB 447	note1		(e.g., Yeast)
+WB 449	caption	3	Diet fads (Critical and historical material)
+WB 449	note1		Classify here critical and historical works.
+WB 460-556	range		Physical and Occupational Therapy
+WB 460	caption	1	Physical medicine. Physical therapy
+WB 469	caption	2	Heat therapy. Induced hyperthermia
+WB 473	caption	2	Cryotherapy. Therapeutic use of cold
+WB 480	caption	2	Ultraviolet therapy. Heliotherapy. Light therapy
+WB 495	caption	2	Electric stimulation therapy. Magnetic field therapy
+WB 510	caption	2	Diathermy
+WB 515	caption	3	Ultrasonic therapy
+WB 520	caption	2	Hydrotherapy (General)
+WB 525	caption	2	Balneology
+WB 535	caption	2	Musculoskeletal manipulations (General or not elsewhere classified)
+WB 537	caption	3	Massage
+WB 541	caption	3	Exercise therapy
+WB 541	note1		Cf. QT 255 Physical education
+WB 543	caption	3	Breathing exercises
+WB 545	caption	3	Rest. Relaxation
+WB 545	note1		Classify works on hygienic aspects of rest and relaxation in QT 265.
+WB 550	caption	1	Therapeutic use of music
+WB 550	note1		Classify works on therapeutic use of music in psychiatry in WM 450.5.M8.
+WB 555	caption	1	Occupational therapy
+WB 555	note1		Classify works on occupational therapy in psychiatry in WM 450.5.O2.
+WB 556	caption	1	Recreation therapy
+WB 556	note1		Classify works on recreation therapy in psychotherapy in WM 450.5.R4.
+WB 700-760	range		Medical Climatology
+WB 700	caption	1	Medical geography. Geography of disease
+WB 710	caption	2	Diseases of geographic areas
+WB 720	caption	2	Diseases of ethnic groups (General or not elsewhere classified)
+WB 720	note1		Classify here works on diseases that are associated primarily with a particular ethnic group, when treated as such. Classify works on general health problems of ethnic groups in WA 300-305. Classify works on specific diseases with the disease.
+WB 750	caption	1	Climatotherapy
+WB 750	note1		Cf. WF 330 Climatotherapy of pulmonary tuberculosis.
+WB 760	caption	1	Health resorts
+WB 760	table_g		Table G
+WB 760	note1		Includes history.
+WB 760.1	caption	2	General coverage
+WB 760.1	table_g		Not Table G
+WB 880-962	range		Complementary and Alternative Therapies
+WB 880	caption	1	Mind-body interactions. Mental healing
+WB 880	note1		Classify works on history in WB 900.
+WB 885	caption	2	Spiritual therapies
+WB 885	note1		Classify works on history in WB 900. Cf. WM 427 for spiritual therapies used in psychotherapy.
+WB 890	caption	1	Complementary therapies (General or not elsewhere classified)
+WB 890	note1		Classify works on cupping in WB 371; on diet fads in WB 449; on vegetarianism in WB 430; on mental healing in WB 880-885. Classify works on a specific disease with the disease.
+WB 900	caption	2	History (General or not elsewhere classified below)
+WB 903	caption	2	Anthroposophy (used in medicine)
+WB 903	note1		Includes history. Cf. BP 595-597 General works.
+WB 905	caption	2	Chiropractic
+WB 905.6	caption	3	History and philosophy
+WB 905.7	caption	3	Chiropractic as a profession. Ethics. Peer review
+WB 905.7	note1		Classify works on education in WB 18.
+WB 905.8	caption	3	Diagnosis
+WB 905.9	caption	3	Therapeutics
+WB 920	caption	2	Eclecticism
+WB 920	note1		Includes history.
+WB 925	caption	2	Herbal medicine. Phytotherapy
+WB 925	note1		Includes history.
+WB 930	caption	2	Homeopathy
+WB 930	note1		Includes history.
+WB 935	caption	2	Naturopathy
+WB 935	note1		Includes history.
+WB 940	caption	2	Osteopathic manipulation
+WB 940	note1		Classify works on history in WZ.
+WB 960	caption	2	Radiesthesia
+WB 960	note1		Includes history.
+WB 962	caption	2	Reflexotherapy
+WB 962	note1		Includes history.

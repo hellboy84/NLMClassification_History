@@ -1,0 +1,204 @@
+number	element	level	content
+WE	schedule		Musculoskeletal System
+WE	schedule.note1		Classify general works on the musculoskeletal system and its diseases in children in WS 270.
+WE	schedule.note2		Classify works on musculoskeletal disease nursing and nursing of patients with specific musculoskeletal diseases in WY 157.6.
+WE 1-141	range		Reference Works. General Works
+WE 1	caption	1	Organizations. Societies (General or not elsewhere classified)
+WE 1	cutter		(Cutter from name of organization or society)
+WE 1	table_g		Table G
+WE 1	usage		Monographs and Serials
+WE 1	note1		Includes membership lists issued serially or separately. Classify directories in WE 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see WE 23-24.
+WE 5-7	subheading	1	Collected works (General)
+WE 5	caption	2	By several authors
+WE 7	caption	2	By individual authors
+WE 9	caption	1	Addresses. Essays. Lectures (General)
+WE 11	caption	1	History
+WE 11	table_g		Table G
+WE 11.1	caption	2	General coverage
+WE 11.1	table_g		Not Table G
+WE 13	caption	1	Dictionaries. Encyclopedias
+WE 13	usage		Monographs and Serials
+WE 15	caption	1	Classification. Terminology
+WE 15	usage		Monographs and Serials
+WE 16	caption	1	Tables. Statistics. Surveys
+WE 16	table_g		Table G
+WE 16	usage		Monographs and Serials
+WE 16.1	caption	2	General coverage
+WE 16.1	table_g		Not Table G
+WE 16.1	usage		Monographs and Serials
+WE 17	caption	1	Atlases. Pictorial works
+WE 17	note1		Classify atlases limited to a particular part of the system here also.
+WE 18	caption	1	Education
+WE 18	note1		Classify here works about education.
+WE 18.2	caption	1	Educational materials
+WE 18.2	usage		Monographs and Serials
+WE 18.2	note1		Classify here educational materials, e.g., outlines, questions and answers, programmed instruction, computer-assisted instruction, etc., regardless of format. Classify textbooks, regardless of format, by subject.
+WE 19	caption	1	Schools, departments and faculties of orthopedics
+WE 19	table_g		Table G
+WE 19	usage		Monographs and Serials
+WE 19	note1		Include here works on the history of schools. Classify courses of study, college catalogs, etc., in W 19.5.
+WE 19.1	caption	2	General coverage
+WE 19.1	table_g		Not Table G
+WE 19.1	usage		Monographs and Serials
+WE 20	caption	1	Research (General)
+WE 20	note1		Classify here works about research in general. Classify works about research on a particular subject by subject.
+WE 21	caption	1	Orthopedics, osteology or rheumatology as a profession. Ethics. Peer review
+WE 22	caption	1	Directories
+WE 22	table_g		Table G
+WE 22	usage		Monographs and Serials
+WE 22.1	caption	2	General coverage
+WE 22.1	table_g		Not Table G
+WE 22.1	usage		Monographs and Serials
+WE 23-24	subheading	1	Laboratories, academies, institutes, etc.
+WE 23	caption	2	Collective
+WE 24	caption	2	Individual
+WE 24	cutter		(Cutter from name of institution)
+WE 25	caption	1	Laboratory manuals. Technique
+WE 26	caption	1	Equipment and supplies
+WE 26	note1		Classify catalogs in W 26. Classify works on bone plates and screws in WE 185.
+WE 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+WE 26.5	note1		Classify works on use for special subjects by subject.
+WE 27-28	subheading	1	Hospitals, clinics, dispensaries, etc.
+WE 27	caption	2	Collective
+WE 27	table_g		Table G
+WE 27.1	caption	3	General coverage
+WE 27.1	table_g		Not Table G
+WE 28	caption	2	Individual
+WE 28	cutter		(Cutter from name of hospital)
+WE 28	table_g		Table G
+WE 28.5-28.6	subheading	1	Museums, exhibitions, etc.
+WE 28.5	caption	2	Collective
+WE 28.6	caption	2	Individual
+WE 28.6	cutter		(Cutter from name of museum, etc.)
+WE 28.6	table_g		Table G
+WE 32	caption	1	Laws
+WE 32	table_g		Table G
+WE 32	usage		Monographs and Serials
+WE 32.1	caption	2	General coverage
+WE 32.1	table_g		Not Table G
+WE 32.1	usage		Monographs and Serials
+WE 33	caption	2	Discussion of law
+WE 33	table_g		Table G
+WE 33	usage		Monographs and Serials
+WE 33.1	caption	3	General coverage
+WE 33.1	table_g		Not Table G
+WE 33.1	usage		Monographs and Serials
+WE 39	caption	1	Handbooks. Resource guides
+WE 39	usage		Monographs and Serials
+WE 100	caption	1	General works
+WE 100	note1		Classify works on both the specialty and diseases here. Classify works on the specialty only in WE 21. Classify works on diseases only in WE 140.
+WE 101	caption	1	Anatomy. Histology. Embryology (General)
+WE 102	caption	1	Physiology. Biochemistry
+WE 102	note1		Classify works on muscle physiology only in WE 504.
+WE 103	caption	2	Movement. Locomotion
+WE 104	caption	2	Proprioception. Psychomotor performance
+WE 140	caption	1	Diseases (General)
+WE 141	caption	2	Examination. Diagnosis. Diagnostic methods. Monitoring
+WE 141	note1		Classify material on a specific site with the site.
+WE 168-190	range		Orthopedic Procedures
+WE 168	caption	1	Orthopedic procedures (General or not elsewhere classified)
+WE 168	note1		Classify works on orthopedics as a profession in WE 21.
+WE 170	caption	2	Amputation
+WE 170	note1		Classify here all works on amputation regardless of site.
+WE 172	caption	2	Artificial limbs
+WE 172	note1		Classify catalogs in W 26.
+WE 175	caption	2	Dislocations. Sprains
+WE 180	caption	2	Fractures (General or not elsewhere classified)
+WE 180	note1		For osteoporotic fractures see WE 250.
+WE 182	caption	3	Open fractures
+WE 185	caption	3	Fracture fixation
+WE 190	caption	2	Bone transplantation
+WE 200-259	range		Bones
+WE 200	caption	1	Bone and bones (General)
+WE 200	note1		Include works on structure and function of bones in general. Classify works on specific bones with part or system involved.
+WE 202	caption	2	Bone physiology
+WE 225	caption	2	Bone diseases (General or not elsewhere classified)
+WE 225	note1		Classify works on eosinophilic granuloma in WH 650.
+WE 250	caption	3	Congenital abnormalities. Disorders of metabolism, growth, or development
+WE 250	note1		Classify works on abnormalities of specific bones or regions with the bone or region. Classify works on systemic metabolic disorders involving the bones in WD 200-205.5.
+WE 251	caption	3	Osteomyelitis and other infectious bone diseases
+WE 253	caption	4	Osteoarticular tuberculosis
+WE 258	caption	3	Neoplasms
+WE 258	note1		Classify works on neoplasms of specific bones by site.
+WE 259	caption	3	Osteochondritis. Osteochondrosis
+WE 300-400	range		Joint and Connective Tissues
+WE 300	caption	1	Joints. Ligaments. Synovial membranes and fluid. Cartilage
+WE 300	note1		Classify works on specific sites by site.
+WE 304	caption	2	Joint diseases
+WE 312	caption	3	Surgery
+WE 312	note1		Classify arthroplasty of a specific joint with the joint.
+WE 344	caption	3	Arthritis
+WE 346	caption	4	Rheumatoid arthritis. Ankylosis
+WE 346	note1		Cf. WU 140 Temporomandibular joint ankylosis; WE 725 Ankylosing spondylitis.
+WE 348	caption	4	Degenerative joint disease. Osteoarthritis
+WE 350	caption	4	Gout
+WE 400	caption	2	Synovial bursa. Bursitis
+WE 500-600	range		Muscles and Tendons
+WE 500	caption	1	Muscles (General). Fascia
+WE 500	note1		Include works on structure and function. Classify works on diseases in general in WE 550. Classify works on specific muscles with part or system involved.
+WE 504	caption	2	Muscle physiology
+WE 510	caption	2	Trigger points
+WE 544	caption	2	Rheumatic diseases
+WE 545	caption	2	Contracture
+WE 545	note1		Classify works on muscle contraction in WE 500; on muscle cramp and myoclonus in WE 550.
+WE 550	caption	2	Muscular diseases. Neuromuscular diseases (General or not elsewhere classified)
+WE 550	note1		Classify works on neuromuscular diseases of the eye in WW 400-475.
+WE 552	caption	3	Amyotrophic lateral sclerosis
+WE 555	caption	3	Myasthenia gravis
+WE 559	caption	3	Muscular dystrophies
+WE 560	caption	1	Electromyography
+WE 600	caption	1	Tendons
+WE 700-708	range		Head and Neck
+WE 700	caption	1	Head and neck
+WE 705	caption	2	Head. Face
+WE 705	note1		Cf. WU 101-102 works for the dentist. Classify works on the jaw in WU; on the temporal bone written for the otolaryngologist in WV 201.
+WE 706	caption	2	Head and neck injuries
+WE 706	note1		Classify works on bone and soft tissue injuries of the face and skull here; classify works which include brain injury at WL 354; classify works on neck injuries alone at WE 708.
+WE 707	caption	2	Head and neck neoplasms
+WE 707	note1		Classify here works on the head and neck or the skull.
+WE 708	caption	2	Neck
+WE 710-760	range		Torso
+WE 710	caption	1	Torso (General or not elsewhere classified)
+WE 715	caption	2	Thorax
+WE 715	note1		Classify works on anatomy and physiology here as well as those on bone disorders and malformations. Classify works on organs or systems within the thoracic cavity, as well as thoracic surgery, in WF.
+WE 720	caption	2	Back
+WE 725	caption	3	Spine. Vertebrae
+WE 725	note1		Cf. Spinal cord WL 400-405; classify works on lumbar and sacral vertebrae in WE 750.
+WE 727	caption	4	Spinal diseases
+WE 727	note1		Cf. Spinal cord diseases WL 402-403. Classify works on spinal tuberculosis in WE 253.
+WE 730	caption	5	Congenital abnormalities
+WE 735	caption	5	Spinal curvatures
+WE 737	caption	5	Spinal injuries
+WE 740	caption	4	Intervertebral discs
+WE 750	caption	3	Lumbosacral region. Sacrococcygeal region
+WE 755	caption	4	Low back pain. Sciatica
+WE 760	caption	2	Pelvis
+WE 760	note1		Classify works on gynecological aspects of the pelvis in WP 155.
+WE 800-886	range		Extremities
+WE 800	range		General Extremities
+WE 800	caption	1	Extremities
+WE 805-835	range		Upper Extremity
+WE 805	caption	2	Upper extremity
+WE 810	caption	3	Shoulder. Upper arm
+WE 812	caption	3	Axilla
+WE 820	caption	3	Elbow. Forearm
+WE 830	caption	3	Wrist. Hand
+WE 832	caption	4	Hand infections. Hand injuries
+WE 833	caption	4	Hand deformities
+WE 835	caption	3	Fingers
+WE 850-886	range		Lower Extremity
+WE 850	caption	2	Lower extremity
+WE 850	note1		Classify works on varicose veins in WG 620.
+WE 855	caption	3	Hip. Upper leg
+WE 860	caption	4	Hip joint
+WE 862	caption	4	Hip replacement
+WE 865	caption	4	Femur. Thigh
+WE 870	caption	3	Knee. Lower leg
+WE 872	caption	4	Knee and knee joint injuries
+WE 874	caption	4	Knee replacement
+WE 880	caption	3	Ankle. Foot. Toes
+WE 882	caption	4	Ankle injuries. Foot injuries. Toe injuries
+WE 883	caption	4	Foot deformities
+WE 886	caption	5	Flatfoot
+WE 890	range		Podiatry
+WE 890	caption	1	Podiatry

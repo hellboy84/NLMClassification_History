@@ -1,0 +1,114 @@
+number	element	level	content
+WT	schedule		Geriatrics. Chronic Disease
+WT	schedule.note1		Classify works on geriatric nursing in WY 152.
+WT 1-39	range		Reference Works
+WT 1	caption	1	Organizations. Societies (General or not elsewhere classified)
+WT 1	cutter		(Cutter from name of organization or society)
+WT 1	table_g		Table G
+WT 1	usage		Monographs and Serials
+WT 1	note1		Includes membership lists issued serially or separately. Classify directories in WT 22. Classify annual reports, journals, etc., in W1. For academies and institutes, see WT 23-24.
+WT 5-7	subheading	1	Collected works (General)
+WT 5	caption	2	By several authors
+WT 7	caption	2	By individual authors
+WT 9	caption	1	Addresses. Essays. Lectures (General)
+WT 11	caption	1	History
+WT 11	table_g		Table G
+WT 11.1	caption	2	General coverage
+WT 11.1	table_g		Not Table G
+WT 13	caption	1	Dictionaries. Encyclopedias
+WT 13	usage		Monographs and Serials
+WT 15	caption	1	Classification. Terminology
+WT 15	usage		Monographs and Serials
+WT 16	caption	1	Tables. Statistics. Surveys
+WT 16	table_g		Table G
+WT 16	usage		Monographs and Serials
+WT 16.1	caption	2	General coverage
+WT 16.1	table_g		Not Table G
+WT 16.1	usage		Monographs and Serials
+WT 17	caption	1	Atlases. Pictorial works
+WT 17	note1		Cf. QZ 17 for tissue pathology of disease.
+WT 18	caption	1	Education
+WT 18	note1		Classify here works about education.
+WT 18.2	caption	1	Educational materials
+WT 18.2	usage		Monographs and Serials
+WT 18.2	note1		Classify here educational materials, e.g., outlines, questions and answers, programmed instruction, computer-assisted instruction, etc., regardless of format. Classify textbooks, regardless of format, by subject.
+WT 19	caption	1	Schools, departments, and faculties of geriatrics
+WT 19	table_g		Table G
+WT 19	usage		Monographs and Serials
+WT 19	note1		Include here works on the history of schools. Classify courses of study, catalogs, etc., in W 19.5.
+WT 19.1	caption	2	General coverage
+WT 19.1	table_g		Not Table G
+WT 19.1	usage		Monographs and Serials
+WT 20	caption	1	Research (General)
+WT 20	note1		Classify here works about research in general. Classify works about research on a particular subject by subject.
+WT 21	caption	1	Geriatrics as a profession. Ethics. Peer review
+WT 22	caption	1	Directories
+WT 22	table_g		Table G
+WT 22	usage		Monographs and Serials
+WT 22.1	caption	2	General coverage
+WT 22.1	table_g		Not Table G
+WT 22.1	usage		Monographs and Serials
+WT 23-24	subheading	1	Laboratories, academies, institutes, etc.
+WT 23	caption	2	Collective
+WT 24	caption	2	Individual
+WT 24	cutter		(Cutter from name of institution)
+WT 25	caption	1	Laboratory manuals. Technique
+WT 26	caption	1	Equipment and supplies
+WT 26	note1		Classify catalogs in W 26.
+WT 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+WT 26.5	note1		Classify works on use for special subjects by subject.
+WT 27-28	subheading	1	Hospitals, dispensaries, clinics, old age homes, etc.
+WT 27	caption	2	Collective
+WT 27	table_g		Table G
+WT 27.1	caption	3	General coverage
+WT 27.1	table_g		Not Table G
+WT 28	caption	2	Individual
+WT 28	cutter		(Cutter from name of hospital)
+WT 28	table_g		Table G
+WT 28.5-28.6	subheading	1	Museums, exhibitions, etc.
+WT 28.5	caption	2	Collective
+WT 28.6	caption	2	Individual
+WT 28.6	cutter		(Cutter from name of museum, etc.)
+WT 28.6	table_g		Table G
+WT 29	caption	1	Senior centers, day care centers and programs
+WT 29	table_g		Table G
+WT 29.1	caption	2	General coverage
+WT 29.1	table_g		Not Table G
+WT 30	caption	1	Surveys. Medicosocial problems of gerontology and chronic disease
+WT 31	caption	1	Health services. Medical care plans. Long-term care
+WT 31	note1		Include here works on Medicare. Classify works on nursing care only in WY 152.
+WT 32	caption	1	Laws
+WT 32	table_g		Table G
+WT 32	usage		Monographs and Serials
+WT 32.1	caption	2	General coverage
+WT 32.1	table_g		Not Table G
+WT 32.1	usage		Monographs and Serials
+WT 33	caption	2	Discussion of law
+WT 33	table_g		Table G
+WT 33	usage		Monographs and Serials
+WT 33.1	caption	3	General coverage
+WT 33.1	table_g		Not Table G
+WT 33.1	usage		Monographs and Serials
+WT 39	caption	1	Handbooks. Resource guides
+WT 39	usage		Monographs and Serials
+WT 100-166	range		Geriatrics
+WT 100	caption	1	General works
+WT 100	note1		Classify works on specific diseases with the disease in other schedules; on nursing of specific diseases in WY 152; on anesthesia in WO 445; on surgery in WO 950.
+WT 104	caption	1	Aging process
+WT 104	note1		Classify works on aging tissue here. Classify works on the aging organ or system with the organ or system.
+WT 115	caption	1	Nutritional requirements. Nutrition disorders
+WT 116	caption	1	Longevity. Life expectancy. Death
+WT 116	note1		Cf. WS 200 for death of children, and other specific topics related to death, e.g., Attitude to death BF 789.D4, etc.
+WT 120	caption	1	Popular works (General). Geriatric hygiene
+WT 120	note1		Include here autobiographical case histories. Example: Mills. Notings of a nonogenarian. Classify popular works on a particular subject by subject.
+WT 141	caption	1	Physical examination. Diagnosis. Diagnostic methods. Monitoring
+WT 145	caption	1	Geriatric psychology. Mental health
+WT 145	note1		Classify works on geriatric psychiatry in WT 150.
+WT 150	caption	1	Geriatric psychiatry. Mental disorders of aging
+WT 150	note1		Classify works on specific disorders with the disorder; on geriatric psychology in WT 145.
+WT 155	caption	2	Senile dementia. Alzheimer's disease
+WT 155	note1		Cf. WM 220 for dementia and presenile dementia.
+WT 166	caption	1	Therapeutics (General or not elsewhere classified)
+WT 500	range		Chronic Disease
+WT 500	range.note1		For children and adolescents, see WS 210.
+WT 500	caption	1	General works

@@ -1,0 +1,164 @@
+number	element	level	content
+WD	schedule		Disorders of Systemic, Metabolic or Environmental Origin, etc.
+WD	schedule.note1		The WD schedule consists of a series of sections which deal with subjects that cannot be readily integrated into other schedules because of the underlying framework of the Classification.
+WD	schedule.note2		Classify works on history of societies in the general number for each section.
+WD 100-175	range		Nutrition Disorders
+WD 100-175	range.note1		Classify works on nutrition disorders in infancy and childhood in WS 115-130; in the aged in WT 115. Classify works on nutrition disorders as a cause of disease in QZ 105.
+WD 100	caption	1	General works
+WD 100	note1		Classify here works on particular nutrition disorders not included below or elsewhere classified.
+WD 101	caption	1	Handbooks. Resource guides
+WD 101	usage		Monographs and Serials
+WD 105	caption	1	Deficiency diseases (General or not elsewhere classified)
+WD 105	note1		Classify works on deficiency of hormones in WK; on deficiencies as etiological factors in particular diseases with the disease.
+WD 110	caption	2	Vitamin A deficiency
+WD 110	note1		(e.g., Night blindness)
+WD 120	caption	2	Vitamin B deficiency
+WD 122	caption	3	Thiamine deficiency
+WD 122	note1		(e.g., Beriberi)
+WD 124	caption	3	Riboflavin deficiency
+WD 126	caption	3	Pellagra
+WD 140	caption	2	Ascorbic acid deficiency
+WD 140	note1		(e.g., Scurvy)
+WD 145	caption	2	Vitamin D deficiency
+WD 145	note1		(e.g., Rickets)
+WD 150	caption	2	Vitamin E deficiency
+WD 155	caption	2	Vitamin K deficiency
+WD 175	caption	1	Celiac disease. Sprue
+WD 200-226	range		Metabolic Diseases
+WD 200-200.1	range		General Metabolic Diseases
+WD 200	caption	1	General works
+WD 200	note1		Classify works on diabetes and related conditions in WK; on achlorhydria in WI 308.
+WD 200.1	caption	1	Handbooks. Resource guides
+WD 200.1	usage		Monographs and Serials
+WD 200.5-214	range		Specific Metabolic Diseases
+WD 200.5	caption	1	Specific diseases or groups of diseases not classified elsewhere, A-Z
+WD 200.5.C2	caption	2	Calcium metabolism disorders
+WD 200.5.C2	note1		Classify works on deficiency diseases in WD 100-175.
+WD 200.5.G6	caption	2	Glucose metabolism disorders
+WD 200.5.G6	note1		Classify works on diabetes mellitus in WK 810-850.
+WD 200.5.H5	caption	2	Hyperammonemia
+WD 200.5.H8	caption	2	Lipid metabolism disorders
+WD 200.5.H8	note1		Classify inborn errors in WD 205.5.L5.
+WD 200.5.H9	caption	2	Hyperprolactinemia
+WD 200.5.I7	caption	2	Iron metabolism disorders
+WD 200.5.M2	caption	2	Malabsorption syndromes
+WD 200.5.M2	note1		Classify works on celiac disease and sprue in WD 175. Classify works for the gastroenterologist in WI 500.
+WD 200.5.M6	caption	2	Mitochondrial diseases
+WD 200.5.P4	caption	2	Phosphorus metabolism disorders
+WD 200.5.P7	caption	2	Protein-losing enteropathies
+WD 205	caption	1	Inborn errors of metabolism (General)
+WD 205	note1		Classify works on the hemolytic anemias in WH 170; on chronic idiopathic jaundice in WI 703; on errors of renal tubular transport in WJ 301.
+WD 205.5	caption	2	Specific errors or groups of errors not elsewhere classified, A-Z
+WD 205.5.A5	caption	3	Amino acid metabolism
+WD 205.5.A5	note1		Classify works on albinism in WR 265.
+WD 205.5.A6	caption	3	Amyloidosis
+WD 205.5.C2	caption	3	Carbohydrate metabolism
+WD 205.5.H9	caption	3	Hyperbilirubinemia, Hereditary
+WD 205.5.L5	caption	3	Lipid metabolism
+WD 205.5.M3	caption	3	Metal metabolism (General)
+WD 205.5.M3	note1		Classify works on specific disorders separately.
+WD 205.5.M4	caption	3	Minerals
+WD 205.5.P2	caption	3	Paralyses, Familial periodic
+WD 205.5.P6	caption	3	Porphyrias
+WD 205.5.P8	caption	3	Purine-pyrimidine metabolism
+WD 205.5.P8	note1		Classify works on gout in WE 350.
+WD 205.5.X2	caption	3	Xanthomatosis
+WD 210	caption	1	Overweight. Obesity
+WD 210	note1		Classify works on weight reduction diets here or in WD 212 below.
+WD 212	caption	2	Popular works
+WD 214	caption	1	Adiposis dolorosa. Lipomatosis. Lipodystrophy
+WD 214	note1		Classify works on panniculitis in WR 220; on lipochondrodystrophy in WD 205.5.C2.
+WD 220-226	range		Water-Electrolyte Imbalance
+WD 220	caption	1	Water-electrolyte imbalance. Acid-base imbalance
+WD 220	note1		Classify works on water-electrolyte balance and acid base equilibrium in QU 105.
+WD 222	caption	2	Acidosis
+WD 222	note1		Classify works on diabetic acidosis in WK 830; on renal tubular acidosis in WJ 301; on respiratory acidosis in WF 140.
+WD 226	caption	2	Alkalosis
+WD 300-380	range		Immunologic and Collagen Diseases. Hypersensitivity
+WD 300-380	range.note1		This schedule is for works on diseases that are largely systemic. Classify works on the hematologic diseases in WH; on disorders associated with transplantation in WO 680; on phagocytic bactericidal dysfunction and associated conditions in QW 690.
+WD 300	caption	1	General works
+WD 300	note1		Classify works on asthma in WF 553; on hay fever in WV 335; on dermatitis in WR 160; on respiratory hypersensitivity in WF 150.
+WD 301	caption	1	Handbooks. Resource guides
+WD 301	usage		Monographs and Serials
+WD 305	caption	1	Autoimmune diseases (General)
+WD 308	caption	1	Immune complex disease. Immunologic deficiency syndromes (General or not elsewhere classified)
+WD 308	note1		Classify works on acquired immunodeficiency syndrome (AIDS) and other HIV infections in WC 503-503.7.
+WD 310	caption	1	Food hypersensitivity
+WD 320	caption	1	Drug hypersensitivity
+WD 330	caption	1	Serum sickness
+WD 375	caption	1	Collagen diseases and other connective tissue diseases (General)
+WD 375	note1		Cf. WE 346 Rheumatoid arthritis; WG 240 Rheumatic heart disease; WC 220 Rheumatic fever; WG 518 Periarteritis nodosa; WG 520 Thromboangiitis obliterans; WD 380 Lupus erythematosus, Systemic; WR 260 Scleroderma, Systemic.
+WD 380	caption	1	Systemic lupus erythematosus
+WD 380	note1		Cf. WR 152 Cutaneous lupus; WR 245 Lupus vulgaris.
+WD 400-430	range		Animal Poisons
+WD 400-430	range.note1		Classify here works about animal poisons, poisonous animals, and bites and stings (general or not elsewhere classified). Classify works about diseases caused by animals with the disease.
+WD 400	caption	1	General works
+WD 401	caption	1	Handbooks. Resource guides
+WD 401	usage		Monographs and Serials
+WD 405	caption	1	Marine forms
+WD 410	caption	1	Reptiles
+WD 420	caption	1	Spiders. Scorpions. Centipedes. Leeches
+WD 430	caption	1	Insects
+WD 500-530	range		Plant Poisons
+WD 500-530	range.note1		Classify here works about toxic plants and plant poisoning (general or not elsewhere classified).
+WD 500-530	range.note2		Classify works about specific plants and diseases caused by plants under the plant or disease.
+WD 500	caption	1	General works
+WD 500	note1		Cf. QV 627 Organic poisons.
+WD 501	caption	1	Handbooks. Resource guides
+WD 501	usage		Monographs and Serials
+WD 505	caption	1	Ergotism
+WD 515	caption	1	Favism
+WD 520	caption	1	Mushroom poisoning
+WD 530	caption	1	Milk sickness
+WD 600-670	range		Disorders and Injuries of Environmental Origin
+WD 600	caption	1	General works
+WD 600	note1		Classify material on burns in WO 704; on blast injuries in WO 820; on radiation injuries in WN 610.
+WD 601	caption	1	Handbooks. Resource guides
+WD 601	usage		Monographs and Serials
+WD 602	caption	1	Electric injuries
+WD 605	caption	1	Non-ionizing radiation injuries (General)
+WD 610	caption	1	Heat stress disorders
+WD 630	caption	1	Motion sickness
+WD 630	note1		(e.g., Seasickness. Airsickness)
+WD 640	caption	1	Vibration disorders (General)
+WD 640	note1		Classify works on aviation effects in WD 735; on control in industry in WA 470; on therapeutic use in WB 535
+WD 650	caption	1	High air pressure. Submarine medicine
+WD 655	caption	2	Anoxia
+WD 655	note1		Cf. WF 143 Respiratory symptoms; WD 715 Aviation medicine.
+WD 670	caption	1	Hypothermia. Cold injury
+WD 670	note1		Classify here works written for the practicing physician, such as those on diagnosis, treatment, etc.
+WD 670	note2		Classify works on studies of normal physiological effects of cold in QT 160; on induced hypothermia in WO 350
+WD 700-745	range		Aviation Medicine
+WD 700-745	range.note1		Classify works combining both atmospheric and space flight in WD 700-745; on Space flight alone in WD 750-758. Classify here works on diseases associated with high altitude on earth as well as in the air.
+WD 700	caption	1	General works
+WD 700	note1		Classify material on aerotitis media in WV 232; on vision in WW.
+WD 701	caption	1	Handbooks. Resource guides
+WD 701	usage		Monographs and Serials
+WD 703	caption	1	Dictionaries. Encyclopedias
+WD 703	usage		Monographs and Serials
+WD 704	caption	1	Research (General)
+WD 704	note1		Classify here works about research in general, in aviation medicine alone or in aviation medicine and space medicine combined. Classify works about research in space medicine alone in WD 751. Classify works about research on a particular subject, by subject.
+WD 705	caption	1	Personnel selection and fitness. Physical standards
+WD 710	caption	1	Altitude effects
+WD 712	caption	2	Decompression sickness
+WD 715	caption	2	Anoxia. Inert gas narcosis
+WD 720	caption	1	Speed. Acceleration. Deceleration. Gravitation. Rotation
+WD 720	note1		(e.g., G force) Classify works on airsickness in WD 630.
+WD 730	caption	1	Psychological aspects
+WD 730	note1		(e.g., Fear. Stress)
+WD 735	caption	1	Fatigue. Effect of noise. Effect of vibration
+WD 740	caption	1	Aviation accidents. Protective devices
+WD 745	caption	1	Aviation dentistry
+WD 750-758	range		Space Medicine
+WD 750	caption	1	General works (including works on broad aspects of space flight)
+WD 751	caption	1	Research (General)
+WD 751	note1		Classify works about research on a particular subject by subject.
+WD 751.6	caption	1	Informatics. Automatic data processing. Computers (General)
+WD 751.6	note1		Classify works on use for special subjects by subject.
+WD 752	caption	1	Physiological aspects
+WD 754	caption	1	Psychological aspects
+WD 754	note1		(e.g., Fear. Stress)
+WD 756	caption	1	Closed ecological systems
+WD 758	caption	1	Extraterrestrial environment
+WD 800	range		Naval Medicine
+WD 800	caption	1	General works

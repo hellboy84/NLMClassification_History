@@ -1,0 +1,141 @@
+number	element	level	content
+WH	schedule		Hemic and Lymphatic Systems
+WH	schedule.note1		Classify general works on the hemic and lymphatic systems and their diseases in children in WS 300.
+WH	schedule.note2		Classify works on hemic and lymphatic disease nursing and nursing of patients with specific hemic or lymphatic diseases in WY 152.5.
+WH 1-100	range		Reference Works. General Works
+WH 1	caption	1	Organizations. Societies (General or not elsewhere classified)
+WH 1	cutter		(Cutter from name of organization or society)
+WH 1	table_g		Table G
+WH 1	usage		Monographs and Serials
+WH 1	note1		Includes membership lists issued serially or separately. Classify directories in WH 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see WH 23-24.
+WH 5-7	subheading	1	Collected works (General)
+WH 5	caption	2	By several authors
+WH 7	caption	2	By individual authors
+WH 9	caption	1	Addresses. Essays. Lectures (General)
+WH 11	caption	1	History
+WH 11	table_g		Table G
+WH 11.1	caption	2	General coverage
+WH 11.1	table_g		Not Table G
+WH 13	caption	1	Dictionaries. Encyclopedias
+WH 13	usage		Monographs and Serials
+WH 15	caption	1	Classification. Terminology
+WH 15	usage		Monographs and Serials
+WH 16	caption	1	Tables. Statistics. Surveys
+WH 16	table_g		Table G
+WH 16	usage		Monographs and Serials
+WH 16.1	caption	2	General coverage
+WH 16.1	table_g		Not Table G
+WH 16.1	usage		Monographs and Serials
+WH 17	caption	1	Atlases. Pictorial works
+WH 17	note1		Classify atlases limited to a particular part of the system here also.
+WH 18	caption	1	Education
+WH 18	note1		Classify here works about education.
+WH 18.2	caption	1	Educational materials
+WH 18.2	usage		Monographs and Serials
+WH 18.2	note1		Classify here educational materials, e.g., outlines, questions and answers, programmed instruction, computer-assisted instruction, etc., regardless of format. Classify textbooks, regardless of format, by subject.
+WH 19	caption	1	Schools, departments and faculties of hematology
+WH 19	table_g		Table G
+WH 19	usage		Monographs and Serials
+WH 19	note1		Include here works on the history of schools. Classify courses of study, college catalogs, etc., in W 19.5.
+WH 19.1	caption	2	General coverage
+WH 19.1	table_g		Not Table G
+WH 19.1	usage		Monographs and Serials
+WH 20	caption	1	Research (General)
+WH 20	note1		Classify here works about research in general. Classify works about research on a particular subject by subject.
+WH 21	caption	1	Hematology as a profession. Ethics. Peer review
+WH 22	caption	1	Directories
+WH 22	table_g		Table G
+WH 22	usage		Monographs and Serials
+WH 22.1	caption	2	General coverage
+WH 22.1	table_g		Not Table G
+WH 22.1	usage		Monographs and Serials
+WH 23-24	subheading	1	Institutes, academies. Laboratories of experimental research. Blood banks
+WH 23	caption	2	Collective
+WH 24	caption	2	Individual
+WH 24	cutter		(Cutter from name of institution)
+WH 25	caption	1	Laboratory manuals. Technique
+WH 25	note1		Classify works on laboratory examination of blood in QY 400-490.
+WH 26	caption	1	Equipment and supplies
+WH 26	note1		Classify catalogs in W 26.
+WH 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+WH 26.5	note1		Classify works on use for special subjects by subject.
+WH 27-28	subheading	1	Hospitals, clinics, etc.
+WH 27	caption	2	Collective
+WH 27	table_g		Table G
+WH 27.1	caption	3	General coverage
+WH 27.1	table_g		Not Table G
+WH 28	caption	2	Individual
+WH 28	cutter		(Cutter from name of hospital)
+WH 28	table_g		Table G
+WH 28.5-28.6	subheading	1	Museums, exhibitions, etc.
+WH 28.5	caption	2	Collective
+WH 28.6	caption	2	Individual
+WH 28.6	cutter		(Cutter from name of museum, etc.)
+WH 28.6	table_g		Table G
+WH 32	caption	1	Laws
+WH 32	table_g		Table G
+WH 32	usage		Monographs and Serials
+WH 32.1	caption	2	General coverage
+WH 32.1	table_g		Not Table G
+WH 32.1	usage		Monographs and Serials
+WH 33	caption	2	Discussion of law
+WH 33	table_g		Table G
+WH 33	usage		Monographs and Serials
+WH 33.1	caption	3	General coverage
+WH 33.1	table_g		Not Table G
+WH 33.1	usage		Monographs and Serials
+WH 39	caption	1	Handbooks. Resource guides
+WH 39	usage		Monographs and Serials
+WH 100	caption	1	General works
+WH 100	note1		Classify works on specialty and on the specialty and diseases here. Classify works on diseases alone in WH 120.
+WH 120-540	range		Hematologic Diseases. Immunologic Factors. Blood Banks
+WH 120	caption	1	Hematologic diseases (General or not elsewhere classified)
+WH 140	caption	1	Hematopoietic system and hematopoiesis. Developmental theories. Blood cells (General)
+WH 140	note1		Classify material on blood chemical analysis in QY 450.
+WH 150	caption	1	Erythrocytes
+WH 155	caption	2	Anemia
+WH 155	note1		Classify works on neonatal anemia in WS 420; on splenic anemia in WH 600; on blood group incompatibility in WH 420.
+WH 160	caption	3	Hypochromic anemia
+WH 165	caption	3	Macrocytic anemia. Pernicious anemia
+WH 170	caption	3	Hemolytic anemia
+WH 170	note1		(e.g., Sickle cell anemia)
+WH 170	note2		Classify works on favism in WD 515; on hemoglobinuria in WJ 344; on kernicterus in WL 362.
+WH 175	caption	3	Anemias of bone marrow dysfunction
+WH 175	note1		(e.g., Aplastic anemia)
+WH 180	caption	2	Polycythemia. Polycythemia vera
+WH 190	caption	1	Hemoglobin and other hemeproteins. Porphyrins (Associated with hemoglobin)
+WH 190	note1		Classify general works on porphyrins in QU 110; on porphyria in WD 205.5.P6.
+WH 200	caption	1	Leukocytes. Leukocyte disorders (General)
+WH 250	caption	1	Leukemia
+WH 300	caption	1	Blood platelets
+WH 310	caption	1	Mechanism of blood coagulation. Hemostasis
+WH 310	note1		Classify works on blood coagulation disorders in WH 322-325.
+WH 312	caption	1	Hemorrhagic disorders (General)
+WH 312	note1		Classify works on blood platelet disorders in WH 300.
+WH 314	caption	2	Purpura (General)
+WH 315	caption	3	Thrombocytopenic purpura
+WH 320	caption	3	Non-thrombopenic purpuras
+WH 322	caption	2	Blood coagulation disorders (General)
+WH 325	caption	3	Hemophilia. Hemarthrosis
+WH 380	caption	1	Bone marrow. Bone marrow diseases (General or not elsewhere classified)
+WH 380	note1		Cf. WH 175 Anemias; WH 180 Polycythemia vera.
+WH 400	caption	1	Fluid elements. Plasma. Serum. Blood proteins. Blood protein disorders
+WH 400	note1		Classify works on blood chemical analysis in QY 450-490; on inborn errors of protein metabolism in WD 205-205.5. Cf. WH 540 Multiple myeloma.
+WH 420	caption	1	Blood groups. Blood group incompatibility (General)
+WH 420	note1		Classify works on blood typing in QY 415; on medicolegal examination in W 791.
+WH 425	caption	2	Rh-Hr blood group system. Fetal erythroblastosis
+WH 425	note1		Classify works on kernicterus in WL 362.
+WH 450	caption	1	Whole blood. Blood derivatives. Plasma substitutes. Blood expanders
+WH 460	caption	1	Blood bank procedures
+WH 460	note1		(e.g., Procurement, processing, preservation, storage, shipment, etc. Blood donors. Plasmapheresis)
+WH 460	note2		Classify material on blood banks in WH 23 or WH 24; on blood transfusion in WB 356.
+WH 500	caption	1	Hodgkin's disease
+WH 525	caption	1	Hematologic neoplasms (General). Lymphoma
+WH 525	note1		Classify works on hematologic neoplasms in general here. Classify here also works which deal collectively with subjects class in WH 250 Leukemia, WH 500 Hodgkin's disease, and WH 525 Lymphoma.
+WH 540	caption	1	Plasma cell neoplasms
+WH 600-700	range		Lymphatic System
+WH 600	caption	1	Spleen
+WH 650	caption	1	Reticuloendothelial system
+WH 650	note1		Classify works on the lipoidoses alone in WD 205.5.L5.
+WH 700	caption	1	Lymphatic system. Lymphatic diseases (General)
+WH 700	note1		Classify works on cells in general in WH 140; on blood cells by type in the numbers provided above.

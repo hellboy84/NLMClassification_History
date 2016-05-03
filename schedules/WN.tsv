@@ -1,0 +1,157 @@
+number	element	level	content
+WN	schedule		Radiology. Diagnostic Imaging
+WN	schedule.note1		Classify here general diagnostic uses of ultrasound and magnetic resonance imaging.
+WN	schedule.note2		Classify material on ionizing radiation used in the diagnosis and treatment of a specific disease, organ or system with the disease, organ or system.
+WN	schedule.note3		Classify material on non-ionizing radiation in WB or other appropriate numbers.
+WN 1-160	range		Reference Works. Diagnostic Technology
+WN 1	caption	1	Organizations. Societies (General or not elsewhere classified)
+WN 1	cutter		(Cutter from name of organization or society)
+WN 1	table_g		Table G
+WN 1	usage		Monographs and Serials
+WN 1	note1		Includes membership lists issued serially or separately. Classify directories in WN 22. Classify annual reports, journals, etc., in W1. For academies and institutes, see WN 23-24.
+WN 5-7	subheading	1	Collected works (General)
+WN 5	caption	2	By several authors
+WN 7	caption	2	By individual authors
+WN 9	caption	1	Addresses. Essays. Lectures (General)
+WN 11	caption	1	History
+WN 11	table_g		Table G
+WN 11.1	caption	2	General coverage
+WN 11.1	table_g		Not Table G
+WN 13	caption	1	Dictionaries. Encyclopedias
+WN 13	usage		Monographs and Serials
+WN 15	caption	1	Classification. Terminology
+WN 15	usage		Monographs and Serials
+WN 16	caption	1	Tables. Statistics. Surveys
+WN 16	table_g		Table G
+WN 16	usage		Monographs and Serials
+WN 16.1	caption	2	General coverage
+WN 16.1	table_g		Not Table G
+WN 16.1	usage		Monographs and Serials
+WN 17	caption	1	Atlases. Pictorial works
+WN 17	note1		Classify atlases limited to a particular radiological subject here also.
+WN 18	caption	1	Education
+WN 18	note1		Classify here works about education.
+WN 18.2	caption	1	Educational materials
+WN 18.2	usage		Monographs and Serials
+WN 18.2	note1		Classify here educational materials, e.g., outlines, questions and answers, programmed instruction, computer-assisted instruction, etc., regardless of format. Classify textbooks, regardless of format, by subject.
+WN 19	caption	1	Schools, departments, and faculties of radiology
+WN 19	table_g		Table G
+WN 19	usage		Monographs and Serials
+WN 19	note1		Include here works on the history of schools. Classify courses of study, catalogs, etc., in W 19.5.
+WN 19.1	caption	2	General coverage
+WN 19.1	table_g		Not Table G
+WN 19.1	usage		Monographs and Serials
+WN 20	caption	1	Research (General)
+WN 20	note1		Classify here works about research in general. Classify works about research on a particular subject by subject.
+WN 21	caption	1	Radiology as a profession. Ethics. Peer review
+WN 22	caption	1	Directories
+WN 22	table_g		Table G
+WN 22	usage		Monographs and Serials
+WN 22.1	caption	2	General coverage
+WN 22.1	table_g		Not Table G
+WN 22.1	usage		Monographs and Serials
+WN 23-24	subheading	1	Radiological laboratories, academies, institutes, etc.
+WN 23	caption	2	Collective
+WN 24	caption	2	Individual
+WN 24	cutter		(Cutter from name of institution)
+WN 25	caption	1	Laboratory manuals. Technique
+WN 26	caption	1	[This number not used]
+WN 26	note1		Classify works on equipment in WN 150; catalogs of equipment in W 26.
+WN 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+WN 26.5	note1		Classify works on use for special subjects by subject.
+WN 27-28	subheading	1	Hospitals, clinics, etc.
+WN 27	caption	2	Collective
+WN 27	table_g		Table G
+WN 27.1	caption	3	General coverage
+WN 27.1	table_g		Not Table G
+WN 28	caption	2	Individual
+WN 28	cutter		(Cutter from name of hospital)
+WN 28	table_g		Table G
+WN 28.5-28.6	subheading	1	Museums, exhibitions, etc.
+WN 28.5	caption	2	Collective
+WN 28.6	caption	2	Individual
+WN 28.6	cutter		(Cutter from name of museum, etc.)
+WN 28.6	table_g		Table G
+WN 32	caption	1	Laws
+WN 32	table_g		Table G
+WN 32	usage		Monographs and Serials
+WN 32.1	caption	2	General coverage
+WN 32.1	table_g		Not Table G
+WN 32.1	usage		Monographs and Serials
+WN 33	caption	2	Discussion of law
+WN 33	table_g		Table G
+WN 33	usage		Monographs and Serials
+WN 33.1	caption	3	General coverage
+WN 33.1	table_g		Not Table G
+WN 33.1	usage		Monographs and Serials
+WN 39	caption	1	Handbooks. Resource guides
+WN 39	usage		Monographs and Serials
+WN 100	caption	1	General works. Stereoscopy. Electrokymography
+WN 105	caption	1	Ionizing radiation
+WN 110	caption	1	Health physics
+WN 110	note1		Include here works on the physics of radiation and nuclear medicine.
+WN 150	caption	1	Equipment and supplies
+WN 150	note1		Classify works on use of radiation counters, etc., in radiation protection in WN 650. Classify catalogs in W 26.
+WN 160	caption	1	Technology. Contrast media (General or not elsewhere classified)
+WN 160	note1		(e.g., Positioning)
+WN 160	note2		Classify works on laboratory techniques in WN 25.
+WN 180-240	range		Diagnostic Imaging. Radiography
+WN 180-240	range.note1		Classify works on diagnosis of a system, region or organ with the specific area.
+WN 180	caption	1	Diagnostic imaging (General or not elsewhere classified)
+WN 180	note1		Classify pediatric diagnostic imaging in WN 240.
+WN 185	caption	1	Magnetic resonance imaging
+WN 190	caption	1	Molecular imaging
+WN 195	caption	1	Optical imaging
+WN 200	caption	1	Radiography (General or not elsewhere classified)
+WN 200	note1		Classify pediatric radiography in WN 240.
+WN 203	caption	1	Radionuclide imaging
+WN 205	caption	1	Thermography
+WN 206	caption	1	Tomography
+WN 208	caption	1	Ultrasonography
+WN 210	caption	1	Foreign body localization
+WN 220	caption	1	Fluoroscopy
+WN 230	caption	1	Dental diagnostic imaging (General or not elsewhere classified)
+WN 230	note1		Classify pediatric dental diagnostic imaging in WN 240.
+WN 240	caption	1	Pediatric diagnostic imaging (General or not elsewhere classified)
+WN 240	note1		Classify specific imaging techniques with the technique. Classify works on imaging of a system or organs of the system in WS 260-342.
+WN 250-250.6	range		Radiotherapy
+WN 250	caption	1	General works
+WN 250.5	caption	2	Special types, A-Z
+WN 250.5.B7	caption	3	Brachytherapy
+WN 250.5.P7	caption	3	Proton therapy
+WN 250.5.R15	caption	3	Radiosurgery
+WN 250.5.R2	caption	3	Radiotherapy, Computer-assisted
+WN 250.5.R3	caption	3	Radiotherapy, High-energy
+WN 250.5.X7	caption	3	X-ray therapy
+WN 250.6	caption	1	Radiotherapy dosage
+WN 300-340	range		Radium
+WN 300	caption	1	General works
+WN 340	caption	1	Therapeutic use
+WN 340	note1		(e.g., Use of radon seeds, radium needles, etc.)
+WN 415-665	range		Radioactivity (Excluding Roentgen Rays and Radium)
+WN 415-665	range.note1		Classify here works on specific elements as well as general works. Classify works on medical applications for a specific disease or organ with the disease or organ.
+WN 415-420	range		General Radioactivity
+WN 415	caption	1	Biological aspects of nuclear medicine and atomic energy (General)
+WN 415	note1		Classify works dealing with physical aspects in QC.
+WN 420	caption	1	Radioisotopes. Radioactive elements
+WN 420	note1		Classify works on medical applications in WN 440-450.
+WN 440-450	range		Nuclear Medicine
+WN 440	caption	1	Nuclear medicine
+WN 445	caption	2	Diagnosis
+WN 445	note1		Classify works on radionuclide imaging in WN 203.
+WN 450	caption	2	Therapeutics
+WN 600-650	range		Radiation Effects. Radiation Protection
+WN 600	caption	1	Radiobiology. Radiologic health
+WN 600	note1		Classify here works on general effects of ionizing radiation to man, animals, and plant life. Classify works on the effects of non-ionizing radiation on humans in QT 162.U4.
+WN 610	caption	1	Radiation injuries
+WN 610	note1		Classify general works on radiation-induced abnormalities in QS 681.
+WN 612	caption	2	Food contamination
+WN 615	caption	2	Radioactive pollution and pollutants (General)
+WN 615	note1		Classify works on non-radioactive pollution in WA 754 for general air pollution; in WA 450 for industrial air pollution; in WA 785 for soil pollution; and WA 689 for water pollution.
+WN 620	caption	2	Injurious effects on man and animals
+WN 630	caption	2	Injurious effects on plant life (related to human ecology)
+WN 650	caption	1	Radiation protection
+WN 650	note1		Cf. WA 788 Industrial wastes.
+WN 660-665	range		Radiometry
+WN 660	caption	1	Radiometry
+WN 665	caption	1	Radiation dosage

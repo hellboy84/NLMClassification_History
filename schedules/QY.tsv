@@ -1,0 +1,150 @@
+number	element	level	content
+QY	schedule		Clinical Laboratory Pathology
+QY	schedule.note1		Classify here works on general clinical pathology and diagnostics.
+QY 1-39	range		Reference Works. General Works
+QY 1	caption	1	Organizations. Societies (General or not elsewhere classified)
+QY 1	cutter		(Cutter from name of organization or society)
+QY 1	table_g		Table G
+QY 1	usage		Monographs and Serials
+QY 1	note1		Includes membership lists issued serially or separately. Classify directories in QY 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see QY 23-24.
+QY 4	caption	1	General works
+QY 5-7	subheading	1	Collected works (General)
+QY 5	caption	2	By several authors
+QY 7	caption	2	By individual authors
+QY 9	caption	1	Addresses. Essays. Lectures (General)
+QY 11	caption	1	History
+QY 11	table_g		Table G
+QY 11.1	caption	2	General coverage
+QY 11.1	table_g		Not Table G
+QY 13	caption	1	Dictionaries. Encyclopedias
+QY 13	usage		Monographs and Serials
+QY 15	caption	1	Classification. Terminology
+QY 15	usage		Monographs and Serials
+QY 16	caption	1	Tables. Statistics. Surveys
+QY 16	table_g		Table G
+QY 16	usage		Monographs and Serials
+QY 16.1	caption	2	General coverage
+QY 16.1	table_g		Not Table G
+QY 16.1	usage		Monographs and Serials
+QY 17	caption	1	Atlases. Pictorial works
+QY 18	caption	1	Education
+QY 18	note1		Classify here works about education.
+QY 18.2	caption	1	Educational materials
+QY 18.2	usage		Monographs and Serials
+QY 18.2	note1		Classify here educational materials, e.g., outlines, questions and answers, programmed instruction, computer-assisted instruction, etc., regardless of format. Classify textbooks, regardless of format, by subject.
+QY 19	caption	1	[This number not used]
+QY 19	note1		Classify works on schools of clinical pathology in QZ 19.
+QY 20	caption	1	Research (General)
+QY 20	note1		Classify here works about research in general. Classify works about research on a particular subject by subject.
+QY 21	caption	1	Clinical laboratory science as a profession. Ethics. Peer review
+QY 22	caption	1	Directories of clinical laboratory science
+QY 22	table_g		Table G
+QY 22	usage		Monographs and Serials
+QY 22	note1		Classify directories of all pathologists in QZ 22.
+QY 22.1	caption	2	Directories of clinical laboratory science
+QY 22.1	table_g		Not Table G
+QY 22.1	usage		Monographs and Serials
+QY 23-24	subheading	1	Laboratories, academies, institutes, etc.
+QY 23-24	subheading.note1		Classify here works on clinical laboratories in general. Classify works on research laboratories in general in W 23-24. Classify works on specific types of laboratories in the appropriate schedule, e.g., hospital laboratories in WX 207.
+QY 23	caption	2	Collective
+QY 24	caption	2	Individual
+QY 24	cutter		(Cutter from name of institution)
+QY 25	caption	1	Laboratory manuals (General)
+QY 25	note1		Classify works on specific techniques or tests by type. Classify laboratory manuals on specific clinical techniques with the technique.
+QY 26	caption	1	Equipment and supplies
+QY 26	usage		Monographs and Serials
+QY 26	note1		Classify catalogs here.
+QY 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+QY 26.5	note1		Classify works on use for special subjects by subject.
+QY 27-28	subheading	1	Museums, exhibitions, etc.
+QY 27	caption	2	Collective
+QY 28	caption	2	Individual
+QY 28	cutter		(Cutter from name of museum, etc.)
+QY 28	table_g		Table G
+QY 32	caption	1	Laws
+QY 32	table_g		Table G
+QY 32	usage		Monographs and Serials
+QY 32.1	caption	2	General coverage
+QY 32.1	table_g		Not Table G
+QY 32.1	usage		Monographs and Serials
+QY 33	caption	2	Discussion of law
+QY 33	table_g		Table G
+QY 33	usage		Monographs and Serials
+QY 33.1	caption	3	General coverage
+QY 33.1	table_g		Not Table G
+QY 33.1	usage		Monographs and Serials
+QY 35	caption	1	[This number not used]
+QY 35	note1		Classify works on physical anatomic models and manikins in QS 26; classify digital anatomic models in QS 26.5.
+QY 39	caption	1	Handbooks. Resource guides
+QY 39	usage		Monographs and Serials
+QY 50-60	range		Laboratory Animals
+QY 50	caption	1	Laboratory animals (General or not elsewhere classified)
+QY 50	note1		Classify here works on animals used in research, testing, or teaching, including their anatomy and diseases. Classify general works on animals in QL.
+QY 52	caption	2	Acquisition and transportation
+QY 52	note1		Classify catalogs in QY 26; directories of users and sources for obtaining, in QY 22.
+QY 54	caption	2	Care and breeding
+QY 56	caption	2	Environment
+QY 58	caption	2	Experimental techniques
+QY 58	note1		Classify works on experimental neoplasms in QZ 206.
+QY 60	caption	2	Special classes of animals, A-Z
+QY 60	note1		Include here works on anatomy and diseases of these laboratory animals.
+QY 60.A6	caption	3	Amphibians
+QY 60.B4	caption	3	Birds
+QY 60.C2	caption	3	Cats
+QY 60.D6	caption	3	Dogs
+QY 60.F4	caption	3	Fishes
+QY 60.L3	caption	3	Lagomorpha (Rabbits, etc.)
+QY 60.M2	caption	3	Mammals (General or not elsewhere classified)
+QY 60.P7	caption	3	Primates
+QY 60.R6	caption	3	Rodents
+QY 60.S8	caption	3	Swine
+QY 80-110	range		Laboratory Techniques
+QY 80	caption	1	Clinical laboratory techniques (General)
+QY 90	caption	2	Chemical techniques
+QY 95	caption	2	Cytological techniques
+QY 95	note1		Classify techniques associated with a specific type of cell with the cell.
+QY 100	caption	2	Bacteriological techniques
+QY 102	caption	2	Molecular diagnostic techniques (General)
+QY 102	note1		Classify works on genetic testing in QZ 52.
+QY 105	caption	2	[This number not used]
+QY 105	note1		Classify animal inoculation in QY 100; SF 757.2.
+QY 110	caption	2	Mycological techniques
+QY 118-350	range		Specimen Analysis. Diagnostic Tests
+QY 118-350	range.note1		Classify works on diagnosis of specific diseases with the disease.
+QY 118	caption	1	Specimen handling (General)
+QY 120	caption	1	Sputum culture
+QY 125	caption	1	Saliva tests
+QY 130	caption	1	Gastric analysis
+QY 140	caption	1	Liver function tests (General)
+QY 143	caption	2	[This number not used]
+QY 143	note1		Works on the testing and analysis of bile pigments are classed in QY 140.
+QY 147	caption	2	[This number not used]
+QY 147	note1		Works on liver function tests are classed in QY 140.
+QY 160	caption	1	Stool analysis
+QY 175	caption	1	Kidney function tests
+QY 185	caption	1	Urinalysis
+QY 190	caption	1	Semen analysis
+QY 210	caption	1	Serous fluid analysis
+QY 220	caption	1	Cerebrospinal fluid analysis
+QY 250	caption	1	Immunodiagnostic tests
+QY 250	note1		Cf. QW 525 for techniques of administering other immunologic tests.
+QY 260	caption	2	Diagnostic skin tests
+QY 265	caption	2	Serologic tests (General)
+QY 275	caption	3	Syphilis serodiagnosis
+QY 330	caption	1	Assay of hormones
+QY 335	caption	2	Pregnancy tests
+QY 350	caption	1	Assay of vitamins
+QY 400-490	range		Hematologic Tests. Blood Chemical Analysis
+QY 400	caption	1	Hematologic tests (General)
+QY 400	note1		Classify works on morphology, physiology, and clinical aspects of diseases of blood in WH. Cf. WG for works on the cardiovascular system.
+QY 402	caption	1	Cellular elements
+QY 408	caption	1	Physical examination
+QY 410	caption	1	Coagulation
+QY 415	caption	1	Blood typing
+QY 450	caption	1	Blood chemical analysis
+QY 455	caption	2	Nitrogenous constituents
+QY 465	caption	2	Lipids
+QY 470	caption	2	Blood glucose
+QY 480	caption	2	Inorganic substances
+QY 485	caption	1	[This number not used]
+QY 490	caption	2	Enzymes

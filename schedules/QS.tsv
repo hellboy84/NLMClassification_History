@@ -1,0 +1,204 @@
+number	element	level	content
+QS	schedule		Human Anatomy
+QS	schedule.note1		Classify here general works on normal human anatomy. Works that treat men, women, or children separately are classed here.
+QS	schedule.note2		Classify works on anatomy of a part of the body with the part.
+QS	schedule.note3		Classify works on surgical anatomy in WO 101.
+QS	schedule.note4		Classify works on artistic anatomy of human or animal in NC 760-783.8.
+QS	schedule.note5		Classify works on anatomy of animals in QL or SF.
+QS 1-132	range		Anatomy
+QS 1-132	range.note1		Note that form numbers are also used under Histology (QS 504-539) and under Embryology (QS 604-681).
+QS 1	caption	1	Organizations. Societies (General or not elsewhere classified)
+QS 1	cutter		(Cutter from name of organization or society)
+QS 1	table_g		Table G
+QS 1	usage		Monographs and Serials
+QS 1	note1		Includes membership lists issued serially or separately. Classify directories in QS 22. Classify annual reports, journals, etc., in W1. For academies and institutes, see QS 23-24.
+QS 4	caption	1	General works
+QS 4	note1		Classify here works on regional anatomy. If written for the surgeon, classify in WO 101 Surgical anatomy. Classify material on comparative anatomy in QS 124.
+QS 5-7	subheading	1	Collected works (General)
+QS 5	caption	2	By several authors
+QS 7	caption	2	By individual authors
+QS 9	caption	1	Addresses. Essays. Lectures (General)
+QS 11	caption	1	History
+QS 11	table_g		Table G
+QS 11.1	caption	2	General coverage
+QS 11.1	table_g		Not Table G
+QS 13	caption	1	Dictionaries. Encyclopedias
+QS 15	caption	1	Classification. Terminology
+QS 15	usage		Monographs and Serials
+QS 16	caption	1	Tables. Statistics. Surveys
+QS 16	table_g		Table G
+QS 16	usage		Monographs and Serials
+QS 16.1	caption	2	General coverage
+QS 16.1	table_g		Not Table G
+QS 16.1	usage		Monographs and Serials
+QS 17	caption	1	Atlases. Pictorial works
+QS 18	caption	1	Education
+QS 18	note1		Classify here works about education.
+QS 18.2	caption	1	Educational materials
+QS 18.2	usage		Monographs and Serials
+QS 18.2	note1		Classify here educational materials, e.g., outlines, questions and answers, programmed instruction, computer-assisted instruction, etc., regardless of format. Classify textbooks, regardless of format, by subject. Classify anatomic models in QS 26-26.5.
+QS 19	caption	1	Schools, departments, and faculties of anatomy, histology, or embryology
+QS 19	table_g		Table G
+QS 19	usage		Monographs and Serials
+QS 19	note1		Include here works on the history of schools. Classify courses of study, catalogs, etc., in W 19.5.
+QS 19.1	caption	2	General coverage
+QS 19.1	table_g		Not Table G
+QS 19.1	usage		Monographs and Serials
+QS 20.5	caption	1	Research (General)
+QS 20.5	note1		Classify here works about research in general. Classify works about research on a particular subject by subject.
+QS 21	caption	1	Anatomy as a profession. Ethics. Peer review
+QS 22	caption	1	Directories
+QS 22	table_g		Table G
+QS 22	usage		Monographs and Serials
+QS 22.1	caption	2	General coverage
+QS 22.1	table_g		Not Table G
+QS 22.1	usage		Monographs and Serials
+QS 23-24	subheading	1	Laboratories, academies, institutes, etc.
+QS 23	caption	2	Collective
+QS 24	caption	2	Individual
+QS 24	cutter		(Cutter from name of institution)
+QS 25	caption	1	Laboratory manuals. Technique
+QS 25	note1		Classify dissection manuals in QS 130.
+QS 26	caption	1	Equipment and supplies
+QS 26	usage		Monographs and Serials
+QS 26	note1		Classify catalogs here. Classify here all works on physical anatomic models even if used for educational purposes. Classify digital anatomic models in QS 26.5. Classify works on use of anatomic models for special subjects by subject.
+QS 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+QS 26.5	note1		Classify here all works on digital anatomic models including the Visible Human Projects. Classify works on use for special subjects by subject.
+QS 27-28	subheading	1	Museums, exhibitions, etc.
+QS 27	caption	2	Collective
+QS 27	table_g		Table G
+QS 27.1	caption	3	General coverage
+QS 27.1	table_g		Not Table G
+QS 28	caption	2	Individual
+QS 28	cutter		(Cutter from name of museum)
+QS 28	table_g		Table G
+QS 32	caption	1	[This number not used]
+QS 32	note1		Classify laws on dissection in QS 132.
+QS 39	caption	1	Handbooks. Resource guides
+QS 39	usage		Monographs and Serials
+QS 124	caption	1	Comparative anatomy of humans and animals
+QS 124	note1		Classify works on artistic anatomy of humans and animals in NC 760-783.8; on comparative anatomy limited to animals in QL 801-950.95.
+QS 130	caption	1	Dissection manuals
+QS 132	caption	1	Laws concerning dissection. Discussion of law
+QS 132	usage		Monographs and Serials
+QS 504-532	range		Histology
+QS 504	caption	1	General works
+QS 504	note1		Includes works on comparative histology between humans and animals.
+QS 505-507	subheading	1	Collected works (General)
+QS 505	caption	2	By several authors
+QS 507	caption	2	By individual authors
+QS 509	caption	1	Addresses. Essays. Lectures (General)
+QS 511	caption	1	History
+QS 511	table_g		Table G
+QS 511.1	caption	2	General coverage
+QS 511.1	table_g		Not Table G
+QS 513	caption	1	Dictionaries. Encyclopedias
+QS 513	usage		Monographs and Serials
+QS 515	caption	1	Classification. Terminology
+QS 515	usage		Monographs and Serials
+QS 516	caption	1	Tables. Statistics. Surveys
+QS 516	table_g		Table G
+QS 516	usage		Monographs and Serials
+QS 516.1	caption	2	General coverage
+QS 516.1	table_g		Not Table G
+QS 516.1	usage		Monographs and Serials
+QS 517	caption	1	Atlases. Pictorial works
+QS 518	caption	1	Education
+QS 518	note1		Classify here works about education.
+QS 518.2	caption	1	Educational materials
+QS 518.2	usage		Monographs and Serials
+QS 518.2	note1		Classify here educational materials, e.g., outlines, questions and answers, programmed instruction, computer-assisted instruction, etc., regardless of format. Classify textbooks, regardless of format, by subject.
+QS 520	caption	1	Research (General)
+QS 520	note1		Classify here works about research in general. Classify works about research on a particular subject by subject.
+QS 521	caption	1	Histology as a profession. Ethics. Peer review
+QS 522	caption	1	Directories
+QS 522	table_g		Table G
+QS 522	usage		Monographs and Serials
+QS 522.1	caption	2	General coverage
+QS 522.1	table_g		Not Table G
+QS 522.1	usage		Monographs and Serials
+QS 523-524	subheading	1	Tissue banks
+QS 523	caption	2	Collective
+QS 524	caption	2	Individual
+QS 524	cutter		(Cutter from name of bank)
+QS 525	caption	1	Laboratory manuals. Technique
+QS 526	caption	1	Equipment and supplies
+QS 526	usage		Monographs and Serials
+QS 526	note1		Classify catalogs here.
+QS 526.5	caption	1	Informatics. Automatic data processing. Computers (General)
+QS 526.5	note1		Classify works on use for special subjects by subject.
+QS 529	caption	1	Handbooks. Resource guides
+QS 529	usage		Monographs and Serials
+QS 530	caption	1	[This number not used]
+QS 530	note1		Classify works on cytology of normal tissue in QH. Classify works about research in QS 520. Classify works on tissue culture techniques in QS 525.
+QS 531	caption	1	Histocytochemistry
+QS 532	caption	1	Types of normal tissue (General)
+QS 532	note1		Classify works on aging tissue of the elderly in WT 104; on lymphoid tissue in WH 700; on fetal membranes in WQ 210 or in QS 645 if written for the embryologist.
+QS 532.5	caption	2	Specific types of tissue, A-Z
+QS 532.5.A3	caption	3	Adipose tissue
+QS 532.5.C7	caption	3	Connective tissue
+QS 532.5.E5	caption	3	Elastic tissue
+QS 532.5.E7	caption	3	Epithelium
+QS 532.5.M3	caption	3	Membranes (General)
+QS 532.5.M8	caption	3	Mucous membrane
+QS 532.5.N3	caption	3	Nerve tissue
+QS 539	caption	1	[This number not used]
+QS 539	note1		Classify handbooks on histology in QS 529.
+QS 604-681	range		Embryology
+QS 604-681	range.note1		Classify works on fetal anatomy or fetal development in WQ 210.5.
+QS 604	caption	1	General works
+QS 605-607	subheading	1	Collected works (General)
+QS 605	caption	2	By several authors
+QS 607	caption	2	By individual authors
+QS 609	caption	1	Addresses. Essays. Lectures (General)
+QS 611	caption	1	History
+QS 611	table_g		Table G
+QS 611.1	caption	2	General coverage
+QS 611.1	table_g		Not Table G
+QS 613	caption	1	Dictionaries. Encyclopedias
+QS 613	usage		Monographs and Serials
+QS 615	caption	1	Classification. Terminology
+QS 615	usage		Monographs and Serials
+QS 616	caption	1	Tables. Statistics. Surveys
+QS 616	table_g		Table G
+QS 616	usage		Monographs and Serials
+QS 616.1	caption	2	General coverage
+QS 616.1	table_g		Not Table G
+QS 616.1	usage		Monographs and Serials
+QS 617	caption	1	Atlases. Pictorial works
+QS 618	caption	1	Education
+QS 618	note1		Classify here works about education.
+QS 618.2	caption	1	Educational materials
+QS 618.2	usage		Monographs and Serials
+QS 618.2	note1		Classify here educational materials, for example, outlines, questions and answers, programmed instruction, computer-assisted instruction, etc., regardless of format. Classify textbooks, regardless of format, by subject.
+QS 620	caption	1	Research (General)
+QS 620	note1		Classify here works about research in general. Classify works about research on a particular subject by subject.
+QS 621	caption	1	Embryology as a profession. Ethics. Peer review
+QS 622	caption	1	Directories
+QS 622	table_g		Table G
+QS 622	usage		Monographs and Serials
+QS 622.1	caption	2	General coverage
+QS 622.1	table_g		Not Table G
+QS 622.1	usage		Monographs and Serials
+QS 625	caption	1	Laboratory manuals. Technique
+QS 626	caption	1	Equipment and supplies
+QS 626	usage		Monographs and Serials
+QS 626	note1		Classify catalogs here.
+QS 626.5	caption	1	Informatics. Automatic data processing. Computers (General)
+QS 626.5	note1		Classify works on use for special subjects by subject.
+QS 629	caption	1	Handbooks. Resource guides
+QS 629	usage		Monographs and Serials
+QS 638	caption	1	Sex determination processes. Sex preselection
+QS 638	note1		Classify works on sex determination by examination or genetic tests in WQ 206.
+QS 639	caption	1	[This number not used]
+QS 639	note1		Classify handbooks on embryology in QS 629
+QS 640	caption	1	Sex differentiation
+QS 642	caption	1	[This number not used]
+QS 642	note1		Classify works on multiple pregnancies in WQ 235.
+QS 645	caption	1	Placentation. Extraembryonic membranes
+QS 675	caption	1	Congenital abnormalities (General or not elsewhere classified)
+QS 675	note1		Classify works on specific abnormalities with anatomical part involved, e.g., Cleft lip WV 440. Classify works on inborn errors of metabolism, general and systemic, in WD 205, etc.
+QS 677	caption	2	Chromosome aberrations. Chromosome disorders
+QS 679	caption	2	Drug-induced abnormalities
+QS 681	caption	2	Radiation-induced abnormalities (General)
+QS 681	note1		Classify works on specific abnormalities with anatomical part involved, e.g., of the central nervous system in WL 101.
