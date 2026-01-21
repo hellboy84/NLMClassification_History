@@ -1,16 +1,16 @@
 number	element	level	content
 WO	schedule		Surgery
 WO	schedule.note1		Note form numbers used also under Anesthesia WO 201-233.1.
+WO	schedule.note2		Classify general works on wounds and injuries in WO 700.
 WO 1-102	range		Reference Works. General Works
 WO 1	caption	1	Organizations. Societies (General or not elsewhere classified)
 WO 1	cutter		(Cutter from name of organization or society)
 WO 1	table_g		Table G
 WO 1	usage		Monographs and Serials
-WO 1	note1		Includes membership lists issued serially or separately. Classify directories in WO 22. Classify annual reports, journals, etc., in W1. For academies and institutes, see WO 23-24.
-WO 5-7	subheading	1	Collected works (General)
-WO 5	caption	2	By authors
-WO 7	caption	2	By individual authors
-WO 9	caption	1	Addresses. Essays. Lectures (General)
+WO 1	note1		Includes membership lists and administrative reports issued serially or separately. Classify directories in WO 22. Classify other serials issued by societies in W1. For academies and institutes, see WO 23-24.
+WO 5	caption	1	Collected works by several authors
+WO 7	caption	1	Collected works by individual authors
+WO 9	caption	1	Addresses. Essays. Lectures
 WO 11	caption	1	History
 WO 11	table_g		Table G
 WO 11.1	caption	2	General coverage
@@ -19,14 +19,14 @@ WO 13	caption	1	Dictionaries. Encyclopedias
 WO 13	usage		Monographs and Serials
 WO 15	caption	1	Classification. Terminology
 WO 15	usage		Monographs and Serials
-WO 16	caption	1	Tables. Statistics. Case reports (General). Surveys
+WO 16	caption	1	Tables. Statistics. Surveys
 WO 16	table_g		Table G
 WO 16	usage		Monographs and Serials
 WO 16.1	caption	2	General coverage
 WO 16.1	table_g		Not Table G
 WO 16.1	usage		Monographs and Serials
 WO 17	caption	1	[This number not used]
-WO 17	note1		Classify atlases in WO 517.
+WO 17	note1		Classify atlases or pictorial works in WO 517.
 WO 18	caption	1	Education
 WO 18	note1		Classify here works about education.
 WO 18.2	caption	1	Educational materials
@@ -41,33 +41,31 @@ WO 19.1	table_g		Not Table G
 WO 19.1	usage		Monographs and Serials
 WO 20	caption	1	Research (General)
 WO 20	note1		Classify here works about research in general. Classify works about research on a particular subject by subject. Cf. WO 50 Experimental surgery.
-WO 21	caption	1	Surgery as a profession. Ethics. Peer review
+WO 21	caption	1	Surgery as a profession. Traumatology as a profession. Ethics. Peer review
+WO 21	note1		Classify works on the specialty only here. Classify works on both the specialty and procedures in WO 100.
+WO 21.5	caption	1	Allied health personnel. Allied health occupations
 WO 22	caption	1	Directories
 WO 22	table_g		Table G
 WO 22	usage		Monographs and Serials
 WO 22.1	caption	2	General coverage
 WO 22.1	table_g		Not Table G
 WO 22.1	usage		Monographs and Serials
-WO 23-24	subheading	1	Laboratories, academies,research institutes, organ banks, etc.
-WO 23	caption	2	Collective
-WO 24	caption	2	Individual
+WO 23	caption	1	Collective laboratories, academies, institutes, etc.
+WO 24	caption	1	Individual laboratories, academies, institutes, etc.
 WO 24	cutter		(Cutter from name of institution)
-WO 24	note1		Classify works on eye banks in WW 23-24.
 WO 25	caption	1	[This number not used]
 WO 25	note1		Classify laboratory manuals in WO 500-512, etc.
 WO 26	caption	1	[This number not used]
 WO 26	note1		Classify material on surgical instruments and equipment in WO 162; on instruments and equipment used in anesthesia in WO 240; catalogs in W 26.
-WO 27-28	subheading	1	Hospitals, clinics, dispensaries, etc.
-WO 27	caption	2	Collective
+WO 27	caption	1	Collective hospitals, clinics, dispensaries, etc.
 WO 27	table_g		Table G
-WO 27.1	caption	3	General coverage
+WO 27.1	caption	2	General coverage
 WO 27.1	table_g		Not Table G
-WO 28	caption	2	Individual
+WO 28	caption	1	Individual hospitals, clinics, dispensaries, etc.
 WO 28	cutter		(Cutter from name of hospital)
 WO 28	table_g		Table G
-WO 28.5-28.6	subheading	1	Museums, exhibitions, etc.
-WO 28.5	caption	2	Collective
-WO 28.6	caption	2	Individual
+WO 28.5	caption	1	Collective museums, exhibitions, etc.
+WO 28.6	caption	1	Individual museums, exhibitions, etc.
 WO 28.6	cutter		(Cutter from name of museum, etc.)
 WO 28.6	table_g		Table G
 WO 32	caption	1	Laws
@@ -83,58 +81,57 @@ WO 33.1	caption	3	General coverage
 WO 33.1	table_g		Not Table G
 WO 33.1	usage		Monographs and Serials
 WO 34	caption	1	[This number not used]
-WO 34	note1		Classify malpractice in WO 33; WO 33.1.
+WO 34	note1		Classify malpractice in WO 33-33.1.
 WO 39	caption	1	Handbooks. Resource guides
 WO 39	usage		Monographs and Serials
 WO 50	caption	1	Experimental surgery (General)
 WO 50	note1		Classify works on experimental work in a particular area by subject. Classify works about research in WO 20.
 WO 62	caption	1	Interpersonal relations of the surgeon and anesthesiologist (including relations with patients and other professionals). Attitude
 WO 64	caption	1	Referral and consultation (General)
-WO 75	caption	1	Popular works (General)
+WO 75	caption	1	[This number not used]
+WO 75	note1		Classify popular works on surgical procedures with the particular topic.
 WO 100	caption	1	General works
-WO 100	note1		Classify here general works on the specialty or on the specialty and procedures. Classify general works on procedures alone in WO 500. For specific surgical procedures, classify under the specific procedure term. Cf. WF 980 Thoracic surgical procedures; WI 900 Digestive system surgical procedures, etc.
+WO 100	note1		Classify here works on both the specialty and procedures. Classify works on the specialty alone in WO 21. Classify works on procedures alone in WO 500. For specific surgical procedures, classify under the specific procedure term. Cf. WF 980 Thoracic surgical procedures; WI 980 Digestive system surgical procedures, etc.
 WO 101	caption	1	Surgical anatomy
-WO 102	caption	1	Physiology
-WO 113-149	range		Antisepsis. Diseases. Diagnosis. Shock
-WO 113	caption	1	Antisepsis. Sterilization. Asepsis
-WO 140	caption	1	Surgical diseases (General)
-WO 140	note1		Classify here works that discuss diagnosis, prognosis, treatment. Classify works limited to pathology in WO 142 below.
-WO 141	caption	1	Surgical examination. Surgical diagnosis. Exploratory surgery
+WO 102	caption	1	Surgical physiology
+WO 113-149	range		Antisepsis. Surgical Diagnostic Techniques. Surgical Shock
+WO 113	caption	1	Antisepsis. Sterilization
+WO 140	caption	1	[This number not used]
+WO 140	note1		Classify general works on prognosis and treatment of surgical diseases in WO 500. Classify works on surgery for specific diseases with the disease.
+WO 141	caption	1	Surgical diagnostic techniques. Exploratory surgery
 WO 142	caption	1	Surgical pathology
-WO 142	note1		Classify here works on examination of tissues, organs, frozen section material, or other material removed surgically. Cf. WO 140 Surgical diseases.
+WO 142	note1		Classify here works on examination of tissues, organs, frozen section material, or other material removed surgically.
 WO 149	caption	1	Surgical shock
-WO 162-176	range		Surgical Equipment. Artificial Organs
+WO 162-176	range		Surgical Equipment
 WO 162	caption	1	Surgical equipment, instruments and other supplies
 WO 162	note1		Classify catalogs in W 26. Cf. WO 240 for equipment used in anesthesia.
-WO 166	caption	2	Sutures. Ligatures. Tissue adhesives
-WO 167	caption	2	Surgical dressing. Bandaging technique. Adhesive plaster
-WO 170	caption	3	Surgical casts
-WO 176	caption	1	Artificial organs
+WO 166	caption	2	Surgical fixation devices
+WO 167	caption	2	Bandages
+WO 170	caption	2	Surgical casts
+WO 176	caption	2	Artificial organs
 WO 176	note1		Classify works on specific organs in the surgery number or lacking that, in the general number for the organ being replaced. Cf. WG 169.5 Artificial heart; WJ 378 Artificial kidney.
-WO 178-198	range		Principles of Care. Procedures
-WO 178	caption	1	Principles of surgical care. Perioperative care
+WO 178-198	range		Perioperative Care. Ambulatory and Minor Surgical Procedures
+WO 178	caption	1	Perioperative care
 WO 179	caption	2	Preoperative care
-WO 181	caption	2	Intraoperative care
+WO 181	caption	2	Intraoperative care. Intraoperative complications
 WO 183	caption	2	Postoperative care
 WO 184	caption	2	Postoperative complications and treatment
-WO 185	caption	3	Surgical wounds. Surgical wound infection. Wound healing (including healing of non-surgical wounds)
-WO 188	caption	2	Closure of wounds. Drainage
+WO 185	caption	3	Surgical wounds. Surgical wound infection
+WO 188	caption	2	Wound healing (including healing of non-surgical wounds). Wound closure. Drainage
 WO 192	caption	1	Minor surgery. Ambulatory surgery (General)
-WO 198	caption	1	Electrosurgery. Cautery. Laser and electrocoagulation (General)
-WO 198	note1		Classify works on use in particular fields with the field or the condition.
-WO 200-460	range		Anesthesia
-WO 200-233.1	range		Anesthesia Reference Works
-WO 200	caption	1	Surgical anesthesia. Analgesia (General)
-WO 200	note1		Do not confuse with general anesthesia WO 275. Classify anesthesia used in specific types of surgery with the type.
+WO 198	caption	1	[This number not used]
+WO 198	note1		Classify works on cautery in WO 508. Classify works on electrosurgery in WO 504. Classify works on laser coagulation in WO 511.
+WO 200-233	range		Anesthesia and Analgesia Reference Works. General Works
+WO 200	caption	1	Anesthesia and analgesia (General or not elsewhere classified)
+WO 200	note1		Classify works on General Anesthesia in WO 275. Classify anesthesia and analgesia used in specific types of surgery with the surgery.
 WO 201	caption	1	Organizations. Societies (General or not elsewhere classified)
 WO 201	cutter		(Cutter from name of organization or society)
 WO 201	table_g		Table G
 WO 201	usage		Monographs and Serials
-WO 201	note1		Includes membership lists issued serially or separately. Classify directories in WO 222. Classify annual reports, journals, etc., in W1. For academies and institutes, see WO 23-24.
-WO 205-207	subheading	1	Collected works (General)
-WO 205	caption	2	By several authors
-WO 207	caption	2	By individual authors
-WO 209	caption	1	Addresses. Essays. Lectures (General)
+WO 201	note1		Includes membership lists and administrative reports issued serially or separately. Classify directories in WO 222. Classify other serials issued by societies in W1. For academies and institutes, see WO 23-24.
+WO 205	caption	1	Collected works by several authors
+WO 207	caption	1	Collected works by individual authors
+WO 209	caption	1	Addresses. Essays. Lectures
 WO 211	caption	1	History
 WO 211	table_g		Table G
 WO 211.1	caption	2	General coverage
@@ -166,6 +163,7 @@ WO 222.1	table_g		Not Table G
 WO 222.1	usage		Monographs and Serials
 WO 226	caption	1	[This number not used]
 WO 226	note1		Classify equipment and supplies for anesthesia in WO 240; catalogs in W 26. Cf. WO 162 Surgical equipment.
+WO 226.5	caption	1	Informatics. Electronic data processing. Computers
 WO 231	caption	1	Handbooks. Resource guides
 WO 231	usage		Monographs and Serials
 WO 232	caption	1	Laws
@@ -180,35 +178,37 @@ WO 233	usage		Monographs and Serials
 WO 233.1	caption	3	General coverage
 WO 233.1	table_g		Not Table G
 WO 233.1	usage		Monographs and Serials
-WO 234-250	range		Preanesthetic Treatment. Equipment. Accidents
+WO 234-250	range		Preanesthetic Treatment. Equipment. Adverse Effects
 WO 234	caption	1	Preanesthetic medication. Preparation of patient
 WO 235	caption	1	Choice of anesthesia
 WO 235	note1		Classify works on choice of anesthesia for patients with cardiac problems in WG 460.
 WO 240	caption	1	Equipment and supplies
 WO 240	note1		Classify catalogs in W 26. Cf. WO 162 Surgical equipment.
-WO 245	caption	1	Accidents. Complications
-WO 245	note1		(e.g., Laryngospasm. Cardiac failure. Vomiting)
-WO 245	note2		Classify works written for the cardiologist in WG 460.
-WO 250	caption	2	Asphyxia. Methods of resuscitation
-WO 250	note1		Classify here general works on asphyxia and resuscitation. Classify works on first aid in WA 292; on resuscitation of the newborn in WQ 450.
-WO 275-297	range		General Anesthesia
+WO 245	caption	1	Adverse effects. Complications
+WO 245	note1		Classify works on anesthesia for patients with cardiac problems in WG 460.
+WO 250	caption	2	[This number not used]
+WO 250	note1		Classify general works on asphyxia in WO 720. Classify works on resuscitation in WB 106. Classify works on respiration problems caused by anesthesia in WO 245.
+WO 275-340	range		Specific Types of Anesthesia
 WO 275	caption	1	General anesthesia
 WO 277	caption	2	Inhalation anesthesia
-WO 280	caption	2	Endotracheal anesthesia. Technique of intubation
-WO 285	caption	2	Intravenous
-WO 290	caption	2	Rectal
+WO 280	caption	3	Endotracheal anesthesia. Technique of intubation
+WO 285	caption	1	Intravenous anesthesia
+WO 290	caption	1	[This number not used]
+WO 290	note1		Classify works on rectal anesthesia in WO 275.
 WO 295	caption	1	[This number not used]
 WO 295	note1		Classify basal anesthesia in WO 234.
-WO 297	caption	2	Muscle relaxants and tranquilizing agents in conjunction with anesthesia and analgesia
-WO 300-375	range		Conduction Anesthesia. Hypothermia. Diagnosis. Therapeutics
+WO 297	caption	1	[This number not used]
+WO 297	note1		Classify works on muscle relaxants in QV 140. Classify works on tranquilizing agents in QV 77.9.
 WO 300	caption	1	Conduction anesthesia
-WO 300	note1		(e.g., Regional anesthesia or local anesthesia)
-WO 305	caption	2	Spinal. Epidural
-WO 340	caption	2	Infiltration and topical
-WO 350	caption	1	Induced hypothermia and related topics
-WO 375	caption	1	Diagnostic and therapeutic anesthetic procedures
-WO 375	note1		(e.g., Nerve block)
-WO 440-460	range		In Medical Specialties
+WO 305	caption	2	Spinal anesthesia. Epidural anesthesia. Epidural analgesia
+WO 320	caption	2	Nerve block
+WO 340	caption	2	Local anesthesia
+WO 350-375	range		Induced Hypothermia
+WO 350	caption	1	Induced hypothermia
+WO 375	caption	1	[This number not used]
+WO 375	note1		Classify works on nerve block in WO 320. Classify works on anesthetics in QV 81.
+WO 440-460	range		Anesthesia in Medical Specialties
+WO 440-460	range.note1		Classify works on onco-anesthesia in QZ 271.
 WO 440	caption	1	Pediatric anesthesia
 WO 445	caption	1	Geriatric anesthesia
 WO 450	caption	1	Obstetrical anesthesia
@@ -216,39 +216,57 @@ WO 460	caption	1	Anesthesia in dentistry. Dental hypnosis
 WO 460	note1		Classify works on anesthesia for patients with cardiac problems in WG 460.
 WO 500-517	range		Operative Surgical Procedures. Techniques
 WO 500	caption	1	General works on surgical procedures
-WO 500	note1		Classify works on specific procedures with the specific term: digestive system surgical procedures in WI 900, thoracic surgical procedures in WF 980, etc. Classify works on surgery as a specialty--or on the specialty and procedures together--in WO 100.
-WO 505	caption	1	Endoscopic surgery. Computer-assisted surgery
-WO 510	caption	1	Cryosurgery
-WO 511	caption	1	Laser therapy
-WO 512	caption	1	Microsurgery
-WO 515	caption	1	Regenerative medicine
+WO 500	note1		Classify works on specific procedures with the specific term: digestive system surgical procedures in WI 980, thoracic surgical procedures in WF 980, etc. Classify works on surgery as a specialty in WO 21. Classify works on the specialty and procedures together in WO 100.
+WO 502	caption	2	Surgical hemostasis
+WO 504	caption	2	Electrosurgery
+WO 505	caption	2	Minimally invasive surgical procedures. Computer-assisted surgery
+WO 508	caption	2	Ablation techniques
+WO 510	caption	3	Cryosurgery
+WO 511	caption	3	Laser therapy
+WO 512	caption	2	Microsurgery
+WO 515	caption	1	[This number not used]
+WO 515	note1		Classify works on regenerative medicine in QT 110.
 WO 517	caption	1	Atlases. Pictorial works
-WO 517	note1		Classify all types of surgical atlases in this number, except those relating to a particular body system or part. Classify the latter by system.
-WO 600-640	range		Plastic Surgery. Reconstructive Surgical Procedures
-WO 600	caption	1	General works
-WO 600	note1		Classify material on plastic surgery of a condition, e.g., burns, with the condition. Classify material on plastic surgery of a region, system or organ with the area covered, e.g., plastic surgery of the nose, in WV 312.
-WO 610	caption	1	Skin transplantation, tube grafts, etc.
-WO 620	caption	1	Sex reassignment surgery
+WO 517	note1		Classify here skin transplantation atlases. Classify surgical atlases relating to a particular body system or part with the atlases number for the body system or part.
+WO 595-640	range		Cosmetic Techniques. Reconstructive Surgical Procedures
+WO 595	caption	1	Cosmetic techniques
+WO 600	caption	1	Reconstructive surgical procedures (General or not elsewhere classified)
+WO 610	caption	2	Skin transplantation. Surgical flaps
+WO 620	caption	2	Gender-affirming surgery
 WO 620	note1		Classify works on both surgical and non-surgical procedures in WB 395.
-WO 640	caption	1	Prosthesis in plastic surgery
-WO 640	note1		Cf. WO 176 Artificial organs (General).
-WO 660-690	range		Transplantation
+WO 640	caption	1	[This number not used]
+WO 640	note1		Classify works on surgically inserted prostheses and implants in WO 162. Cf. WO 176 Artificial organs (General).
+WO 660-690	range		Transplantation. Transplants
 WO 660	caption	1	General works
 WO 660	note1		Classify works on specific organs in the surgery number or lacking that, in the general number for the organ being replaced. Classify general works on artificial organs in WO 176.
-WO 665	caption	1	Tissue preservation
-WO 680	caption	1	Immunology
+WO 662	caption	1	Tissue and organ procurement. Tissue donors
+WO 664	caption	1	Cell- and tissue-based therapy
+WO 664	note1		Classify works on stem cell transplantation in QU 325.
+WO 665	caption	1	Tissue and organ harvesting. Tissue preservation
+WO 680	caption	1	Transplantation immunology
 WO 680	note1		Classify works on immunosuppressive agents in QW 920.
 WO 690	caption	1	Legal, ethical, and religious aspects
-WO 690	note1		Classify the text of laws in WO 32.
-WO 700-820	range		Traumatic Injuries
-WO 700	caption	1	General works
+WO 690	note1		Classify the text or discussion of laws in WO 32-WO 33.
+WO 700-840	range		Wounds and Injuries
+WO 700	caption	1	Wounds and injuries (General or not elsewhere classified)
+WO 700	note1		Classify here general works on wounds and injuries. Classify works on forensic examination of wounds and injuries in W 843. Classify works on wound closure in WO 188.
 WO 704	caption	1	Burns
-WO 800	caption	1	Military surgery
+WO 705	caption	1	Cold injury
+WO 720	caption	1	Asphyxia
+WO 730	caption	1	Multiple trauma
+WO 750	caption	1	Emergency surgery
+WO 780	caption	1	War-related injuries (General)
+WO 800	caption	1	Military surgery. Naval surgery
 WO 807	caption	1	Gunshot wounds
 WO 807	note1		Classify works on forensic medicine in W 843.
+WO 810	caption	1	Stab wounds
 WO 820	caption	1	Blast injuries
+WO 830	caption	1	Bites and stings
+WO 830	note1		Classify works on venomous bites and stings in QW 630.5.V4.
+WO 840	caption	1	Electric injuries
+WO 840	note1		Classify works on electric burns in WO 704.
 WO 925-950	range		Special Age Groups
 WO 925	caption	1	Pediatric surgery (General or not elsewhere classified)
-WO 925	note1		Classify works on pediatric anesthesia in WO 440; on surgery of individual organs or systems in WS 260-360.
+WO 925	note1		Classify works on pediatric anesthesia in WO 440; on surgery of individual organs or systems in WS 260-340.
 WO 950	caption	1	Geriatric surgery
 WO 950	note1		Classify works on geriatric anesthesia in WO 445.

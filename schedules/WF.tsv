@@ -1,17 +1,16 @@
 number	element	level	content
 WF	schedule		Respiratory System
-WF	schedule.note1		Classify general works on the respiratory system and its diseases in children in WS 280
+WF	schedule.note1		Classify general works on the respiratory system and its diseases in children in WS 280-285.
 WF	schedule.note2		Classify works on respiratory system disease nursing and nursing of patients with specific respiratory diseases in WY 163.
 WF 1-110	range		Reference Works. General Works
 WF 1	caption	1	Organizations. Societies (General or not elsewhere classified)
 WF 1	cutter		(Cutter from name of organization or society)
 WF 1	table_g		Table G
 WF 1	usage		Monographs and Serials
-WF 1	note1		Includes membership lists issued serially or separately. Classify directories in WF 22; Classify annual reports, journals, etc. in W1. For academies and institutes, see WF 23-24.
-WF 5-7	subheading	1	Collected works (General)
-WF 5	caption	2	By several authors
-WF 7	caption	2	By individual authors
-WF 9	caption	1	Addresses. Essays. Lectures (General)
+WF 1	note1		Includes membership lists and administrative reports issued serially or separately. Classify directories in WF 22; Classify other serials issued by societies in W1. For academies and institutes, see WF 23-24.
+WF 5	caption	1	Collected works by several authors
+WF 7	caption	1	Collected works by individual authors
+WF 9	caption	1	Addresses. Essays. Lectures
 WF 11	caption	1	History
 WF 11	table_g		Table G
 WF 11.1	caption	2	General coverage
@@ -42,39 +41,35 @@ WF 19.1	table_g		Not Table G
 WF 19.1	usage		Monographs and Serials
 WF 20	caption	1	Research (General)
 WF 20	note1		Classify here works about research in general. Classify works about research on a particular subject by subject.
-WF 21	caption	1	Pneumology as a profession. Ethics. Peer review
-WF 22	caption	1	Directories
+WF 21	caption	1	Pulmonary medicine as a profession. Ethics. Peer review
+WF 21	note1		Classify works on the specialty alone here. Classify works on both the specialty and diseases in WF 100.
+WF 22	caption	2	Directories
 WF 22	table_g		Table G
-WF 22	usage		Monographs and Serials
 WF 22.1	caption	2	General coverage
 WF 22.1	table_g		Not Table G
 WF 22.1	usage		Monographs and Serials
-WF 23-24	subheading	1	Institutes, academies. Laboratories of experimental research
-WF 23	caption	2	Collective
-WF 24	caption	2	Individual
+WF 23	caption	1	Collective laboratories, academies, institutes, etc.
+WF 24	caption	1	Individual laboratories, academies, institutes, etc.
 WF 24	cutter		(Cutter from name of institution)
 WF 25	caption	1	Laboratory manuals. Technique
 WF 26	caption	1	Equipment and supplies
 WF 26	note1		Classify catalogs in W 26.
-WF 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+WF 26.5	caption	1	Informatics. Electronic data processing. Computers (General)
 WF 26.5	note1		Classify works for use on special subjects by subject.
-WF 27-28	subheading	1	Hospitals, sanatoriums, clinics, etc.
-WF 27	caption	2	Collective
+WF 27	caption	1	Collective hospitals, dispensaries, sanatoriums, clinics, etc.
 WF 27	table_g		Table G
-WF 27.1	caption	3	General coverage
+WF 27.1	caption	2	General coverage
 WF 27.1	table_g		Not Table G
-WF 28	caption	2	Individual
+WF 28	caption	1	Individual hospitals, dispensaries, sanatoriums, clinics, etc.
 WF 28	cutter		(Cutter from name of hospital)
 WF 28	table_g		Table G
-WF 28.5-28.6	subheading	1	Museums, exhibitions, etc.
-WF 28.5	caption	2	Collective
-WF 28.6	caption	2	Individual
+WF 28.5	caption	1	Collective museums, exhibitions, etc.
+WF 28.6	caption	1	Individual museums, exhibitions, etc.
 WF 28.6	cutter		(Cutter from name of museum, etc.)
 WF 28.6	table_g		Table G
 WF 32	caption	1	Laws
 WF 32	table_g		Table G
 WF 32	usage		Monographs and Serials
-WF 32	note1		Classify legislation on tuberculosis in WF 200.
 WF 32.1	caption	2	General coverage
 WF 32.1	table_g		Not Table G
 WF 32.1	usage		Monographs and Serials
@@ -88,84 +83,114 @@ WF 39	caption	1	Handbooks. Resource guides
 WF 39	usage		Monographs and Serials
 WF 100	caption	1	General works
 WF 100	note1		Classify works on specialty and on the specialty and diseases here. Classify works on diseases alone in WF 140.
-WF 101-110	range		Anatomy, Physiology, Biochemistry, etc. of the Respiratory System (General)
+WF 101-110	range		Anatomy and Physiology of the Respiratory System (General)
 WF 101	caption	1	Anatomy. Histology. Embryology. Abnormalities
-WF 102	caption	1	Physiology of respiration
-WF 110	caption	1	Biochemistry of respiration and the respiratory system
-WF 140-900	range		Diseases of the Respiratory System
-WF 140	caption	1	Diseases of the respiratory system (General)
+WF 102	caption	1	Respiratory physiological phenomena
+WF 105	caption	2	Respiration
+WF 110	caption	1	Respiratory system metabolism. Oxygen consumption
+WF 140	range		Respiratory System Diseases
+WF 140	caption	1	Respiratory system diseases (General or not elsewhere classified)
+WF 140	note1		Classify works on both the specialty and diseases in WF 100.
+WF 140.3	caption	2	Respiration disorders
+WF 140.5	caption	3	Respiratory insufficiency
+WF 140.7	caption	2	Respiratory system infections
 WF 141-150	range		Diagnosis. Therapeutics
-WF 141	caption	2	Examination. Diagnosis. Diagnostic methods. Monitoring
-WF 141.5	caption	3	Specific techniques, A-Z
-WF 141.5.B8	caption	4	Bronchial provocation tests
-WF 141.5.C2	caption	4	Capnography
-WF 141.5.P7	caption	4	Plethysmography, Whole body
-WF 143	caption	2	Signs and symptoms
-WF 145	caption	2	Therapeutics
+WF 141	caption	1	Respiratory system diagnostic techniques (General or not elsewhere classified)
+WF 141.5	caption	2	Specific techniques, A-Z
+WF 141.5.B8	caption	3	Bronchial provocation tests
+WF 141.5.C2	caption	3	Capnography
+WF 141.5.L9	caption	3	Lung volume measurements
+WF 141.5.P7	caption	3	Whole body plethysmography
+WF 141.5.S8	caption	3	Spirometry
+WF 143	caption	2	Respiratory signs and symptoms
+WF 144	caption	3	Apnea
+WF 145	caption	1	Therapeutics (General or not elsewhere classified)
+WF 145	note1		Classify works on therapy for a specific disease with the disease.
+WF 146	caption	2	Artificial respiration
+WF 148	caption	2	Oxygen inhalation therapy
+WF 150	range		Respiratory Hypersensitivity
 WF 150	caption	1	Respiratory hypersensitivity (General)
 WF 150	note1		Classify localized reactions with organs affected, e.g., Hay fever in WV 335.
 WF 200-415	range		Tuberculosis
-WF 200	caption	1	Tuberculosis (General)
-WF 200	note1		Classify works on tuberculosis of organs of other systems, with the organ or system. Classify here also legislation on tuberculosis.
+WF 200	caption	1	Tuberculosis (General or not elsewhere classified)
+WF 200	note1		Classify works on tuberculosis of organs of other systems, with the organ or system.
 WF 205	caption	2	Epidemiology
 WF 205	table_g		Table G
+WF 205	note1		Classify works on epidemiology of pulmonary tuberculosis in WF 302.
 WF 205.1	caption	3	General coverage
 WF 205.1	table_g		Not Table G
 WF 215	caption	2	Pathology
+WF 215	note1		Classify works on pathology of pulmonary tuberculosis in WF 304.
 WF 220	caption	2	Diagnosis. Prognosis
-WF 225	caption	2	Mass chest X-ray
+WF 220	note1		Classify works on diagnosis of pulmonary tuberculosis in WF 306.
+WF 225	caption	2	[This number not used]
+WF 225	note1		Classify works on mass chest x-ray in WF 975.
+WF 235	caption	2	Therapy
+WF 235	note1		Classify works on therapy of pulmonary tuberculosis in WF 310-WF 360.
 WF 250	caption	2	Immunological aspects
-WF 250	note1		(e.g., BCG vaccine)
-WF 290	caption	1	Lymph node tuberculosis. Scrofula
+WF 290	caption	1	[This number not used]
+WF 290	note1		Classify works on lymph node tuberculosis in WH 700.
 WF 300	caption	1	Pulmonary tuberculosis
 WF 300	note1		Classify works on silicotuberculosis in WF 654.
+WF 302	caption	2	Epidemiology
+WF 302	table_g		Table G
+WF 302.1	caption	3	General coverage
+WF 302.1	table_g		Not Table G
+WF 304	caption	2	Pathology
+WF 306	caption	2	Diagnosis
 WF 310	caption	2	Therapy
 WF 315	caption	3	Diet. Rest. Exercise. Home care
-WF 330	caption	3	Hospitalization. Climatotherapy. Heliotherapy
+WF 330	caption	3	Hospitalization. Climatotherapy
 WF 350	caption	3	Surgery
 WF 360	caption	3	Drug therapy
 WF 380	caption	1	Miliary tuberculosis
 WF 390	caption	1	Pleural tuberculosis
-WF 405	caption	1	Tuberculosis in the workplace
+WF 405	caption	1	[This number not used]
+WF 405	note1		Classify works on occupational exposure to tuberculosis in WF 200-WF 390.
 WF 415	caption	1	Tuberculosis in childhood
-WF 450	range		Neoplasms (General)
-WF 450	caption	1	Neoplasms (General)
-WF 490-553	range		Pharynx. Trachea. Bronchi
+WF 450	range		Respiratory System Neoplasms
+WF 450	caption	1	Respiratory system neoplasms (General or not elsewhere classified)
+WF 490-555	range		Pharynx. Trachea. Bronchi
 WF 490	caption	1	Pharynx. Trachea
-WF 490	note1		Classify works for the otolaryngologist in WV 410. Classify works on tracheoesophageal fistula in WI 250.
+WF 490	note1		Classify works for the otolaryngologist in WV 410. Classify works on tracheoesophageal fistula in WI 255.
 WF 500	caption	1	Bronchi
 WF 544	caption	2	Bronchiectasis
 WF 546	caption	2	Bronchitis. Tracheitis
 WF 553	caption	2	Asthma
+WF 555	caption	3	Pediatric
 WF 600-668	range		Lungs
-WF 600	caption	1	Lungs
+WF 600	caption	1	Lungs (General)
 WF 600	note1		Classify works on the pneumonias in WC 202-209; on pulmonary tuberculosis in WF 300-360.
-WF 645	caption	2	Pulmonary Atelectasis
-WF 648	caption	2	Emphysema
-WF 651	caption	2	Lung abscess
-WF 652	caption	2	Fungal lung diseases
-WF 653	caption	2	Lung injury
-WF 654	caption	3	Pneumoconiosis
-WF 658	caption	2	Neoplasms
+WF 610	caption	2	Anatomy. Histology. Embryology. Congenital abnormalities
+WF 620	caption	2	Physiology
+WF 630	caption	2	Lung diseases (General)
+WF 645	caption	3	Pulmonary atelectasis
+WF 648	caption	3	Obstructive lung diseases
+WF 651	caption	3	Lung abscess
+WF 652	caption	3	Fungal lung diseases
+WF 653	caption	3	Lung injury
+WF 654	caption	3	Interstitial lung diseases
+WF 658	caption	3	Lung neoplasms
 WF 658	note1		Include works on lung neoplasms of bronchial origin.
-WF 668	caption	2	Surgery
-WF 668	note1		(e.g., Pneumonectomy)
+WF 668	caption	2	Pulmonary surgical procedures
 WF 700-900	range		Pleura. Diaphragm. Mediastinum
 WF 700	caption	1	Pleura. Pleural cavity
-WF 744	caption	2	Pleurisy. Pleuritis
-WF 745	caption	2	Empyema
+WF 744	caption	2	Pleurisy
+WF 745	caption	2	Pleural empyema
 WF 746	caption	2	Pneumothorax. Hemothorax
 WF 768	caption	1	Artificial pneumothorax
 WF 800	caption	1	Diaphragm
-WF 805	caption	2	Functional disorders
-WF 805	note1		(e.g., Hiccup)
+WF 805	caption	2	[This number not used]
+WF 805	note1		Classify works on functional disorders of diaphragm in WF 800.
 WF 810	caption	2	Diaphragmatic hernia
 WF 815	caption	1	[This number not used]
 WF 815	note1		Classify subdiaphragmatic abscess in WI 575.
 WF 900	caption	1	Mediastinum
-WF 970-985	range		Thoracic Cavity. Thoracic Surgery
-WF 970	caption	1	General works
+WF 970-985	range		Thoracic Cavity. Thoracic Diseases. Thoracic Surgical Procedures
+WF 970	caption	1	Thoracic cavity (General or not elsewhere classified)
 WF 970	note1		Classify here works on two or more systems within the thoracic cavity, e.g., on respiratory and cardiovascular systems. Classify works on the skeletal portion of the thorax in WE 715.
+WF 972	caption	1	Thoracic diseases
 WF 975	caption	1	Diagnosis. Diagnostic imaging
-WF 980	caption	1	Surgery
-WF 985	caption	1	Injuries
+WF 980	caption	1	Thoracic surgical procedures (General)
+WF 980	note1		Classify works on thoracic surgery as a profession in WO 21.
+WF 985	caption	1	Thoracic injuries

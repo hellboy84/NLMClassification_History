@@ -8,13 +8,12 @@ QT 1	caption	1	Organizations. Societies (General or not elsewhere classified)
 QT 1	cutter		(Cutter from name of organization or society)
 QT 1	table_g		Table G
 QT 1	usage		Monographs and Serials
-QT 1	note1		Includes membership lists issued serially or separately. Classify directories in QT 22. Classify annual reports, journals, etc., in W1. For academies and institutes, see QT 23-24.
+QT 1	note1		Includes membership lists and administrative reports issued serially or separately. Classify directories in QT 22. Classify other serials issued by societies in W1. For academies and institutes, see QT 23-24.
 QT 4	caption	1	General works
 QT 4	note1		Includes works on comparative physiology between humans and animals. Classify material on human physiology only in QT 104. Classify animal physiology in QP, QL, or SF.
-QT 5-7	subheading	1	Collected works (General)
-QT 5	caption	2	By several authors
-QT 7	caption	2	By individual authors
-QT 9	caption	1	Addresses. Essays. Lectures (General)
+QT 5	caption	1	Collected works by several authors
+QT 7	caption	1	Collected works by individual authors
+QT 9	caption	1	Addresses. Essays. Lectures
 QT 11	caption	1	History
 QT 11	table_g		Table G
 QT 11.1	caption	2	General coverage
@@ -47,23 +46,20 @@ QT 20.5	note1		Classify here works about research in general. Classify works abo
 QT 21	caption	1	Physiology as a profession. Ethics. Peer review
 QT 22	caption	1	Directories
 QT 22	table_g		Table G
-QT 22	usage		Monographs and Serials
 QT 22.1	caption	2	General coverage
 QT 22.1	table_g		Not Table G
 QT 22.1	usage		Monographs and Serials
-QT 23-24	subheading	1	Laboratories, academies, institutes, etc.
-QT 23	caption	2	Collective
-QT 24	caption	2	Individual
+QT 23	caption	1	Collective laboratories, academies, institutes, etc.
+QT 24	caption	1	Individual laboratories, academies, institutes, etc.
 QT 24	cutter		(Cutter from name of institution)
 QT 25	caption	1	Laboratory manuals. Technique
 QT 26	caption	1	Equipment and supplies
 QT 26	usage		Monographs and Serials
 QT 26	note1		Classify catalogs here.
-QT 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+QT 26.5	caption	1	Informatics. Electronic data processing. Computers (General)
 QT 26.5	note1		Classify works on use for special subjects by subject.
-QT 27-28	subheading	1	Museums, exhibitions, etc.
-QT 27	caption	2	Collective
-QT 28	caption	2	Individual
+QT 27	caption	1	Collective museums, exhibitions, etc.
+QT 28	caption	1	Individual museums, exhibitions, etc.
 QT 28	cutter		(Cutter from name of museum, etc.)
 QT 28	table_g		Table G
 QT 29	caption	1	Handbooks. Resource guides
@@ -80,11 +76,12 @@ QT 33	usage		Monographs and Serials
 QT 33.1	caption	3	General coverage
 QT 33.1	table_g		Not Table G
 QT 33.1	usage		Monographs and Serials
-QT 34-37	range		Physics. Mathematics. Engineering
-QT 34-37	range.note1		Include here only general works on physics, mathematics, and engineering as applied to physiological and medical phenomena. Classify works on their applications to specific problems by subject.
+QT 34-39	range		Physics. Mathematics. Engineering
+QT 34-39	range.note1		Include here only general works on physics, mathematics, and engineering as applied to physiological and medical phenomena. Classify works on their applications to specific problems by subject.
 QT 34	caption	1	Biophysical phenomena
 QT 34.5	caption	1	Biomechanical phenomena
 QT 34.8	caption	1	Magnetic phenomena
+QT 34.8	note1		Classify works on the physiological effects in QT 162.M3.
 QT 35	caption	1	Biomedical mathematics
 QT 35	note1		Cf. WA 950 Theory or methods of medical statistics. Classify works for the biologist in QH 323.5.
 QT 36	caption	1	Bioengineering. Biomedical engineering (General)
@@ -92,46 +89,58 @@ QT 36.2	caption	1	Medical electronics
 QT 36.4	caption	1	Biosensing
 QT 36.5	caption	1	Microtechnology. Nanotechnology
 QT 37	caption	1	Biomedical and biocompatible materials
-QT 37	note1		Classify works on dental materials in WU 180-190. Cf. QU 300-328 Cell engineering. Classify works on nanomaterials in QT 36.5.
+QT 37	note1		Classify works on dental materials in WU 180-WU 195. Cf. QU 300-328 Cell engineering. Classify works on nanomaterials in QT 36.5.
 QT 37.5	caption	2	Specific materials, A-Z
 QT 37.5.C4	caption	3	Ceramics
 QT 37.5.M4	caption	3	Metals
 QT 37.5.P7	caption	3	Polymers
+QT 37.5.S6	caption	3	Smart materials
 QT 39	caption	1	[This number not used]
 QT 39	note1		Classify handbooks on physiology in QT 29
 QT 104-172	range		Human Physiology
 QT 104	caption	1	General works
-QT 110	caption	1	Regeneration (General or not elsewhere classified)
-QT 110	note1		Classify regeneration of specific organs or tissues, with the organ or tissue
+QT 105	caption	1	Physiology of sexual behavior
+QT 105	note1		Classify works on the psychology of sexual behavior in WM 620.
+QT 106	caption	1	Sex characteristics. Sexual development
+QT 107	caption	1	Climacteric
+QT 108	caption	2	Menopause
+QT 109	caption	3	Postmenopause
+QT 110	caption	1	Regeneration. Regenerative medicine (General or not elsewhere classified)
+QT 110	note1		Classify regeneration of specific organs or tissues, with the organ or tissue.
 QT 120	caption	1	Homeostasis (General)
 QT 140	caption	1	Environmental exposure. Physiological adaptation
 QT 145	caption	2	Acclimatization
 QT 150	caption	3	Hot temperature
 QT 160	caption	3	Cold temperature
+QT 160	note1		Classify works on induced hypothermia in WO 350.
 QT 162	caption	2	Other environmental factors acting on human physiology, A-Z
-QT 162	note1		Classify works on animals in general and on wild animals in QP 82-82.2; on domestic animals in SF 768-768.2. Classify works on environmental factors in public health, in WA.
+QT 162	note1		Classify works on environmental factors in public health in WA.
 QT 162.A5	caption	3	Air ionization
+QT 162.A7	caption	3	Altitude. Atmospheric pressure
 QT 162.E4	caption	3	[This number not used]
-QT 162.G7	caption	3	Gravitation
+QT 162.G7	caption	3	[This number not used]
+QT 162.G7	note1		Classify works on physiological effects of gravitation in WD 720-752.
 QT 162.H8	caption	3	Humidity
+QT 162.H9	caption	3	Hydrostatic pressure
 QT 162.L5	caption	3	Light. Sunlight
-QT 162.M3	caption	3	Magnetic fields
+QT 162.M3	caption	3	Magnetic phenomena
+QT 162.M6	caption	3	Motion
 QT 162.S8	caption	3	Stress
 QT 162.U4	caption	3	Ultraviolet rays and other non-ionizing radiation not classified elsewhere
-QT 162.U4	note1		Cf. WB 117 for general medical use; WB 288 for diagnostic use; WB 480 for therapeutic use; WD 605 for adverse effects.
-QT 165	caption	1	Body temperature regulation
+QT 162.U4	note1		Cf. WB 117 for general medical use; WB 288 for diagnostic use; WB 480 for therapeutic use.
+QT 162.V4	caption	3	Vibration
+QT 165	caption	1	Body temperature regulation. Thermal comfort
 QT 167	caption	1	Physiological periodicity
 QT 172	caption	1	Exocrine glands (General)
 QT 172	note1		Classify works on specific glands with the system where located, e.g., Sebaceous glands WR 410.
-QT 180-245	range		Hygiene
+QT 180-256	range		Hygiene. Leisure Activities
 QT 180	caption	1	Hygiene (General)
-QT 180	note1		Classify works on public health aspects of hygiene in WA 4. Classify works on oral hygiene in WU 113; classify works on military hygiene in WA 674; classify works on adolescent hygiene in WS 460.
+QT 180	note1		Classify works on public health aspects of hygiene in WA 4. Classify works on oral hygiene in WU 115; classify works on military hygiene in WA 674; classify works on adolescent hygiene in WS 460.
 QT 200	caption	1	Teaching materials
 QT 200	note1		Classify works about study and teaching of public health in WA 18. Classify works on informal health education (community, radio, etc.) in WA 590.
-QT 210-225	subheading	1	School texts of physiology and hygiene
-QT 210	caption	2	Secondary
-QT 215	caption	2	Juvenile
-QT 225	caption	2	Sex education
+QT 210	caption	1	Secondary school texts of physiology and hygiene
+QT 215	caption	1	Juvenile school texts of physiology and hygiene
+QT 225	caption	1	Sex and reproductive health education in schools
 QT 225	note1		Classify in HQ material on sex education other than school texts.
 QT 230	caption	1	[This number not used]
 QT 230	note1		Classify works on lighting and sunlight in QT 162.L5.
@@ -139,10 +148,10 @@ QT 235	caption	1	Diet
 QT 235	note1		Classify works on particular foods and beverages in the numbers for diet in health and disease, WB 400-449; on diets for particular diseases with the disease. Classify works on diet as a cause of disease in QZ 105.
 QT 240	caption	1	Cleanliness
 QT 245	caption	1	Clothing
-QT 250-275	range		Leisure Activities. Sports. Sports Medicine
 QT 250	caption	1	Leisure activities
 QT 255	caption	1	Physical education
 QT 256	caption	1	Physical fitness
+QT 260-275	range		Sports. Sports Medicine
 QT 260	caption	1	Athletics. Sports
 QT 260	note1		Classify works on first aid in WA 292.
 QT 260.5	caption	2	Special sports and leisure activities, A-Z
@@ -152,16 +161,19 @@ QT 260.5.B5	caption	3	Bicycling
 QT 260.5.B7	caption	3	Boxing
 QT 260.5.D3	caption	3	Dancing
 QT 260.5.D6	caption	3	Diving
-QT 260.5.D6	note1		Classify works on biomedical aspects in WD 650.
+QT 260.5.D6	note1		Classify works on biomedical aspects in WD 850.
 QT 260.5.F6	caption	3	Football
 QT 260.5.G6	caption	3	Golf
 QT 260.5.G9	caption	3	Gymnastics
 QT 260.5.H6	caption	3	Hockey
+QT 260.5.H9	caption	3	Hunting
 QT 260.5.J6	caption	3	Jogging
 QT 260.5.M3	caption	3	Martial arts
 QT 260.5.M9	caption	3	Mountaineering
 QT 260.5.R2	caption	3	Racquet Sports
+QT 260.5.R7	caption	3	Rugby
 QT 260.5.R9	caption	3	Running
+QT 260.5.S5	caption	3	Skating
 QT 260.5.S6	caption	3	Snow Sports
 QT 260.5.S7	caption	3	Soccer
 QT 260.5.S9	caption	3	Swimming
@@ -176,7 +188,8 @@ QT 261	caption	1	Sports medicine. Athletic injuries (General)
 QT 261	note1		Classify works on first aid in WA 292; on specific pathological conditions with the condition.
 QT 262	caption	1	Doping in sports
 QT 263	caption	1	Sports and exercise nutrition
+QT 264	caption	1	Sports psychology
 QT 265	caption	1	Relaxation. Rest. Sleep
 QT 265	note1		Classify works on therapeutic use of rest, etc., in WB 545; on physiology of sleep in WL 108. Cf. WM 425.5.R3 Relaxation therapy
 QT 275	caption	1	Beauty culture industry
-QT 275	note1		Classify works on hair care in WR 465; on public health aspects of barber shops, beauty salons, and cosmetics in WA 744.
+QT 275	note1		Classify works on hair care in WR 465; on public health aspects of barber shops, beauty salons, and personal care products in WA 744.

@@ -1,18 +1,16 @@
 number	element	level	content
 QW	schedule		Microbiology. Immunology
-QW 1-300	range		Microbiology
-QW 1-52	range		Reference Works. General Works
+QW 1-48	range		Microbiology Reference Works. General Works
 QW 1	caption	1	Organizations. Societies (General or not elsewhere classified)
 QW 1	cutter		(Cutter from name of organization or society)
 QW 1	table_g		Table G
 QW 1	usage		Monographs and Serials
-QW 1	note1		Includes membership lists issued serially or separately. Classify directories in QW 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see QW 23-24. Classify works on immunological organizations and societies under QW 501.
+QW 1	note1		Includes membership lists and administrative reports issued serially or separately. Classify directories in QW 22. Classify other serials issued by societies in W1. For academies and institutes, see QW 23-24. Classify works on immunological organizations and societies under QW 501.
 QW 4	caption	1	General works
-QW 4	note1		Classify here works on microbiology as a whole. Classify works on bacteriology alone in QW 50; on virology alone in QW 160-170; on mycology alone in QW 180-180.5, or appropriate LC numbers.
-QW 5-7	subheading	1	Collected works (General)
-QW 5	caption	2	By several authors
-QW 7	caption	2	By individual authors
-QW 9	caption	1	Addresses. Essays. Lectures (General)
+QW 4	note1		Classify here general works on microbiological phenomena. Classify general works on bacteria alone in QW 50-52; on viruses alone in QW 160-170; on fungi alone in QW 180-180.5, or appropriate LC numbers. Classify works on microbiology on QW 21.
+QW 5	caption	1	Collected works by several authors
+QW 7	caption	1	Collected works by individual authors
+QW 9	caption	1	Addresses. Essays. Lectures
 QW 11	caption	1	History
 QW 11	table_g		Table G
 QW 11.1	caption	2	General coverage
@@ -42,16 +40,14 @@ QW 19.1	table_g		Not Table G
 QW 19.1	usage		Monographs and Serials
 QW 20.5	caption	1	Research (General)
 QW 20.5	note1		Classify here works about research in general. Classify works about research on a particular subject by subject.
-QW 21	caption	1	Microbiology and immunology as professions. Ethics. Peer review
-QW 22	caption	1	Directories
+QW 21	caption	1	Microbiology as a profession. Ethics. Peer review
+QW 22	caption	2	Directories
 QW 22	table_g		Table G
-QW 22	usage		Monographs and Serials
 QW 22.1	caption	2	General coverage
 QW 22.1	table_g		Not Table G
 QW 22.1	usage		Monographs and Serials
-QW 23-24	subheading	1	Laboratories, academies, institutes, etc.
-QW 23	caption	2	Collective
-QW 24	caption	2	Individual
+QW 23	caption	1	Collective laboratories, academies, institutes, etc.
+QW 24	caption	1	Individual laboratories, academies, institutes, etc.
 QW 24	cutter		(Cutter from name of institution)
 QW 25	caption	1	Laboratory manuals. Technique (General or not elsewhere classified)
 QW 25.5	caption	2	Specific techniques, A-Z
@@ -61,11 +57,10 @@ QW 25.5.V7	caption	3	Virus cultivation
 QW 26	caption	1	Apparatus, equipment, etc.
 QW 26	usage		Monographs and Serials
 QW 26	note1		Classify catalogs here.
-QW 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
-QW 26.5	note1		Classify works on use for special subjects by subject.
-QW 27-28	subheading	1	Museums, exhibitions, etc.
-QW 27	caption	2	Collective
-QW 28	caption	2	Individual
+QW 26.5	caption	1	Informatics. Electronic data processing. Computers (General)
+QW 26.5	note1		Classify works on use for special subjects by subject. Classify works on immunoinformatics in QW 526.5.
+QW 27	caption	1	Collective museums, exhibitions, etc.
+QW 28	caption	1	Individual museums, exhibitions, etc.
 QW 28	cutter		(Cutter from name of museum, etc.)
 QW 28	table_g		Table G
 QW 32	caption	1	Laws
@@ -82,32 +77,41 @@ QW 33.1	table_g		Not Table G
 QW 33.1	usage		Monographs and Serials
 QW 39	caption	1	Handbooks. Resource guides
 QW 39	usage		Monographs and Serials
+QW 40	caption	1	Microorganisms (General or not elsewhere classified)
+QW 41	caption	1	Microbial interactions. Host-microbial interactions (General or not elsewhere classified)
+QW 42	caption	1	Microbial virulence
+QW 42	note1		Classify works on virulence of specific microbiological organisms with the organism.
 QW 45	caption	1	Microbial drug resistance
-QW 45	note1		General or not elsewhere classified.
-QW 50	caption	1	Bacteria (General). Bacteriology. Archaea
+QW 46	caption	1	Microbial genetics
+QW 46	note1		Classify here general works on microbial genetics. Classify works on bacterial genetics in QW 51; on fungal genetics in QW 180; on viral genetics in QW 160-170.
+QW 48	caption	1	Blood-borne pathogens
+QW 50-52	range		Bacteria. Archaea
+QW 50	caption	1	Bacteria (General). Archaea
 QW 50	note1		Cf. QW 125-155 for specific bacteria.
-QW 51	caption	1	Morphology and variability of microorganisms. Microbial genetics
-QW 51	note1		Classify works on fungi in QW 180; on viruses in QW 160 or with the specific fungi or virus group.
-QW 52	caption	1	Physiology and chemistry of microorganisms. Metabolism
-QW 52	note1		Classify works on fungi in QW 180; on viruses in QW 160 or with the specific fungi or virus group.
-QW 55-90	range		Environmental Microbiology
+QW 51	caption	1	Morphology and variability of bacteria. Microbial genetics (General or not elsewhere classified)
+QW 51	note1		Classify here general works on microbial and bacterial genetics. Cf. QW 125-155 for specific bacteria. Classify works on fungi in QW 180; on viruses in QW 160-170.
+QW 52	caption	1	Physiology and chemistry of bacteria. Metabolism
+QW 52	note1		Classify here general works on the physiology and chemistry of bacteria. Cf. QW 125-155 for specific bacteria. Classify works on fungi in QW 180; on viruses in QW 160-170.
+QW 55-120	range		Microbiology in Specific Environments
 QW 55	caption	1	Environmental microbiology
-QW 60	caption	1	Plant and soil microbiology
-QW 60	note1		Classify works on specific microorganisms by subject, e.g., Plant viruses QW 163.
+QW 60	caption	1	Plant and soil microbiology (General)
+QW 60	note1		Classify works on plant viruses in QW 163. Classify works on plant mycology in QW 180. Classify works on specific microorganisms with the microorganism.
 QW 65	caption	1	Dental microbiology
-QW 70	caption	1	Veterinary microbiology
+QW 70	caption	1	Veterinary microbiology (General)
+QW 70	note1		Classify works on animal viruses in QW 160. Classify works on animal mycology in QW 180. Classify works on specific microorganisms with the microorganism.
 QW 75	caption	1	Industrial microbiology
 QW 80	caption	1	Water and sewage microbiology
 QW 82	caption	1	Air microbiology
-QW 85	caption	1	Microbiology of food, milk, and other beverages
+QW 85	caption	1	Food and beverage microbiology
 QW 90	caption	1	Biofilms
+QW 100	caption	1	Microbiota
 QW 115	caption	1	[This number not used]
 QW 115	note1		Classify actinobacteria in QW 125.
 QW 118	caption	1	[This number not used]
 QW 118	note1		Classify corynebacterium in QW 125.5.C5.
 QW 120	caption	1	[This number not used]
 QW 120	note1		Classify propionibacteriaceae in QW 125.5.P7.
-QW 125-155	range		Bacteria
+QW 125-155	range		Specific Bacteria
 QW 125	caption	1	Actinobacteria. Actinomycetales
 QW 125.5	caption	2	Specific organisms, A-Z
 QW 125.5.A2	caption	3	Actinomycetaceae
@@ -121,10 +125,11 @@ QW 127	caption	1	Gram-positive endospore-forming bacteria
 QW 127.5	caption	2	Specific groups, A-Z
 QW 127.5.B2	caption	3	Bacillaceae
 QW 127.5.C5	caption	3	Clostridium
-QW 128	caption	1	Bacteroidetes
+QW 128	caption	1	[This number not used]
+QW 128	note1		Classify works on bacteroidetes in QW 50.
 QW 130	caption	1	[This number not used]
 QW 130	note1		Classify Caryophanales with Gram-positive bacteria in QW 142-142.5.
-QW 131	caption	1	Gram-negative bacteria (General). Gram-negative aerobic bacteria (include cocci and rods). Cyanobacteria
+QW 131	caption	1	Gram-negative bacteria (General). Gram-negative aerobic bacteria (include cocci and rods)
 QW 133	caption	1	Gram-negative anaerobic bacteria (include cocci and rods)
 QW 135	caption	1	Gram-negative chemolithotrophic bacteria
 QW 137	caption	1	Gram-negative facultatively anaerobic rods (General or not elsewhere classified)
@@ -143,10 +148,12 @@ QW 140	caption	2	Pasteurella
 QW 141	caption	2	Vibrionaceae
 QW 142	caption	1	Gram-positive bacteria (General or not elsewhere classified)
 QW 142.5	caption	2	Specific organisms, A-Z
-QW 142.5.A8	caption	3	Asporogenous rods
-QW 142.5.C6	caption	3	Cocci
+QW 142.5.A8	caption	3	Gram-positive asporogenous rods
+QW 142.5.C6	caption	3	Gram-positive cocci
+QW 142.5.E5	caption	3	Enterococcaceae
 QW 143	caption	1	Tenericutes
-QW 145	caption	1	Phototrophic bacteria
+QW 145	caption	1	[This number not used]
+QW 145	note1		Classify works on phototrophic bacteria in QW 131.
 QW 149	caption	1	[This number not used]
 QW 149	note1		Classify Rickettsiales in QW 150 and Chlamydiales in QW 152 as appropriate.
 QW 150	caption	1	Proteobacteria
@@ -156,8 +163,9 @@ QW 153	note1		Classify leptothrix in QW 133.
 QW 154	caption	1	Campylobacter. Helicobacter. Spirillaceae
 QW 155	caption	1	Spirochaetales
 QW 160-170	range		Viruses
-QW 160	caption	1	Viruses (General). Virology
+QW 160	caption	1	Viruses (General)
 QW 160	note1		Classify works about a virus disease with the disease.
+QW 160.5	caption	2	Genetic aspects
 QW 161	caption	2	Bacteriophages
 QW 161.5	caption	3	Specific phages, A-Z
 QW 161.5.C6	caption	4	Coliphages
@@ -174,18 +182,21 @@ QW 165.5	caption	3	Specific DNA groups, A-Z
 QW 165.5.A3	caption	4	Adenoviridae
 QW 165.5.H3	caption	4	Herpesviridae
 QW 165.5.I6	caption	4	Iridoviridae
-QW 165.5.P2	caption	4	Papillomaviridae
+QW 165.5.P2	caption	4	[This number not used]
+QW 165.5.P2	note1		Classify works on papillomaviridae in QW 166.
 QW 165.5.P3	caption	4	Parvoviridae
 QW 165.5.P6	caption	4	Poxviridae
-QW 166	caption	2	Oncogenic viruses
+QW 166	caption	2	Oncogenic viruses (General or not elsewhere classified)
 QW 167	caption	2	[This number not used]
 QW 167	note1		Classify oncolytic viruses in QW 160.
 QW 168	caption	2	RNA viruses
 QW 168.5	caption	3	Specific RNA groups, A-Z
-QW 168.5.A7	caption	4	Arboviruses
+QW 168.5.A7	caption	4	[This number not used]
+QW 168.5.A7	note1		Classify works on arboviruses in QW 160.
 QW 168.5.A8	caption	4	Arenaviridae
 QW 168.5.B9	caption	4	Bunyaviridae
 QW 168.5.C8	caption	4	Coronaviridae
+QW 168.5.F4	caption	4	Filoviridae
 QW 168.5.F5	caption	4	Flaviviridae
 QW 168.5.H6	caption	4	HIV
 QW 168.5.O7	caption	4	Orthomyxoviridae
@@ -200,7 +211,7 @@ QW 168.5.R8	caption	4	Rubivirus. Rubella virus
 QW 169	caption	2	[This number not used]
 QW 169	note1		Classify unclassified viruses in QW 160.
 QW 170	caption	2	Hepatitis viruses
-QW 180-190	range		Fungi. Bacterial Spores
+QW 180-190	range		Fungi
 QW 180	caption	1	Pathogenic fungi. Mycology
 QW 180	note1		Classify general non-medical works on mycology and non-pathogenic fungi in QK 600-635.
 QW 180.5	caption	2	Specific fungi, A-Z
@@ -209,28 +220,42 @@ QW 180.5.B2	caption	3	Basidiomycota
 QW 180.5.D3	caption	3	Arthrodermataceae
 QW 180.5.D38	caption	3	Mitosporic fungi
 QW 180.5.M9	caption	3	[This number not used]
-QW 180.5.M9	note1		Classify Myxomycetes in QX 50.
+QW 180.5.M9	note1		Classify Myxomycetes in QW 230.
 QW 180.5.P4	caption	3	Phycomyces
-QW 180.5.Y3	caption	3	Yeasts
-QW 180.5.Y3	note1		Classify specific yeasts under the appropriate number for the class.
-QW 190	caption	1	Bacterial and fungal spores
-QW 190	note1		Classify works on bacterial spores alone in QW 51; on fungal spores alone in QW 180.
+QW 180.5.Y3	caption	3	Yeasts (General or not elsewhere classified)
+QW 190	caption	1	[This number not used]
+QW 190	note1		Classify works on bacterial spores in QW 51; on fungal spores in QW 180.
+QW 200-260	range		Unicellular Eukaryota
+QW 200	caption	1	Unicellular eukaryota (General or not elsewhere classified)
+QW 205	caption	2	Alveolata
+QW 208	caption	3	Apicomplexa
+QW 210	caption	4	Coccidia
+QW 212	caption	4	Sarcocystidae
+QW 214	caption	4	Haemosporida
+QW 217	caption	3	Ciliophora
+QW 220	caption	4	Oligohymenophorea
+QW 225	caption	2	Amoebozoa
+QW 228	caption	3	Lobosea
+QW 230	caption	3	Mycetozoa
+QW 235	caption	2	Diplomonadida
+QW 240	caption	2	Euglenozoa
+QW 243	caption	3	Kinetoplastida
+QW 250	caption	2	Parabasalidea
+QW 260	caption	2	Stramenopiles
 QW 300	range		Biological Warfare
 QW 300	caption	1	Biological warfare
-QW 501-949	range		Immunology
-QW 501-949	range.note1		Classify works on immunologic diseases in WD 300-330.
-QW 501-540	range		Reference Works. General Immunology
+QW 501-539	range		Immunology Reference Works. General Works
 QW 501	caption	1	Organizations. Societies (General or not elsewhere classified)
 QW 501	cutter		(Cutter from name of organization or society)
 QW 501	table_g		Table G
 QW 501	usage		Monographs and Serials
-QW 501	note1		Includes membership lists issued serially or separately. Classify directories in QW 522. Classify annual reports, journals, etc. in W1. For academies and institutes, see QW 523-524.
+QW 501	note1		Includes membership lists and administrative reports issued serially or separately. Classify directories in QW 522. Classify other serials issued by societies in W1. For academies and institutes, see QW 523-524.
 QW 504	caption	1	General works
+QW 504	note1		Class here general works on immunology, immune system and immune system diseases. Classify works on immunology as a profession alone in QW 521. Classify works on immunity in QW 540-568. Classify general works on immune diseases alone in QW 740.
 QW 504.5	caption	1	Immunochemistry. Immunohistochemistry
-QW 505-507	subheading	1	Collected works (General)
-QW 505	caption	2	By several authors
-QW 507	caption	2	By individual authors
-QW 509	caption	1	Addresses. Essays. Lectures (General)
+QW 505	caption	1	Collected works by several authors
+QW 507	caption	1	Collected works by individual authors
+QW 509	caption	1	Addresses. Essays. Lectures
 QW 511	caption	1	History
 QW 511	table_g		Table G
 QW 511.1	caption	2	General coverage
@@ -253,27 +278,26 @@ QW 518.2	usage		Monographs and Serials
 QW 518.2	note1		Classify here educational materials, e.g., outlines, questions and answers, programmed instruction, computer-assisted instruction, etc., regardless of format. Classify textbooks, regardless of format, by subject.
 QW 520	caption	1	Research (General)
 QW 520	note1		Classify here works about research in general. Classify works about research on a particular subject by subject.
-QW 521	caption	1	[This number not used]
-QW 521	note1		Classify works on immunology as a profession in QW 21.
+QW 521	caption	1	Allergy and immunology as a profession. Ethics. Peer review
 QW 522	caption	1	Directories
 QW 522	table_g		Table G
 QW 522	usage		Monographs and Serials
 QW 522.1	caption	2	General coverage
 QW 522.1	table_g		Not Table G
 QW 522.1	usage		Monographs and Serials
-QW 523-524	subheading	1	Laboratories, academies, institutes, etc.
-QW 523	caption	2	Collective
-QW 524	caption	2	Individual
+QW 523	caption	1	Collective laboratories, academies, institutes, etc.
+QW 524	caption	1	Individual laboratories, academies, institutes, etc.
 QW 524	cutter		(Cutter from name of institution)
 QW 525	caption	1	Laboratory manuals. Technique (General or not elsewhere classified)
 QW 525	note1		Classify works on immunodiagnostic tests in QY 250-275.
 QW 525.5	caption	2	Specific techniques, A-Z
 QW 525.5.E6	caption	3	Enzyme-linked immunosorbent assay
 QW 525.5.F6	caption	3	Fluorescent antibody technique
-QW 525.5.I3	caption	3	Immunoassay
+QW 525.5.I3	caption	3	Immunoassay (General or not elsewhere classified)
 QW 525.5.I32	caption	3	Immunoblotting
 QW 525.5.I34	caption	3	Immunoenzyme techniques
 QW 525.5.I36	caption	3	Immunophenotyping
+QW 525.5.I4	caption	3	Immunoprecipitation
 QW 525.5.L6	caption	3	Leukocyte adherence inhibition test
 QW 525.5.L9	caption	3	Lymphocyte activation
 QW 525.5.R15	caption	3	Radioallergosorbent test
@@ -281,61 +305,87 @@ QW 525.5.R2	caption	3	Radioimmunoassay
 QW 526	caption	1	Equipment and supplies
 QW 526	usage		Monographs and Serials
 QW 526	note1		Classify catalogs here.
+QW 526.5	caption	1	Informatics. Electronic data processing. Computers (General)
+QW 526.5	note1		Classify works on use for special subject by subject.
 QW 539	caption	1	Handbooks. Resource guides
 QW 539	usage		Monographs and Serials
+QW 540-569	range		Immunity
 QW 540	caption	1	Immunity (General or not elsewhere classified)
-QW 541-568	range		Immunity by Type
-QW 541	caption	1	Natural immunity. Immunogenetics
-QW 545	caption	1	Autoimmunity
+QW 541	caption	1	Natural immunity. Immunogenetic phenomena
+QW 545	caption	1	Autoimmunity. Autoimmune diseases (General)
 QW 551	caption	1	Adaptive immunity
 QW 551	note1		Classify preparations producing immunity in QW 800-815.
 QW 552	caption	2	Active immunity
 QW 553	caption	2	Maternally acquired immunity
-QW 563	caption	1	Local immunity
+QW 563	caption	1	Local immunity. Mucosal immunity
 QW 568	caption	1	Cellular immunity. Immunologic cytotoxicity. Immunocompetence. Immunologic factors (General or not elsewhere classified)
-QW 570-630.5	range		Antigens and Antibodies. Toxins and Antitoxins
-QW 570	caption	1	Antigens. Antibodies. Serology
-QW 573	caption	2	Antigens
-QW 573.5	caption	3	Specific antigens, A-Z
-QW 573.5.H6	caption	4	Histocompatibility antigens
-QW 573.5.H7	caption	4	HLA antigens
-QW 575	caption	2	Antibodies
-QW 575.5	caption	3	Specific antibodies, A-Z
-QW 575.5.A6	caption	4	Antibodies, Monoclonal
-QW 601	caption	3	Immunoglobulins
-QW 630	caption	2	Toxins. Antitoxins
-QW 630	note1		Classify works on toxoids, antitoxins, etc., as preparations producing immunity in QW 800-815.
-QW 630.5	caption	3	Specific toxins and antitoxins, A-Z
-QW 630.5.B2	caption	4	Bacterial toxins
-QW 630.5.C9	caption	4	Cytotoxins
-QW 630.5.E5	caption	4	Endotoxins
-QW 630.5.E6	caption	4	Enterotoxins
-QW 630.5.I3	caption	4	Immunotoxins
-QW 630.5.M3	caption	4	Marine toxins
-QW 630.5.M9	caption	4	Mycotoxins
-QW 630.5.N4	caption	4	Neurotoxins
-QW 630.5.R5	caption	4	Ricin
-QW 640-730	range		Immune Responses
-QW 640	caption	2	Agglutination. Precipitation
+QW 569	caption	1	Immunologic receptors
+QW 569	note1		Classify works on antigen receptors in QW 574.
+QW 570-630	range		Antigens. Immunoglobulins. Toxins and Antitoxins
+QW 570	caption	1	Antigen-antibody reactions
+QW 570	note1		Classify works on antigen-antibody complex in QW 608.
+QW 573	caption	1	Antigens (General or not elsewhere classified)
+QW 573.5	caption	2	Specific antigens, A-Z
+QW 573.5.E7	caption	3	Epitopes
+QW 573.5.H6	caption	3	Histocompatibility antigens
+QW 573.5.H7	caption	3	HLA antigens
+QW 573.5.N4	caption	3	Neoplasm antigens
+QW 574	caption	1	Antigen receptors
+QW 575	caption	1	Antibodies (General or not elsewhere classified)
+QW 575.5	caption	2	Specific antibodies, A-Z
+QW 575.5.A6	caption	3	Monoclonal antibodies
+QW 575.5.A8	caption	3	Autoantibodies
+QW 575.5.I6	caption	3	Immunoconjugates
+QW 575.5.V5	caption	3	Viral antibodies
+QW 601	caption	1	Immunoglobulins
+QW 608	caption	1	Antigen-antibody complex. Immune complex diseases
+QW 608	note1		Classify works on antigen-antibody reactions in QW 570.
+QW 630	caption	1	Toxins. Antitoxins (General or not elsewhere classified)
+QW 630	note1		Classify works on toxoids, antitoxins, etc., as preparations producing immunity in QW 805-815.
+QW 630.5	caption	2	Specific toxins and antitoxins, A-Z
+QW 630.5.B2	caption	3	Bacterial toxins
+QW 630.5.C9	caption	3	Cytotoxins
+QW 630.5.E5	caption	3	Endotoxins
+QW 630.5.E6	caption	3	Enterotoxins
+QW 630.5.I3	caption	3	Immunotoxins
+QW 630.5.M3	caption	3	Marine toxins
+QW 630.5.M9	caption	3	Mycotoxins
+QW 630.5.N4	caption	3	Neurotoxins
+QW 630.5.R5	caption	3	Ricin
+QW 630.5.V4	caption	3	Venoms
+QW 640-740	range		Specific Immune System Phenomena. Immune System Diseases
+QW 640	caption	2	Agglutination
 QW 640	note1		Classify works on agglutination tests in QY 265.
-QW 660	caption	2	Lysis and bacterial action
-QW 680	caption	2	Complement. Complement fixation
+QW 660	caption	2	[This number not used]
+QW 660	note1		Classify works on bacteriolysis in QW 52.
+QW 680	caption	1	Complement activation. Complement system proteins
 QW 680	note1		Classify works on complement fixation tests in QY 265.
 QW 690	caption	1	Phagocytosis
 QW 700	caption	1	Infection. Mechanisms of infection and resistance
-QW 730	caption	1	Virulence. Invasiveness
-QW 800-949	range		Immunotherapy and Hypersensitivity
+QW 730	caption	1	[This number not used]
+QW 730	note1		Classify works on virulence in QW 42.
+QW 740	caption	1	Immune system diseases (General or not elsewhere classified)
+QW 740	note1		Classify works on acquired immunodeficiency syndrome (AIDS) and other HIV infections in WC 503-503.7. Classify works on autoimmune diseases in QW 545. Classify works on immune complex diseases in QW 608.
+QW 800-955	range		Immunotherapy and Hypersensitivity
 QW 800	caption	1	Biological products producing immunity
 QW 800	note1		Classify works on vaccines and vaccination for a specific disease, with the disease, e.g., Smallpox vaccination, WC 588.
-QW 805	caption	2	Vaccines. Antitoxins. Toxoids
-QW 805	note1		Classify works on toxins or antitoxins formed in the body in QW 630-630.5.
+QW 805	caption	2	Vaccines
+QW 805	note1		Classify works on toxoids here.
 QW 806	caption	3	Vaccination
+QW 810	caption	3	Vaccine development
 QW 815	caption	2	Immune sera
-QW 900	caption	1	Anaphylaxis and hypersensitivity. Allergens
-QW 900	note1		Classify works on diseases of hypersensitivity in general in WD 300-375. Classify specific allergic reactions with the system affected.
-QW 920	caption	1	Immunomodulation. Immunosuppression. Immunosuppressive agents
-QW 920	note1		Classify transplantation immunology in WO 680.
-QW 940	caption	1	Immunotherapy
+QW 815	note1		Classify works on antitoxins formed in the body in QW 630-630.5.
+QW 900	caption	1	Hypersensitivity
+QW 900	note1		Classify specific allergic reactions with the system or organ affected.
+QW 904	caption	2	Food hypersensitivity
+QW 906	caption	2	Drug hypersensitivity
+QW 910	caption	1	Allergens (General or not elsewhere classified)
+QW 920	caption	1	Immunomodulation
+QW 940	caption	2	Immunotherapy
 QW 940	note1		Classify works on therapy of a particular disease with the disease.
-QW 945	caption	2	Serotherapy
-QW 949	caption	2	Active immunotherapy
+QW 942	caption	3	Immunization
+QW 942	note1		Classify works on public health aspects of immunization in WA 115.
+QW 945	caption	4	Passive immunization
+QW 949	caption	4	Active immunotherapy
+QW 955	caption	3	Immunosuppressive therapy. Immunosuppressive agents
+QW 955	note1		Classify transplantation immunology in WO 680.

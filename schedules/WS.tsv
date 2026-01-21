@@ -1,19 +1,19 @@
 number	element	level	content
 WS	schedule		Pediatrics
-WS	schedule.note1		Classify works on diseases of specific body systems in children in WS 260-368.
+WS	schedule.note1		Classify works on diseases of specific body systems in children in WS 260-342. Classify works on specific diseases with the disease unless otherwise instructed.
 WS	schedule.note2		Classify works on anatomy and physiology of the child in QS or QT.
-WS	schedule.note3		Classify pediatric works on topics other than body systems with the topic, e.g., surgery of the child in WO 925.
-WS	schedule.note4		Classify works on specific diseases with the disease unless otherwise instructed.
+WS	schedule.note3		Classify works on pediatric surgery in WO 925.
+WS	schedule.note4		Classify general works on pediatric and adolescent nursing in WY 159. Classify works on pediatric and adolescent nursing in special fields by type, e.g., on pediatric surgical nursing in WY 161.
+WS	schedule.note5		Classify works on pediatric dentistry in WU 480.
 WS 1-100	range		Reference Works. General Works
 WS 1	caption	1	Organizations. Societies (General or not elsewhere classified)
 WS 1	cutter		(Cutter from name of organization or society)
 WS 1	table_g		Table G
 WS 1	usage		Monographs and Serials
-WS 1	note1		Includes membership lists issued serially or separately. Classify directories in WS 22. Classify annual reports, journals, etc., in W1. For academies and institutes, see WS 23-24.
-WS 5-7	subheading	1	Collected works (General)
-WS 5	caption	2	By several authors
-WS 7	caption	2	By individual authors
-WS 9	caption	1	Addresses. Essays. Lectures (General)
+WS 1	note1		Includes membership lists and administrative reports issued serially or separately. Classify directories in WS 22. Classify other serials issued by societies in W1. For academies and institutes, see WS 23-24.
+WS 5	caption	1	Collected works by several authors
+WS 7	caption	1	Collected works by individual authors
+WS 9	caption	1	Addresses. Essays. Lectures
 WS 11	caption	1	History
 WS 11	table_g		Table G
 WS 11.1	caption	2	General coverage
@@ -25,12 +25,11 @@ WS 15	usage		Monographs and Serials
 WS 16	caption	1	Growth tables. Statistics. Surveys
 WS 16	table_g		Table G
 WS 16	usage		Monographs and Serials
-WS 16	note1		Classify here tables on development, height, weight, and nutrition. Classify here infant and child mortality statistics without causes of death. Classify statistics including causes of death in WA 900.
+WS 16	note1		Classify here tables on development, height, weight, and nutrition. Classify mortality statistics in WA 900.
 WS 16.1	caption	2	General coverage
 WS 16.1	table_g		Not Table G
 WS 16.1	usage		Monographs and Serials
 WS 17	caption	1	Atlases. Pictorial works
-WS 17	note1		Cf. QZ 17 for tissue pathology of disease.
 WS 18	caption	1	Education
 WS 18	note1		Classify here works about education.
 WS 18.2	caption	1	Educational materials
@@ -52,33 +51,28 @@ WS 22	usage		Monographs and Serials
 WS 22.1	caption	2	General coverage
 WS 22.1	table_g		Not Table G
 WS 22.1	usage		Monographs and Serials
-WS 23-24	subheading	1	Academies, institutes, etc.
-WS 23-24	subheading.note1		Classify here also works on organizations which provide public or private services for disabled children which include medical, nursing and hygienic aspects, rehabilitation, etc. Cf. WA 320 for public health aspects.
-WS 23	caption	2	Collective
+WS 23	caption	1	Collective academies, institutes, etc.
 WS 23	table_g		Table G
-WS 23.1	caption	3	General coverage
+WS 23.1	caption	2	General coverage
 WS 23.1	table_g		Not Table G
-WS 24	caption	2	Individual
+WS 24	caption	1	Individual academies, institutes, etc.
 WS 24	cutter		(Cutter from name of institution)
 WS 24	table_g		Table G
 WS 25	caption	1	Laboratory manuals. Technique
 WS 26	caption	1	Equipment and supplies
-WS 26	note1		(e.g., Eating utensils for spastic children)
-WS 26	note2		Classify catalogs in W 26.
-WS 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+WS 26	note1		Classify catalogs in W 26.
+WS 26.5	caption	1	Informatics. Electronic data processing. Computers (General)
 WS 26.5	note1		Classify works on use for special subjects by subject.
-WS 27-28	subheading	1	Hospitals, dispensaries, etc.
-WS 27-28	subheading.note1		Classify here works on psychiatric hospitals for children only. Classify works on community mental health services for children in WM 30.
-WS 27	caption	2	Collective
+WS 27	caption	1	Collective hospitals, clinics, dispensaries, etc.
 WS 27	table_g		Table G
-WS 27.1	caption	3	General coverage
+WS 27	note1		Classify here works on psychiatric hospitals for children only.
+WS 27.1	caption	2	General coverage
 WS 27.1	table_g		Not Table G
-WS 28	caption	2	Individual
+WS 28	caption	1	Individual hospitals, clinics, dispensaries, etc.
 WS 28	cutter		(Cutter from name of hospital)
 WS 28	table_g		Table G
-WS 28.5-28.6	subheading	1	Museums, exhibitions, etc.
-WS 28.5	caption	2	Collective
-WS 28.6	caption	2	Individual
+WS 28.5	caption	1	Collective museums, exhibitions, etc.
+WS 28.6	caption	1	Individual museums, exhibitions, etc.
 WS 28.6	cutter		(Cutter from name of museum, etc.)
 WS 28.6	table_g		Table G
 WS 29	caption	1	Hospital staff manuals
@@ -96,116 +90,155 @@ WS 33.1	table_g		Not Table G
 WS 33.1	usage		Monographs and Serials
 WS 39	caption	1	Handbooks. Resource guides
 WS 39	usage		Monographs and Serials
+WS 80	caption	1	Popular works (General)
 WS 100	caption	1	General works
-WS 100	note1		Classify works on the specialty and on the specialty and diseases here. Classify works on diseases alone in WS 200.
+WS 100	note1		Classify works on both the specialty and diseases here. Classify works on the specialty only in WS 21. Classify works on diseases alone in WS 200.
 WS 103-105	range		Growth and Development
 WS 103	caption	1	Normal physical growth and development
 WS 103	note1		For adolescents, see WS 460.
 WS 104	caption	1	Growth disorders. Failure to thrive
 WS 105	caption	1	Normal mental growth and development. Child psychology
-WS 105	note1		Classify works on psychophysiological aspects in WL, e.g., on physiology of sleep in WL 108; on laterality in WL 335; or with the system involved; on vision and visual perception in WW 103-105; on motor skills in WE 103-104.
 WS 105.5	caption	2	Special topics, A-Z
-WS 105.5.A8	caption	3	Attitudes and adjustments (to death, illness, divorce, etc.)
-WS 105.5.C3	caption	3	Child rearing (Psychological aspects)
-WS 105.5.C3	note1		Classify general works including physiological problems with child care in WS 113.
+WS 105.5.A8	caption	3	Attitudes and adjustments to life change events (death, illness, divorce, etc.)
+WS 105.5.C3	caption	3	Child rearing. Parenting
 WS 105.5.C7	caption	3	Cognition. Fantasy. Imagination
 WS 105.5.C8	caption	3	Communication. Verbal behavior
 WS 105.5.D2	caption	3	Decision making. Logic. Thinking. Concept formation. Perception (Psychological)
 WS 105.5.D2	note1		Classify works on neurophysiological perception and specific types of perception in WL 705 or with the organ involved.
-WS 105.5.D3	caption	3	Deprivation (economic, parental, etc.) and security
+WS 105.5.D3	caption	3	Deprivation (economic, parental, etc.)
 WS 105.5.D8	caption	3	Dreams
-WS 105.5.E5	caption	3	Emotions. Frustrations, etc.
+WS 105.5.E5	caption	3	Emotions
 WS 105.5.E8	caption	3	Evaluation of psychological development (General)
-WS 105.5.E9	caption	3	External influences (literature, motion pictures, television, war, etc.)
-WS 105.5.F2	caption	3	Family relations. Birth order. Only child. Twins. Parent-child relations. Father-child relations. Mother-child relations. Sibling relations, etc.
-WS 105.5.H2	caption	3	Disabled child (Psychological problems)
-WS 105.5.H7	caption	3	Hospitalized child
-WS 105.5.H7	note1		Cf. WA 310-320 Maternal and child welfare.
+WS 105.5.E9	caption	3	Environmental and sociological factors
+WS 105.5.F2	caption	3	Family relations. Only child. Parent-child relations
+WS 105.5.F2	note1		Classify works on sibling relations in WS 105.5.S5.
+WS 105.5.H2	caption	3	[This number not used]
+WS 105.5.H2	note1		Classify works on psychological problems of disabled children in WS 106-107.
+WS 105.5.H7	caption	3	Hospitalized child. Institutionalized child
 WS 105.5.I5	caption	3	Interpersonal relations (doctor, peer, stranger, etc.)
-WS 105.5.I5	note1		Cf. WS 105.5.S6 Race relations. Classify works on interpersonal relations of the mentally disabled child in WS 107.5.R4; dentist's relation to the child in WU 480; on nurse's relation to the child in WY 159.
+WS 105.5.I5	note1		Cf. WS 105.5.S6 Race relations.
 WS 105.5.M2	caption	3	Memory
 WS 105.5.M3	caption	3	Mental health
-WS 105.5.M3	note1		Classify works on school mental health in WA 352.
+WS 105.5.M3	note1		Classify works on school mental health services in WA 352.
 WS 105.5.M4	caption	3	Morals
 WS 105.5.M5	caption	3	Motivation
 WS 105.5.M8	caption	3	Music
 WS 105.5.P3	caption	3	Personality development
-WS 105.5.P5	caption	3	Play and Playthings
+WS 105.5.P5	caption	3	Play and playthings
+WS 105.5.P8	caption	3	Psychological stress
 WS 105.5.S3	caption	3	Self
-WS 105.5.S4	caption	3	Sexual behavior
-WS 105.5.S6	caption	3	Social behavior. Social problems. Race relations
+WS 105.5.S4	caption	3	Sexual behavior. Sexual health
+WS 105.5.S5	caption	3	Sibling relations
+WS 105.5.S6	caption	3	Social behavior. Race relations
 WS 105.5.S6	note1		Cf. WS 105.5.I5 Interpersonal relations.
-WS 107-110	range		Intellectual Disability. Learning Disorders
-WS 107	caption	1	Mentally disabled child. Down syndrome
-WS 107	note1		Classify works on psychiatric aspects in WS 350; on education of the mentally disabled in LC 4601-4640.4; on adult mental disability in WM 300.
-WS 107.5	caption	2	Special topics when related to the mentally disabled child, A-Z
-WS 107.5.B4	caption	3	Biochemistry. Genetics
-WS 107.5.C2	caption	3	Case reports. Biographical accounts
-WS 107.5.C6	caption	3	Communication
-WS 107.5.D3	caption	3	Development. Prognosis
-WS 107.5.F6	caption	3	Foster home care
-WS 107.5.I4	caption	3	Institutionalization
-WS 107.5.I4	note1		Cf. WS 27-28 Hospitals; WS 105.5.H7 Hospitalized child (General).
-WS 107.5.P7	caption	3	Psychomotor disorders
-WS 107.5.P8	caption	3	Psychosocial problems
-WS 107.5.R3	caption	3	Rehabilitation and training (General)
-WS 107.5.R4	caption	3	Relations with doctor, nurse, etc.
-WS 107.5.R5	caption	3	Relations with family. Family adjustment
-WS 110	caption	1	Learning disorders (physical, mental, and neurologic)
+WS 105.5.T4	caption	3	Technology and communications media
+WS 106-110	range		Exceptional Child
+WS 106-110	range.note1		Include here works on exceptional adolescents.
+WS 106	caption	1	Exceptional child (General)
+WS 106	note1		Classify here works about both physical and intellectual disabilities in children.
+WS 106.2	caption	2	Gifted child
+WS 106.4	caption	2	Physically disabled child
+WS 107	caption	2	Intellectual disabilities in children
+WS 107	note1		Classify works on education of the intellectually disabled in LC 4601-4640.4; on intellectual disability in adults in WM 300.
+WS 107.5	caption	3	Special topics when related to the intellectually disabled child, A-Z
+WS 107.5.B4	caption	4	[This number not used]
+WS 107.5.B4	note1		Classify works on genetic aspects of intellectual disabilities in children in WS 107.
+WS 107.5.C2	caption	4	Case reports. Biographical accounts
+WS 107.5.C6	caption	4	Communication
+WS 107.5.D3	caption	4	Development. Prognosis
+WS 107.5.F6	caption	4	[This number not used]
+WS 107.5.F6	note1		Classify works on foster home care for intellectually disabled children in WS 105.5.A8.
+WS 107.5.I4	caption	4	[This number not used]
+WS 107.5.I4	note1		Classify works on institutionalization of children in WS 105.5.H7.
+WS 107.5.P7	caption	4	Psychomotor disorders
+WS 107.5.P8	caption	4	Psychosocial problems. Social behavior
+WS 107.5.R3	caption	4	Rehabilitation and training (General)
+WS 107.5.R4	caption	4	Interpersonal relations
+WS 107.5.R5	caption	4	Relations with family. Family adjustment
+WS 110	caption	1	Learning disabilities (physical, mental, and neurologic)
 WS 110	note1		Classify works on specific disorders in appropriate numbers, e.g., Aphasia WL 340.5. Classify works for the educator in LC 4704.
-WS 113-141	range		Child Care. Nutrition. Physical Examination
-WS 113	caption	1	Care and training
-WS 113	note1		Cf. WS 105.5.C3 for psychological aspects.
-WS 115	caption	1	Nutritional requirements. Nutrition disorders
-WS 115	note1		Classify here general works on nutritional requirements and nutrition disorders of children covering the full age range from birth through adolescence, and on adolescents alone. Classify works on infants alone in WS 120-125, and on children ages 2-12 in WS 130. Classify eating disorders regardless of age group in WM 175.
+WS 113-132	range		Child Care. Nutrition
+WS 113	caption	1	Care and training (General)
+WS 114	caption	2	Infant care
+WS 114	note1		Cf. WQ 175 Prenatal education.
+WS 115	caption	1	Nutritional requirements. Nutrition disorders (General)
+WS 115	note1		Classify here general works on nutritional requirements and nutrition disorders of children covering the full age range from birth through adolescence. Classify works on infants alone in WS 120-125, on children ages 2-12 in WS 130 and on adolescents alone in WS 132. Classify eating disorders regardless of age group in WM 175.
 WS 120	caption	2	In infancy
 WS 125	caption	3	Breast feeding
 WS 130	caption	2	In childhood
+WS 132	caption	2	In adolescence
+WS 135-141	range		Immunization. Physical Examination
 WS 135	caption	1	Prophylactic immunizations
 WS 141	caption	1	Physical examination. Diagnosis. Mass screening. Monitoring
-WS 141	note1		Classify works on examination and diagnosis of specific age groups in WS 405-460. Classify general pediatric diagnostic imaging in WN 240. Classify specific imaging techniques with the technique.
-WS 200-342	range		Diseases of Children and Adolescents
-WS 200-342	range.note1		Classify works on communicable diseases of children, not associated with a system, in the WC schedule.
-WS 200-220	range		General Diseases
+WS 141	note1		Classify works on diagnosis of a specific disease with the disease. Classify general pediatric diagnostic imaging in WN 240. Classify specific imaging techniques with the technique.
+WS 200-220	range		General Diseases of Children and Adolescents
+WS 200-220	range.note1		Classify works on communicable diseases of children, not associated with a system, in the WC schedule.
 WS 200	caption	1	General works
 WS 205	caption	1	Pediatric emergencies
-WS 205	note1		Classify works on newborn emergencies in WS 421.
 WS 210	caption	1	Chronic disease (General)
-WS 220	caption	1	Palliative care. Terminal care
+WS 220	caption	1	Palliative care. Terminal care. Death
+WS 220	note1		Classify works on infant death in WS 430.
 WS 260-342	range		By System
 WS 260-342	range.note1		In the numbers for each system below, include general works on diseases of the system and surgery as a whole, or the organs of the system.
 WS 260-342	range.note2		Classify works on particular diseases with the disease except for the three disease numbers in WS 312, WS 322, and WS 342.
 WS 260-342	range.note3		Classify works on diseases in premature infants in WS 410.
 WS 260-342	range.note4		Classify works on diseases in newborn infants in WS 421.
-WS 260	caption	1	Skin
+WS 260	caption	1	Integumentary system. Connective tissue
+WS 265	caption	1	Skin and connective tissue diseases
 WS 270	caption	1	Musculoskeletal system
+WS 275	caption	1	Musculoskeletal diseases
+WS 276	caption	2	Juvenile arthritis
 WS 280	caption	1	Respiratory system
+WS 285	caption	1	Respiratory tract diseases
 WS 290	caption	1	Cardiovascular system
-WS 300	caption	1	Hemic and lymphatic system
+WS 295	caption	1	Cardiovascular diseases
+WS 300	caption	1	Hemic and immune systems
+WS 305	caption	1	Hemic and lymphatic diseases. Immune system diseases
 WS 310	caption	1	Digestive system
+WS 311	caption	1	Digestive system diseases
 WS 312	caption	2	Diarrheal disorders
 WS 320	caption	1	Urogenital system
+WS 321	caption	1	Urogenital diseases. Urologic diseases
 WS 322	caption	2	Enuresis
 WS 330	caption	1	Endocrine system
+WS 335	caption	1	Endocrine system diseases
 WS 340	caption	1	Nervous system
-WS 342	caption	2	Cerebral palsy
-WS 350-350.8	range		Child Psychiatry
-WS 350	caption	1	Child psychiatry. Child guidance. Psychoses (General)
-WS 350	note1		Cf. WS 107 The mentally disabled child. Classify works on specific disorders in WM.
+WS 340.5	caption	1	Nervous system diseases
+WS 341	caption	2	Brain diseases. Brain injuries
+WS 342	caption	2	Chronic brain damage
+WS 350	range		Child Psychiatry. Child Mental Disorders
+WS 350	caption	1	Child psychiatry. Child guidance
+WS 350	note1		Cf. WS 107 The intellectually disabled child.
 WS 350.2	caption	2	Therapy
 WS 350.2	note1		Classify therapy of a particular disorder with the disorder.
+WS 350.25	caption	3	Art therapy
+WS 350.3	caption	3	Behavior therapy
+WS 350.32	caption	3	Bibliotherapy
+WS 350.33	caption	3	Drug therapy
+WS 350.35	caption	3	Hypnosis
+WS 350.36	caption	3	Imagery
+WS 350.37	caption	3	Music therapy
+WS 350.39	caption	3	Person-centered psychotherapy
 WS 350.4	caption	3	Play therapy
 WS 350.4	note1		Cf. WM 450.5.P7 for play therapy with adults.
 WS 350.5	caption	3	Psychoanalytic therapy
-WS 350.6	caption	2	Behavior disorders. Development disorders. Neurotic disorders (General)
-WS 350.6	note1		Classify works on particular neurotic disorders in WM 171-197.
+WS 350.52	caption	3	Psychotherapy, brief
+WS 350.53	caption	3	Psychotherapy, psychodynamic
+WS 350.55	caption	3	Socioenvironmental therapy
+WS 350.56	caption	3	Transference
+WS 350.6	caption	2	Child mental disorders. Behavioral symptoms (General)
+WS 350.6	note1		Classify works on particular mental disorders in WM 171-197.
+WS 350.7	caption	3	Neurodevelopmental disorders
 WS 350.8	caption	2	Special topics in child psychiatry, A-Z
-WS 350.8.A4	caption	3	Aggression. Violence. Dangerous behavior
-WS 350.8.A8	caption	3	Attention deficit disorder with hyperactivity
-WS 350.8.D2	caption	3	Deception
+WS 350.8.A2	caption	3	Abuse
+WS 350.8.A4	caption	3	Aggression. Violence. Dangerous behavior. Self-injurious behavior
+WS 350.8.A8	caption	3	Attention deficit and disruptive behavior disorders
+WS 350.8.D2	caption	3	[This number not used]
+WS 350.8.D2	note1		Classify works on deception in children in WS 105.5.S6.
 WS 350.8.D3	caption	3	Defense mechanisms
 WS 350.8.H9	caption	3	Hyperkinesis
-WS 350.8.I3	caption	3	Identity crisis
+WS 350.8.I3	caption	3	[This number not used]
+WS 350.8.I3	note1		Classify works on identity crisis in children in WS 105.5.P3.
 WS 350.8.I4	caption	3	Inhibition
 WS 350.8.P3	caption	3	Personality disorders
 WS 350.8.P4	caption	3	Pervasive development disorders
@@ -213,22 +246,77 @@ WS 350.8.P4	note1		Classify works dealing with adults and children here; adults 
 WS 350.8.R9	caption	3	Runaway behavior
 WS 350.8.S6	caption	3	Social behavior disorders
 WS 350.8.S6	note1		Classify works on aggression in WS 350.8.A4.
-WS 360-368	range		Pediatric Specialties
-WS 360	caption	1	Pediatric gynecology (General)
+WS 360-370	range		Pediatric Therapeutics
+WS 360	caption	1	[This number not used]
+WS 360	note1		Classify works on pediatric female genitalia and genital diseases in WS 320-321.
 WS 366	caption	1	Pediatric therapeutics (General)
-WS 368	caption	1	Rehabilitation of disabled children
-WS 405-460	range		By Age Groups
+WS 367	caption	2	Drug therapy
+WS 367	note1		Classify works on drug therapy for mental disorders in children in WS 350.33.
+WS 368	caption	2	Rehabilitation of physically disabled children
+WS 370	caption	2	Occupational therapy
+WS 405-460	range		Topics Related to Specific Age Groups
 WS 405	caption	1	Birth injuries
 WS 410	caption	1	Premature infants. Diseases of premature infants
-WS 410	note1		Classify here works on diseases of premature infants except for the three disease numbers in WS 312, WS 322, and WS 342.
-WS 420	caption	1	Newborn infants. Neonatology
+WS 410	note1		Classify works on cerebral palsy in WS 342.
+WS 420	caption	1	Newborn infants
 WS 421	caption	1	Diseases of newborn infants
-WS 421	note1		Classify here works on diseases of newborn infants except for the three disease numbers in WS 312, WS 322, and WS 342.
-WS 430	caption	1	Infancy
+WS 421	note1		Classify works on cerebral palsy in WS 342.
+WS 430	caption	1	Infant
 WS 440	caption	1	Child
 WS 450	caption	1	Puberty
 WS 460	caption	1	Adolescence (General)
-WS 462-463	range		Adolescent Psychology. Adolescent Psychiatry
+WS 462-470	range		Adolescent Psychology. Adolescent Psychiatry. Adolescent Mental Disorders
 WS 462	caption	1	Adolescent psychology. Adolescent behavior
-WS 463	caption	1	Adolescent mental disorders. Psychotherapy. Psychoanalysis. Psychoses.
-WS 463	note1		Classify specific mental disorders with the disorder in WM.
+WS 462.5	caption	2	Special topics, A-Z
+WS 462.5.A5	caption	3	Alcohol and drug use. Substance-related disorders
+WS 462.5.A8	caption	3	Attitudes and adjustments to life change events (death, illness, divorce, etc.)
+WS 462.5.C7	caption	3	Cognition. Fantasy. Imagination
+WS 462.5.C8	caption	3	Communication. Verbal behavior
+WS 462.5.D2	caption	3	Decision making
+WS 462.5.D3	caption	3	Deprivation (economic, parental, etc.)
+WS 462.5.D8	caption	3	Dreams
+WS 462.5.E5	caption	3	Emotions
+WS 462.5.E8	caption	3	Evaluation of psychological development (General)
+WS 462.5.E9	caption	3	Environmental and sociological factors
+WS 462.5.F2	caption	3	Family relations. Only child. Parent-child relations
+WS 462.5.F2	note1		Classify works on sibling relations in in WS 462.5.S5.
+WS 462.5.I5	caption	3	Interpersonal relations (doctor, peer, stranger, etc.)
+WS 462.5.M2	caption	3	Memory
+WS 462.5.M3	caption	3	Mental health
+WS 462.5.M3	note1		Classify works on school mental health services in WA 352-353.
+WS 462.5.M4	caption	3	Morals
+WS 462.5.M5	caption	3	Motivation
+WS 462.5.M8	caption	3	Music
+WS 462.5.P3	caption	3	Personality development
+WS 462.5.P7	caption	3	Pregnancy. Reproductive behavior
+WS 462.5.P8	caption	3	Psychological stress
+WS 462.5.S3	caption	3	Self
+WS 462.5.S4	caption	3	Sexual behavior. Sexual health
+WS 462.5.S5	caption	3	Sibling relations
+WS 462.5.S55	caption	3	Smoking. Tobacco use
+WS 462.5.S6	caption	3	Social behavior. Race relations
+WS 462.5.T4	caption	3	Technology and communications media
+WS 463	caption	1	Adolescent psychiatry. Adolescent mental disorders. Behavioral symptoms
+WS 463	note1		Cf. WS 107 The intellectually disabled adolescent. Classify works on particular mental disorders in WM 171-197.
+WS 464	caption	2	Therapy
+WS 464	note1		Classify therapy of a particular disorder with the disorder.
+WS 464.5	caption	3	Art therapy
+WS 465	caption	3	Behavior therapy
+WS 465.2	caption	3	Bibliotherapy
+WS 465.5	caption	3	Hypnosis
+WS 465.6	caption	3	Imagery
+WS 465.7	caption	3	Music therapy
+WS 466	caption	3	Psychotherapy (General or not elsewhere classified)
+WS 466.3	caption	3	Person-centered psychotherapy
+WS 467	caption	3	Socioenvironmental therapy
+WS 468	caption	3	Transference
+WS 470.A-Z	caption	2	Special topics in adolescent psychiatry
+WS 470.A2	caption	3	Abuse
+WS 470.A4	caption	3	Aggression. Violence. Dangerous behavior. Self-injurious behavior
+WS 470.D3	caption	3	Defense mechanisms
+WS 470.I4	caption	3	Inhibition
+WS 470.P3	caption	3	Personality disorders
+WS 470.R9	caption	3	Runaway behavior
+WS 470.S6	caption	3	Social behavior disorders
+WS 470.S6	note1		Classify works on aggression in WS 470.A4.
+WS 470.S8	caption	3	Suicidal behavior

@@ -1,15 +1,14 @@
 number	element	level	content
 WU	schedule		Dentistry. Oral Surgery
-WU 1-49	range		Reference Works. General Works
+WU 1-100	range		Reference Works. General Works
 WU 1	caption	1	Organizations. Societies (General or not elsewhere classified)
 WU 1	cutter		(Cutter from name of organization or society)
 WU 1	table_g		Table G
 WU 1	usage		Monographs and Serials
-WU 1	note1		Includes membership lists issued serially or separately. Classify directories in WU 22. Classify annual reports, journals, etc., in W1. For academies and institutes, see WU 23-24.
-WU 5-7	subheading	1	Collected works (General)
-WU 5	caption	2	By several authors
-WU 7	caption	2	By individual authors
-WU 9	caption	1	Addresses. Essays. Lectures (General)
+WU 1	note1		Includes membership lists and administrative reports issued serially or separately. Classify directories in WU 22. Classify other serials issued by societies in W1. For academies and institutes, see WU 23-24.
+WU 5	caption	1	Collected works by several authors
+WU 7	caption	1	Collected works by individual authors
+WU 9	caption	1	Addresses. Essays. Lectures
 WU 11	caption	1	History
 WU 11	table_g		Table G
 WU 11.1	caption	2	General coverage
@@ -26,13 +25,14 @@ WU 16.1	caption	2	General coverage
 WU 16.1	table_g		Not Table G
 WU 16.1	usage		Monographs and Serials
 WU 17	caption	1	Atlases. Pictorial works
-WU 17	note1		Classify atlases limited to a particular part of the system with the part in the form number for atlases where available, e.g., WU 317, WU 417, WU 507, or WU 600.7.
+WU 17	note1		Classify atlases on operative dentistry in WU 317. Classify atlases on orthodontics in WU 417. Classify atlases on prosthodontics in WU 507. Classify atlases on oral surgical procedures in WU 600.7.
 WU 18	caption	1	Education
 WU 18	note1		Classify here works about education.
 WU 18.2	caption	1	Educational materials
 WU 18.2	usage		Monographs and Serials
 WU 18.2	note1		Classify here educational materials, e.g., outlines, questions and answers, programmed instruction, computer-assisted instruction, etc., regardless of format. Classify textbooks, regardless of format, by subject.
-WU 18.5	caption	1	Education of dental assistants, hygienists, and technicians
+WU 18.5	caption	1	[This number not used]
+WU 18.5	note1		Classify works on education of dental auxiliaries in WU 18.
 WU 19	caption	1	Schools, departments, and faculties of dentistry
 WU 19	table_g		Table G
 WU 19	usage		Monographs and Serials
@@ -50,36 +50,40 @@ WU 22	usage		Monographs and Serials
 WU 22.1	caption	2	General coverage
 WU 22.1	table_g		Not Table G
 WU 22.1	usage		Monographs and Serials
-WU 23-24	subheading	1	Laboratories, academies, institutes, etc.
-WU 23	caption	2	Collective
-WU 24	caption	2	Individual
+WU 23	caption	1	Collective laboratories, academies, institutes, etc.
+WU 24	caption	1	Individual laboratories, academies, institutes, etc.
 WU 24	cutter		(Cutter from name of institution)
-WU 24.5	caption	1	Banks
+WU 24.5	caption	1	Tooth banks
 WU 24.5	table_g		Table G
 WU 24.51	caption	2	General coverage
 WU 24.51	table_g		Not Table G
 WU 25	caption	1	Laboratory manuals (General). Technique
-WU 25	note1		Classify manuals of prosthetic dentistry in WU 500-530.
 WU 26	caption	1	Equipment and supplies (General)
-WU 26	note1		Classify catalogs in W 26; works on dental materials in WU 180-190; on orthodontic appliances in WU 426.
-WU 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+WU 26	note1		Classify catalogs in W 26; works on dental materials in WU 180-190; on orthodontic appliances in WU 426; on dental prostheses in WU 510; on maxillofacial prostheses in WU 626.
+WU 26.5	caption	1	Informatics. Electronic data processing. Computers (General)
 WU 26.5	note1		Classify works on use for special subjects by subject.
-WU 27-28	subheading	1	Hospitals, clinics, dispensaries, etc.
-WU 27	caption	2	Collective
+WU 27	caption	1	Collective dental facilities, etc.
 WU 27	table_g		Table G
-WU 27.1	caption	3	General coverage
+WU 27.1	caption	2	General coverage
 WU 27.1	table_g		Not Table G
-WU 28	caption	2	Individual
-WU 28	cutter		(Cutter from name of hospital)
+WU 28	caption	1	Individual dental facilities, etc.
+WU 28	cutter		(Cutter from name of facility)
 WU 28	table_g		Table G
-WU 28.5-28.6	subheading	1	Museums, exhibitions, etc.
-WU 28.5	caption	2	Collective
-WU 28.6	caption	2	Individual
+WU 28.5	caption	1	Collective museums, exhibitions, etc.
+WU 28.6	caption	1	Individual museums, exhibitions, etc.
 WU 28.6	cutter		(Cutter from name of museum, etc.)
 WU 28.6	table_g		Table G
-WU 29	caption	1	Dental care and health. Dental infection control
-WU 29	note1		Cf. W 260 Dental insurance; WC 195 for general works on infection control; WX 167 for hospital infection control; WG 460 for dental care of patients with cardiac disease.
-WU 30	caption	1	Surveys
+WU 29	caption	1	Dental care. Dental health services
+WU 29	table_g		Table G
+WU 29	note1		Cf. WG 460 for dental care of patients with cardiac disease.
+WU 29.1	caption	2	General coverage
+WU 29.1	table_g		Not Table G
+WU 29.3	caption	1	Medical emergencies during dental care
+WU 29.5	caption	1	Dental infection control
+WU 30	caption	1	Dental health surveys
+WU 30	table_g		Table G
+WU 30.1	caption	2	General coverage
+WU 30.1	table_g		Not Table G
 WU 32	caption	1	Laws
 WU 32	table_g		Table G
 WU 32	usage		Monographs and Serials
@@ -94,103 +98,135 @@ WU 33.1	table_g		Not Table G
 WU 33.1	usage		Monographs and Serials
 WU 39	caption	1	[This number not used]
 WU 39	note1		Classify handbooks on dentistry in WU 49.
-WU 40	caption	2	Licensure of dentists and dental hygienists
+WU 40	caption	2	Accreditation. Licensure. Standards
 WU 40	table_g		Table G
 WU 40.1	caption	3	General coverage
 WU 40.1	table_g		Not Table G
-WU 44	caption	2	Malpractice
+WU 44	caption	2	Malpractice. Liability
 WU 44	table_g		Table G
 WU 44.1	caption	3	General coverage
 WU 44.1	table_g		Not Table G
 WU 49	caption	1	Handbooks. Resource guides
 WU 49	usage		Monographs and Serials
-WU 50-95	range		Ethics. Professional Practice and Personnel. Records
 WU 50	caption	1	Dental ethics
 WU 58	caption	1	Advertising
 WU 61	caption	1	Dentists' interpersonal relations. Attitude
-WU 61	note1		Classify here work on relations with patients, the public, physicians, etc.
+WU 61	note1		Classify here works on relations with patients and other professionals.
 WU 77	caption	1	Dental economics. Practice management
 WU 79	caption	2	Group practice. Partnership practice
 WU 80	caption	1	Popular works (General)
-WU 80	note1		Classify works for children in WU 113.6
+WU 80	note1		Classify popular works for children in WU 113.6
 WU 90	caption	1	Auxiliary personnel
-WU 90	note1		(e.g., Duties, professional opportunities, work manuals)
-WU 90	note2		Classify works on dental technicians in WU 150.
 WU 95	caption	1	Dental records
-WU 100-113.7	range		Anatomy. Physiology. Hygiene
 WU 100	caption	1	General works
-WU 100	note1		Classify works on specialty and on the specialty and diseases here. Classify works on diseases alone in WU 140. Include here works about dentistry written for practitioners of other specialties.
-WU 101	caption	1	Anatomy. Histology. Morphology. Embryology
-WU 101	note1		Include works on the jaw.
-WU 101.5	caption	1	Malformations and abnormalities of jaws, mouth, and/or teeth (General)
-WU 101.5	note1		Cf. WU 600 Oral surgical procedures.
+WU 100	note1		Classify works on the specialty and diseases here. Include here works about dentistry written for practitioners of other specialties.
+WU 101-120	range		Stomatognathic System
+WU 101	caption	1	Stomatognathic system (General or not elsewhere classified)
+WU 101	note1		Classify works on dentition in WU 210-WU 240.5.
+WU 101.5	caption	1	Malformations and abnormalities of the jaw and mouth (General or not elsewhere classified)
+WU 101.5	note1		Cf. WU 600 Oral surgical procedures. Classify works on tooth abnormalities in WU 260.
 WU 102	caption	1	Physiology
-WU 102	note1		(e.g., Mastication)
-WU 102	note2		Include works on the jaw.
-WU 105	caption	1	Dental emergencies (General)
-WU 113	caption	1	Oral health and hygiene. Preventive and prophylactic dentistry
-WU 113	note1		Classify here works on school education and prophylactic programs. Cf. WA 350 School dental services. Classify popular works for the adult in WU 80.
+WU 102	note1		Classify works on tooth physiology in WU 215.
+WU 105	caption	1	[This number not used]
+WU 105	note1		Classify works on medical emergencies during dental care in WU 29.3.
+WU 113	caption	1	Oral health. Preventive and prophylactic dentistry
+WU 113	note1		Classify popular works for the adult in WU 80.
 WU 113.6	caption	2	Works for and about children
-WU 113.6	note1		Classify general works on pediatric dentistry in WU 480.
+WU 113.6	note1		Classify here works on school education and prophylactic programs. Classify works on oral hygiene in general at WU 115. Cf. WA 350 School dental services. Classify general works on pediatric dentistry in WU 480.
 WU 113.7	caption	2	Nutrition and oral health (General)
-WU 113.7	note1		Cf. WU 270 Caries. Etiology of caries.
-WU 140-166	range		Diseases. Injuries. Technology. Therapeutics
-WU 140	caption	1	Stomatognathic diseases (General). Oral pathology
-WU 140	note1		Classify works on mouth diseases written for the dentist here; classify works for the gastroenterologist in WI 200; classify works on jaw diseases alone in WU 140.5.
-WU 140.5	caption	1	Jaw diseases
-WU 140.5	note1		Classify here works on temporomandibular joint syndrome also. Cf. WU 600-610 Injuries and surgery of the jaw.
+WU 113.7	note1		Cf. WU 270 Tooth Demineralization.
+WU 115	caption	1	Oral hygiene
+WU 115	note1		Classify works on oral hygiene for children in WU 113.6.
+WU 120	caption	1	Dental health education
+WU 140-170	range		Stomatognathic Diseases. Injuries. Technology. Therapeutics
+WU 140	caption	1	Stomatognathic diseases (General)
+WU 140	note1		Classify works on jaw diseases alone in WU 140.5; classify works on mouth diseases alone in WU 140.8.
+WU 140.5	caption	2	Jaw diseases
+WU 140.5	note1		Cf. WU 610 Injuries and surgery of the jaw.
+WU 140.8	caption	2	Mouth diseases
+WU 140.8	note1		Classify works on mouth diseases written for the dentist here; classify works for the gastroenterologist in WI 200.
 WU 141	caption	2	Examination. Diagnosis. Diagnostic methods (General). Monitoring
 WU 141	note1		Classify works on X-ray diagnosis in WN 230.
-WU 141.5	caption	3	Specific diagnostic methods, A-Z
-WU 141.5.C3	caption	4	Cephalometry
-WU 141.5.O2	caption	4	Odontometry
-WU 150	caption	1	Dental technology (General). Dental technicians
+WU 141.5	caption	3	[This number not used]
+WU 141.5	note1		Classify specific diagnostic methods in WU 141.
+WU 141.5.C3	caption	4	[This number not used]
+WU 141.5.C3	note1		Classify works on cephalometry used in dentistry in WU 141.
+WU 141.5.O2	caption	4	[This number not used]
+WU 141.5.O2	note1		Classify works on odontometry in WU 215.
+WU 150	caption	1	Dental technology (General)
 WU 150	note1		Classify works on technology for particular procedures with that procedure.
-WU 158	caption	1	Oral and dental injuries (General)
-WU 158	note1		Classify works on maxillofacial injuries and jaw fractures and dislocations in WU 610.
-WU 166	caption	1	Oral and dental therapeutics
-WU 170-190	range		Dental Chemistry and Materials
-WU 170	caption	1	Dental chemistry (General)
+WU 158	caption	1	[This number not used]
+WU 158	note1		Classify works on tooth injuries in WU 247. Classify works on mouth injuries in WU 140.8.
+WU 166	caption	1	Oral and dental therapeutics (General)
+WU 166	note1		Classify works on therapy for a specific oral or dental disease with the disease.
+WU 170	caption	1	[This number not used]
+WU 170	note1		Classify works on chemistry in LC's QD schedule.
+WU 180-195	range		Dental Materials
 WU 180	caption	1	Dental alloys and metals
 WU 190	caption	1	Dental materials (General or not elsewhere classified)
-WU 210-290	range		Dental Anatomy. Diseases
-WU 210	caption	1	Dentition
-WU 220	caption	1	Enamel. Dentin
-WU 230	caption	1	Dental pulp. Tooth root. Dental cementum. Root canals. Endodontics
-WU 230	note1		Classify works on reimplantation in WU 640.
-WU 240	caption	1	Periodontium. Alveolar process. Gingiva (Periodontics)
+WU 192	caption	2	Dental cements
+WU 194	caption	2	Dental porcelain
+WU 195	caption	2	Dental synthetic resins
+WU 210-240	range		Dentition
+WU 210	caption	1	Dentition. Dental physiological phenomena
+WU 215	caption	2	Tooth
+WU 220	caption	3	Enamel. Dentin
+WU 230	caption	3	Dental pulp
+WU 235	caption	3	Tooth root. Root canal therapy
+WU 235	note1		Classify works on reimplantation in WU 640.
+WU 240	caption	2	Periodontium. Alveolar process
+WU 240.5	caption	3	Gingiva
+WU 241-272	range		Periodontal Diseases. Tooth Diseases
+WU 241	caption	1	Periodontal diseases (General or not elsewhere classified)
 WU 242	caption	2	Periodontitis and related diseases
-WU 250	caption	1	Dental deposits
-WU 270	caption	1	Caries. Etiology of caries. Effect of fluoridation
-WU 280	caption	1	Oral and dental neoplasms
+WU 246	caption	1	Tooth diseases
+WU 247	caption	2	Tooth injuries
+WU 250	caption	2	Dental deposits
+WU 260	caption	2	Tooth abnormalities
+WU 270	caption	2	Tooth demineralization
+WU 270	note1		Classify works on dental cavity treatment in WU 317-WU 360.
+WU 272	caption	2	Fluoridation. Fluoride treatment
+WU 272	note1		Classify works on adverse effects of fluoridation in QV 282.
+WU 280-290	range		Neoplasms. Oral Manifestations
+WU 280	caption	1	Oral neoplasms
 WU 290	caption	1	Oral manifestations
 WU 290	note1		Classify works on oral manifestations of specific diseases with the disease.
 WU 300-360	range		Operative Dentistry
 WU 300	caption	1	General works
-WU 317	caption	1	Atlases
-WU 350	caption	1	Cavities. Cavity treatment
-WU 360	caption	1	Inlays
+WU 317	caption	1	Atlases. Pictorial works
+WU 350	caption	1	Cavity treatment
+WU 350	note1		Classify works on dental caries in general at WU 270.
+WU 355	caption	1	Dental restoration
+WU 360	caption	2	Inlays
 WU 400-440	range		Orthodontics
 WU 400	caption	1	General works
-WU 417	caption	1	Atlases
+WU 400	note1		Include here works on orthodontics for children or adults.
+WU 417	caption	1	Atlases. Pictorial works
 WU 426	caption	1	Orthodontic appliances
-WU 440	caption	1	Occlusion. Malocclusion
-WU 460-495	range		Special Patient Groups
+WU 440	caption	1	Malocclusion
+WU 450-495	range		Other Dental Specialties and Special Patient Groups
+WU 450	caption	1	Public health dentistry
 WU 460	caption	1	Dental care for the chronically ill
-WU 470	caption	1	Dental care for the disabled
+WU 470	caption	1	Dental care for persons with disabilities
 WU 480	caption	1	Pediatric dentistry. Dental care for children
+WU 480	note1		Classify popular works in WU 113.6.
 WU 490	caption	1	Geriatric dentistry. Dental care for the aged
 WU 495	caption	1	Military dentistry
 WU 500-530	range		Prosthodontics
-WU 500-530	range.note1		Classify works on cleft palate prosthesis in WV 440; on maxillofacial and mandibular prosthesis in WU 600.
-WU 500	caption	1	General works. Dental prosthesis (General)
-WU 507	caption	1	Atlases
-WU 515	caption	1	Partial dentures. Bridges. Crowns
-WU 530	caption	1	Complete dentures
-WU 600-640	range		Oral Surgery
+WU 500	caption	1	General works
+WU 500	note1		Classify here works on the specialty or procedures.
+WU 507	caption	1	Atlases. Pictorial works
+WU 510	caption	1	Dental prosthesis
+WU 510	note1		Classify works on cleft palate prosthesis in WV 440; on maxillofacial prosthesis in WU 626.
+WU 511	caption	2	Crowns
+WU 512	caption	2	Dentures
+WU 515	caption	3	Partial dentures
+WU 530	caption	3	Complete dentures
+WU 600-640	range		Oral Surgical Procedures
 WU 600	caption	1	General works
-WU 600	note1		Cf. WO 460 Anesthesia in dentistry. Include here general works on mandibular and maxillofacial prosthesis. Classify works on patients with cardiac problems in WG 460.
-WU 600.7	caption	1	Atlases
+WU 600	note1		Cf. WO 460 Anesthesia in dentistry. Classify works on patients with cardiac problems in WG 460.
+WU 600.7	caption	1	Atlases. Pictorial works
 WU 605	caption	1	Tooth extraction
-WU 610	caption	1	Maxillofacial injuries. Mandibular injuries. Fractures and dislocations of the jaw
-WU 640	caption	1	Dental implantation. Tooth reimplantation. Transplantation
+WU 610	caption	1	Maxillofacial injuries
+WU 626	caption	1	Maxillofacial prosthesis
+WU 640	caption	1	Dental implantation. Tooth reimplantation. Oral transplantation

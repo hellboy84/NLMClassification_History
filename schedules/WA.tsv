@@ -6,13 +6,12 @@ WA 1	caption	1	Organizations. Societies (General or not elsewhere classified)
 WA 1	cutter		(Cutter from name of organization or society)
 WA 1	table_g		Table G
 WA 1	usage		Monographs and Serials
-WA 1	note1		Includes membership lists issued serially or separately. Classify directories in WA 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see WA 23-24.
+WA 1	note1		Includes membership lists and administrative reports issued serially or separately. Classify directories in WA 22. Classify other serials issued by societies in W1. For academies and institutes, see WA 23-24. Classify works about specific international public health organizations in WA 530.
 WA 4	caption	1	Works on general hygiene
 WA 4	note1		Classify works on personal hygiene only in QT 180-275.
-WA 5-7	subheading	1	Collected works (General)
-WA 5	caption	2	By several authors
-WA 7	caption	2	By individual authors
-WA 9	caption	1	Addresses. Essays. Lectures (General)
+WA 5	caption	1	Collected works by several authors
+WA 7	caption	1	Collected works by individual authors
+WA 9	caption	1	Addresses. Essays. Lectures
 WA 11	caption	1	History
 WA 11	table_g		Table G
 WA 11.1	caption	2	General coverage
@@ -23,10 +22,12 @@ WA 15	caption	1	Classification. Terminology
 WA 15	usage		Monographs and Serials
 WA 16	caption	1	Tables. Statistics. Surveys
 WA 16	table_g		Table G
-WA 16	note1		Use for serials only; for monographs, use WA 900.
+WA 16	usage		Serials and serial analytics only
+WA 16	note1		For monographs, use WA 900. Classify serial government statistics in W2.
 WA 16.1	caption	2	General coverage
 WA 16.1	table_g		Not Table G
-WA 16.1	note1		Use for serials only; for monographs, use WA 900.
+WA 16.1	usage		Serials and serial analytics only
+WA 16.1	note1		For monographs, use WA 900.
 WA 17	caption	1	Atlases. Pictorial works
 WA 18	caption	1	Education
 WA 18	note1		Classify here works about education.
@@ -43,40 +44,41 @@ WA 19.1	usage		Monographs and Serials
 WA 20.5	caption	1	Research (General)
 WA 20.5	note1		Classify here works about research in general. Classify research limited to a particular subject with the subject.
 WA 21	caption	1	Public health as a profession. Ethics. Peer review
-WA 22	caption	1	Directories
+WA 22	caption	2	Directories
 WA 22	table_g		Table G
-WA 22	usage		Monographs and Serials
 WA 22.1	caption	2	General coverage
 WA 22.1	table_g		Not Table G
 WA 22.1	usage		Monographs and Serials
-WA 23-24	subheading	1	Laboratories, academies, institutes, etc.
-WA 23	caption	2	Collective
-WA 24	caption	2	Individual
+WA 23	caption	1	Collective laboratories, academies, institutes, etc.
+WA 24	caption	1	Individual laboratories, academies, institutes, etc.
 WA 24	cutter		(Cutter from name of institution)
 WA 25	caption	1	Laboratory manuals. Technique
 WA 26	caption	1	Equipment and supplies
 WA 26	note1		Classify catalogs in W 26. Classify works on safety equipment in general in WA 260; on industrial safety equipment in WA 485.
-WA 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+WA 26.5	caption	1	Informatics. Electronic data processing. Computers (General)
 WA 26.5	note1		Classify works on use for special subjects by subject.
-WA 27-28	subheading	1	Museums, exhibitions, etc.
-WA 27	caption	2	Collective
-WA 28	caption	2	Individual
+WA 27	caption	1	Collective museums, exhibitions, etc.
+WA 28	caption	1	Individual museums, exhibitions, etc.
 WA 28	cutter		(Cutter from name of museum or exhibit)
 WA 28	table_g		Table G
 WA 30	caption	1	Socioeconomic and environmental factors in public health (General)
 WA 30	note1		Classify works on rural health and hygiene in WA 390; on urban health and hygiene in WA 380.
+WA 30.2	caption	2	Climate change
 WA 30.5	caption	2	Environmental medicine. Environmental illness
+WA 30.7	caption	2	One Health
 WA 31	caption	2	Social medicine. Medical sociology
 WA 32	caption	1	Laws
 WA 32	table_g		Table G
 WA 32	usage		Monographs and Serials
-WA 32	note1		Classify pure food laws in WA 697.
+WA 32	note1		Classify laws related to food or beverages in WA 697.
 WA 32.1	caption	2	General coverage
 WA 32.1	table_g		Not Table G
 WA 32.1	usage		Monographs and Serials
+WA 32.1	note1		Classify laws related to food or beverages in WA 697.
 WA 33	caption	2	Discussion of law
 WA 33	table_g		Table G
 WA 33	usage		Monographs and Serials
+WA 33	note1		Classify works discussing laws related to food or beverages in WA 697.
 WA 33.1	caption	3	General coverage
 WA 33.1	table_g		Not Table G
 WA 33.1	usage		Monographs and Serials
@@ -85,23 +87,31 @@ WA 39	usage		Monographs and Serials
 WA 54	caption	1	Registration and certification of the dead
 WA 55	caption	1	Registration of notifiable diseases
 WA 100	caption	1	General works
+WA 103	caption	1	Medical geography. Geography of disease (General)
+WA 103	note1		Classify works on geography of diseases in specific locations in WA 104. Classify works on the effect of climate change in WA 30.2.
+WA 104	caption	2	Diseases of geographic areas
+WA 104	table_g		Table G
 WA 105	caption	1	Epidemiology
 WA 105	note1		Classify works on the specialty and on the specialty and methods here. Classify works on epidemiologic methods alone in WA 950. Classify statistics in WA 900.
 WA 106	caption	2	Disease reservoirs
+WA 106	table_g		Table G
+WA 106.1	caption	3	General coverage
+WA 106.1	table_g		Not Table G
 WA 108-245	range		Preventive Medicine
 WA 108	caption	1	Preventive health services. Preventive medicine (General)
 WA 110	caption	1	Prevention and control of communicable diseases. Transmission of infectious diseases
 WA 110	note1		Classify works on immunological aspects in QW 700; on insect control in QX 600; on other pest control in WA 240; on control of sexually transmitted diseases in WC 142.
 WA 115	caption	2	Immunization
-WA 115	note1		Classify works on public health aspects of immunization here. Classify works on immunological aspects in QW 800-815.
+WA 115	note1		Classify works on public health aspects of immunization here. Classify works on immunological aspects in QW 942-949.
 WA 230	caption	2	Quarantine
 WA 230	note1		Classify material on laws in WA 32-33.
 WA 234	caption	3	Port and maritime quarantine
 WA 240	caption	1	Disinfection. Disinfestation. Pesticides (Including diseases caused by)
-WA 240	note1		Classify works on immunological aspects in QX 650. Classify works on ectoparasitic infestations and disinfestations in WC 900.
+WA 240	note1		Classify works on ectoparasitic infestations and disinfestations in WR 345.
 WA 243	caption	1	Diagnostic services
-WA 243	note1		Classify works on mass chest X-ray in WF 225; on mobile health units in WX 190.
+WA 243	note1		Classify works on mobile health units in WX 190.
 WA 245	caption	2	Mass screening. Multiphasic screening
+WA 245	note1		Classify works on mass chest X-ray in WF 975.
 WA 250-295	range		Accident and Injury Prevention. Disasters
 WA 250	caption	1	General works
 WA 250	note1		Classify works on occupational accidents and their prevention in WA 485.
@@ -111,25 +121,25 @@ WA 275	caption	1	Traffic accidents. Public health aspects of driving
 WA 288	caption	1	Accidents in the home, office, etc.
 WA 288	note1		Include works on household articles and products as causes of accidents.
 WA 289	caption	1	Consumer protection and product safety (General)
-WA 290	caption	1	Emergency responders
+WA 290	caption	1	Emergency responders. Paramedicine
 WA 290	note1		Classify here works on all types of emergency responders. Classify works on services provided by emergency medical technicians alone at WX 215.
-WA 292	caption	1	First aid in illness and injury (e.g., Bandaging. Minor injuries)
-WA 292	note1		Classify works on resuscitation in anesthesiology in WO 250; on resuscitation of the newborn in WQ 450. Classify military first aid manuals in UH 396. Classify works on wilderness medicine in WB 107.
+WA 292	caption	1	First aid in illness and injury
+WA 292	note1		Classify works on resuscitation in anesthesiology in WO 245; on resuscitation of the newborn in WQ 450. Classify military first aid manuals in UH 396. Classify works on wilderness medicine in WD 680.
 WA 295	caption	1	Disasters. Disaster medicine. Rescue work. Terrorism
-WA 295	note1		Works on preparedness, response, and rescue in major public health emergencies are classified here. Classify disaster planning in hospitals in WX 185. Classify hospital emergency service in WX 215.
-WA 300-395	range		Health Problems of Special Population Groups
-WA 300	caption	1	Health issues of special population groups
+WA 295	note1		Works on preparedness, response, and rescue in major public health emergencies are classified here. Classify disaster planning in hospitals in WX 186. Classify hospital emergency service in WX 215.
+WA 300-395	range		Health Issues of Specific Groups of People
+WA 300	caption	1	Health issues of specific groups of people
 WA 300	table_g		Table G
-WA 300	note1		Classify general works on diseases generally associated with particular ethnic groups in WB 720. Include here works on particular groups not elsewhere classified.
+WA 300	note1		Include here works on particular groups not elsewhere classified.
 WA 300.1	caption	2	General coverage
 WA 300.1	table_g		Not Table G
-WA 305	caption	1	Mental health of special population groups
+WA 305	caption	1	Mental health issues of specific groups of people
 WA 305	table_g		Table G
-WA 305	note1		Classify works on particular diseases in WM. Cf. WM 105 for general works on mental health.
+WA 305	note1		Include here works on particular groups not elsewhere classified. Classify works on particular diseases in WM.
 WA 305.1	caption	2	General coverage
 WA 305.1	table_g		Not Table G
 WA 306	caption	1	Men's health
-WA 308	caption	1	Family health
+WA 308	caption	1	Family health. Family violence
 WA 308	note1		Cf. W 89 Family practice as a specialty; WB 110 for works for the family doctor.
 WA 309	caption	1	Women's health
 WA 309	table_g		Table G
@@ -145,15 +155,29 @@ WA 320	table_g		Table G
 WA 320.1	caption	2	General coverage
 WA 320.1	table_g		Not Table G
 WA 325	caption	1	Child abuse
-WA 325	note1		Classify works on the psychological effect on the child at WS 350, etc.; on adult survivors of child abuse at WM 167.
+WA 325	note1		Classify works on the psychological effect on the child at WS 350.8.A2; on adolescents at WS 470.A2; on adult survivors of child abuse at WM 167.
+WA 327	caption	1	Child labor
+WA 327	table_g		Table G
+WA 327.1	caption	2	General coverage
+WA 327.1	table_g		Not Table G
 WA 330	caption	1	Adolescent health services
+WA 330	table_g		Table G
+WA 330.1	caption	2	General coverage
+WA 330.1	table_g		Not Table G
 WA 350	caption	1	School health and hygiene services. School dental health services
-WA 350	note1		Classify works on diseases of school children in WS. Cf. WU 113 for dental hygiene.
+WA 350	note1		Cf. WU 113.6 for dental hygiene.
 WA 351	caption	2	Universities and colleges
 WA 352	caption	1	School mental health services
 WA 352	note1		Classify works on diseases in WM.
 WA 353	caption	2	Universities and colleges
-WA 360	caption	1	Veterans health
+WA 356	caption	1	Elder welfare. Elder abuse
+WA 356	note1		Classify health services for the aged in WT 31.
+WA 360	caption	1	Military health. Veterans health
+WA 360	note1		Classify works on physical and mental health here.
+WA 370	caption	1	Persons with disabilities
+WA 370	table_g		Table G
+WA 370.1	caption	2	General coverage
+WA 370.1	table_g		Not Table G
 WA 380	caption	1	Urban health and hygiene
 WA 380	note1		Cf. WA 546 Local health administration.
 WA 390	caption	1	Rural health and hygiene
@@ -162,15 +186,16 @@ WA 395	caption	1	Health in developing countries (General)
 WA 395	note1		Classify works on public health in specific countries or regions in WA 300.
 WA 400-495	range		Occupational Medicine, Health, and Hygiene
 WA 400	caption	1	General works (including occupational diseases)
-WA 400	note1		Classify works on particular diseases by system, etc. Cf. WF 405 Tuberculosis in the workplace; WR 600 Occupational dermatitis; WW 505 Occupational ophthalmology. For specific non-industrial occupations see WA 487.5.
+WA 400	note1		Classify works on particular diseases by system, etc. Cf. WR 600 Occupational dermatitis; WW 505 Occupational ophthalmology. For specific non-industrial occupations see WA 487.5.
 WA 412	caption	1	Medical and dental services
-WA 420	caption	1	Violence in the workplace (General or not elsewhere classified)
-WA 420	note1		Classify violence in health facilities at WX 185.
+WA 420	caption	1	Harassment or violence in the workplace (General or not elsewhere classified)
+WA 420	note1		Classify works on harassment or violence in health facilities in WX 160.5.
 WA 440	caption	1	Prevention and control of occupational diseases
 WA 450	caption	2	Air quality in the workplace
 WA 465	caption	2	Industrial poisons and poisoning (General)
 WA 465	note1		Classify works on toxicology of chemicals with no industrial health emphasis and on specific chemicals in QV 600-662; or if pesticides in WA 240.
-WA 470	caption	2	Illumination. Noise. Radiation. Vibration
+WA 470	caption	2	Illumination. Noise. Non-ionizing radiation. Vibration
+WA 470	note1		Classify works on effects of ionizing radiation in WN 600-610.
 WA 475	caption	2	Occupational fatigue
 WA 475	note1		Classify works on mental fatigue only in WA 495.
 WA 485	caption	1	Occupational accidents and injuries. Safety equipment (General or not elsewhere classified)
@@ -182,7 +207,9 @@ WA 487.5.A78	caption	3	Artists
 WA 487.5.D4	caption	3	Dancers
 WA 487.5.E6	caption	3	Emergency responders
 WA 487.5.F4	caption	3	Firefighters
-WA 487.5.H4	caption	3	Health Personnel
+WA 487.5.H4	caption	3	Health personnel
+WA 487.5.M4	caption	3	Metal workers
+WA 487.5.S5	caption	3	Singers
 WA 491	caption	1	Women's occupational health
 WA 491	note1		Cf. WA 309 Women's health.
 WA 495	caption	1	Occupational mental health and mental health services
@@ -204,17 +231,20 @@ WA 546	caption	1	Local health administration. Community health services
 WA 546	table_g		Table G
 WA 546.1	caption	2	General coverage
 WA 546.1	table_g		Not Table G
-WA 550	caption	1	Family planning services
+WA 548	caption	1	Reproductive health services
+WA 548	table_g		Table G
+WA 548.1	caption	2	General coverage
+WA 548.1	table_g		Not Table G
+WA 550	caption	2	Family planning services
 WA 550	table_g		Table G
-WA 550.1	caption	2	General coverage
+WA 550.1	caption	3	General coverage
 WA 550.1	table_g		Not Table G
 WA 590	caption	1	Health education. Health communication
 WA 590	note1		Classify here works on informal health education (community, radio, etc.). Classify works on study and teaching of public health in WA 18; classify teachers' manuals on hygiene in QT 200.
-WA 670-847	range		Sanitation. Environmental Control
-WA 670-674	range		General Sanitation and Environmental Control
-WA 670	caption	1	General works
-WA 671	caption	1	Sanitary engineering. Environmental control (General)
-WA 671	note1		Classify works on extraterrestrial environment in WD 758; on sealed cabin ecology in WD 756.
+WA 670-674	range		General Environmental Pollution and Sanitation
+WA 670	caption	1	Environmental pollution (General)
+WA 670	note1		Classify here general works on environmental pollution and pollutants. Classify works on pollution of specific aspects of the environment (e.g., air, water) with the aspect.
+WA 671	caption	1	Sanitation. Sanitary engineering
 WA 672	caption	1	Inspection. Surveys
 WA 672	table_g		Table G
 WA 672	note1		Classify works on inspection in particular areas by subject.
@@ -231,27 +261,38 @@ WA 689	caption	2	Pollution
 WA 689	note1		Classify works on radioactive pollution in WN 615; general works on industrial seawater pollution in WA 788; on pollution of bathing beaches in WA 820.
 WA 690	caption	2	Purification
 WA 695-722	range		Food. Food Safety
-WA 695	caption	1	Food. Food supply. Food inspection
-WA 697	caption	2	Pure food laws
-WA 697	note1		Classify here food and drug laws discussed together. Classify works on drug laws alone in QV 32-33.
+WA 695	caption	1	Food. Food supply. Food inspection (General or not elsewhere classified)
+WA 695	table_g		Table G
+WA 695.1	caption	2	General coverage
+WA 695.1	table_g		Not Table G
+WA 697	caption	2	Food laws
+WA 697	table_g		Table G
+WA 697	usage		Monographs and Serials
+WA 697	note1		Classify here laws and discussion of laws related to specific types of foods and beverages. Classify here food and drug laws discussed together. Classify works on drug laws alone in QV 32-33.
+WA 697.1	caption	3	General coverage
+WA 697.1	table_g		Not Table G
+WA 697.1	usage		Monographs and Serials
+WA 700	caption	2	Foodborne diseases (General or not elsewhere classified)
+WA 700	note1		Classify works on foodborne bacterial infections in WC 260-290; virus diseases in WC 500-593; parasitic diseases in WC 695-890.
 WA 701	caption	2	Adulteration and contamination
-WA 701	note1		Classify works on radioactive contamination in WN 612.
-WA 703	caption	2	Fresh foods (Vegetables. Fruits. Eggs. Fish)
-WA 707	caption	3	Meat and poultry inspection
+WA 701	note1		Classify works on radioactive contamination in WN 612. Classify laws and discussion of laws related to any type of adulteration and contamination of foods or beverages in WA 697.
+WA 703	caption	2	Fresh foods (General or not elsewhere classified)
+WA 707	caption	3	Meat, poultry, and seafood
+WA 708	caption	2	Processed food
 WA 710	caption	2	Preserved foods (canned, dried, frozen, salted, smoked, etc.)
 WA 712	caption	2	Food additives
 WA 715	caption	2	Milk. Milk supply. Dairy products
 WA 716	caption	3	Analysis
 WA 719	caption	3	Pasteurization
 WA 722	caption	2	Fats. Oils. Margarine
-WA 730-744	range		Drugs. Cosmetics
+WA 730-744	range		Drugs. Personal Care Products
 WA 730	caption	1	Drugs. Drug adulteration and contamination. Pharmacies
-WA 730	note1		Classify here works on refrigeration of biological products. Classify works on fraud in QV 773; on drug legislation in QV 32-33.
-WA 744	caption	1	Cosmetics. Barber shops. Beauty salons
+WA 730	note1		Classify here works on refrigeration of biological products. Classify works on drug legislation in QV 32-33.
+WA 744	caption	1	Personal care products. Barber shops. Beauty salons
 WA 750-776	range		Air. Noise
 WA 750	caption	1	Air sanitation and hygiene
 WA 754	caption	2	Pollution and pollutants
-WA 754	note1		Cf. QW 82 Air microbiology; WA 450 Industrial pollution. Classify works on radioactive pollutions and pollutants in WN 615. Classify works on agents used extensively in biochemistry or pharmacology in QU or QV.
+WA 754	note1		Cf. QW 82 Air microbiology; WA 450 Industrial pollution. Classify works on radioactive pollution and pollutants in WN 615. Classify works on agents used extensively in biochemistry or pharmacology in QU or QV.
 WA 770	caption	2	Ventilating. Heating
 WA 774	caption	2	Air conditioning
 WA 776	caption	2	Noise and noise abatement
@@ -274,11 +315,11 @@ WA 840	caption	1	Mortuary practice
 WA 844	caption	2	Embalming
 WA 846	caption	2	Burial. Cemeteries
 WA 847	caption	2	Cremation
-WA 900-950	range		Statistics. Surveys
+WA 900-950	range		Statistics. Surveys. Epidemiologic Methods
 WA 900	caption	1	Public health statistics (including narrative reports on health conditions and health surveys)
 WA 900	table_g		Table G
 WA 900	note1		Classify mortality statistics here. Classify works on nutrition surveys in QU 146-146.1. Classify works on health care surveys in W 84.3; Classify works on dental surveys in WU 30.
 WA 900.1	caption	2	General coverage
 WA 900.1	table_g		Not Table G
 WA 950	caption	1	Theory or methods of medical statistics. Epidemiologic methods
-WA 950	note1		Classify works on biometry in its broader sense in QH 323.5.
+WA 950	note1		Classify works on biometry in its broader sense in QH 323.5. Classify works on epidemiologic methods for a specific disease with the disease.

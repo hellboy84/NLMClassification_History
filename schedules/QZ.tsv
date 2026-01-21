@@ -5,13 +5,12 @@ QZ 1	caption	1	Organizations. Societies (General or not elsewhere classified)
 QZ 1	cutter		(Cutter from name of organization or society)
 QZ 1	table_g		Table G
 QZ 1	usage		Monographs and Serials
-QZ 1	note1		Includes membership lists issued serially or separately. Classify directories in QZ 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see QZ 23-24.
+QZ 1	note1		Includes membership lists and administrative reports issued serially or separately. Classify directories in QZ 22. Classify other serials issued by societies in W1. For academies and institutes, see QZ 23-24.
 QZ 4	caption	1	General works
 QZ 4	note1		Classify works on both the specialty and pathologic processes here. Classify works on the specialty only in QZ 21. Classify works on pathologic processes only in QZ 140. Classify material on comparative pathology in QZ 33.
-QZ 5-7	subheading	1	Collected works (General)
-QZ 5	caption	2	By several authors
-QZ 7	caption	2	By individual authors
-QZ 9	caption	1	Addresses. Essays. Lectures (General)
+QZ 5	caption	1	Collected works by several authors
+QZ 7	caption	1	Collected works by individual authors
+QZ 9	caption	1	Addresses. Essays. Lectures
 QZ 11	caption	1	History
 QZ 11	table_g		Table G
 QZ 11.1	caption	2	General coverage
@@ -44,25 +43,22 @@ QZ 19.1	usage		Monographs and Serials
 QZ 20.5	caption	1	Research (General)
 QZ 20.5	note1		Classify material on cancer research in QZ 206.
 QZ 21	caption	1	Pathology and oncology as professions. Ethics. Peer review
-QZ 22	caption	1	Directories
+QZ 22	caption	2	Directories
 QZ 22	table_g		Table G
-QZ 22	usage		Monographs and Serials
 QZ 22.1	caption	2	General coverage
 QZ 22.1	table_g		Not Table G
 QZ 22.1	usage		Monographs and Serials
-QZ 23-24	subheading	1	Laboratories, academies, institutes, etc. Cancer hospitals
-QZ 23	caption	2	Collective
-QZ 24	caption	2	Individual
+QZ 23	caption	1	Collective laboratories, academies, institutes, etc. Cancer care facilities. Chronic disease hospitals
+QZ 24	caption	1	Individual laboratories, academies, institutes, etc. Cancer care facilities. Chronic disease hospitals
 QZ 24	cutter		(Cutter from name of institution)
 QZ 25	caption	1	Laboratory manuals. Technique
 QZ 26	caption	1	Equipment and supplies
 QZ 26	usage		Monographs and Serials
 QZ 26	note1		Classify catalogs here.
-QZ 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+QZ 26.5	caption	1	Informatics. Electronic data processing. Computers (General)
 QZ 26.5	note1		Classify works on use for special subjects by subject.
-QZ 27-28	subheading	1	Museums, exhibitions, etc.
-QZ 27	caption	2	Collective
-QZ 28	caption	2	Individual
+QZ 27	caption	1	Collective museums, exhibitions, etc.
+QZ 28	caption	1	Individual museums, exhibitions, etc.
 QZ 28	cutter		(Cutter from name of institution)
 QZ 28	table_g		Table G
 QZ 32	caption	1	Laws
@@ -79,10 +75,10 @@ QZ 32.4	table_g		Not Table G
 QZ 32.4	usage		Monographs and Serials
 QZ 33	caption	1	Comparative pathology
 QZ 35	caption	1	Postmortem examination
-QZ 35	note1		Classify works on examination of dead bodies for medicolegal purposes in W 800-867.
+QZ 35	note1		Classify works on examination of dead bodies for forensic purposes in W 800-825.
 QZ 39	caption	1	Handbooks. Resource guides
 QZ 39	usage		Monographs and Serials
-QZ 40-105	range		Pathogenesis. Etiology
+QZ 40-109	range		Pathogenesis. Etiology
 QZ 40	caption	1	Pathogenesis. Etiology
 QZ 40	note1		Classify here works on causative factors and development. Classify works on diagnosis, therapy, etc., of the resultant disease with the disease or system.
 QZ 42	caption	2	Iatrogenic disease (General). Medication errors
@@ -92,23 +88,35 @@ QZ 50	note1		Classify works on pathologic genetic processes in QU 477. Classify 
 QZ 52	caption	3	Genetic services
 QZ 53	caption	2	Age factors. Sex factors
 QZ 53	note1		Classify works on age factors or sex factors relating to a particular disease, with the disease.
-QZ 55	caption	2	Trauma (Physical)
+QZ 55	caption	2	[This number not used]
+QZ 55	note1		Classify works on physical trauma in WO 700.
 QZ 57	caption	2	[This number not used]
 QZ 59	caption	2	Chemical agents (General)
 QZ 59	note1		Classify works on specific chemical agents in QV.
-QZ 65	caption	2	Bacteria. Fungi. Viruses (General)
-QZ 65	note1		Classify works on specific organisms in QW.
-QZ 85	caption	2	Animal parasites
-QZ 105	caption	2	Diet
+QZ 65	caption	2	[This number not used]
+QZ 65	note1		Classify works on specific microbiological organisms as a cause of disease in QW: on general works on bacteria alone in QW 50-52; on specific bacteria alone in QW 125-155; on viruses alone in QW 160-170; on fungi alone in QW 180-180.5.
+QZ 85	caption	2	[This number not used]
+QZ 85	note1		Classify works on specific animal parasites as a cause of disease in QX 199-735.
+QZ 105	caption	2	Diet as a cause of disease (General)
+QZ 105	note1		Classify works on vitamin deficiencies in QU 160-240.
 QZ 109	caption	3	[This number not used]
-QZ 109	note1		Classify works on vitamin deficiencies as a cause of disease in QZ 105.
-QZ 140-180	range		Pathologic Processes
+QZ 109	note1		Classify works on vitamin deficiencies as a cause of disease in QU 160-240.
+QZ 140-190	range		Pathologic Processes
 QZ 140	caption	1	Pathologic processes (General)
+QZ 145	caption	2	Hemorrhage
+QZ 146	caption	2	Syndrome (General or not elsewhere classified)
 QZ 150	caption	2	Inflammation
 QZ 160	caption	2	Physiological stress
 QZ 170	caption	2	Circulatory disorders
-QZ 180	caption	2	Degenerative processes
+QZ 180	caption	2	Degenerative processes. Frailty
+QZ 185	caption	2	Chronic disease. Noncommunicable diseases
 QZ 190	caption	2	[This number not used]
+QZ 192-196	range		Connective Tissue Diseases. Collagen Diseases
+QZ 192	caption	1	Connective tissue diseases (General works or not elsewhere classified)
+QZ 192	note1		Classify works affecting specific tissue by the tissue or by site, if applicable, unless otherwise specified. Classify connective tissue diseases in children in WS 265. Classify works on connective tissue neoplasms in QZ 340.
+QZ 194	caption	2	Systemic lupus erythematosus
+QZ 194	note1		Cf. WR 152 Cutaneous lupus; WR 245 Lupus vulgaris.
+QZ 196	caption	1	Collagen diseases (General or not elsewhere classified)
 QZ 200-380	range		Neoplasms
 QZ 200	caption	1	Neoplasms (General)
 QZ 200	note1		Classify works on neoplasms by site where possible, otherwise by tissue if applicable.
@@ -121,17 +129,21 @@ QZ 206	caption	2	Research (General). Experimental neoplasms
 QZ 206	note1		Classify here all works on experimental neoplasms regardless of type or site.
 QZ 210	caption	2	Genetic aspects
 QZ 210	note1		Include here works on neoplastic genes and proteins.
+QZ 215	caption	2	Immunology
 QZ 220	caption	2	Epidemiology
 QZ 220	table_g		Table G
 QZ 220.1	caption	3	General coverage
 QZ 220.1	table_g		Not Table G
 QZ 241	caption	2	Diagnosis. Diagnostic methods
 QZ 250	caption	2	Prevention and control
+QZ 260	caption	2	Psychosocial aspects
 QZ 266	caption	2	Therapy
 QZ 267	caption	3	Drug therapy
 QZ 268	caption	3	Surgical techniques
 QZ 269	caption	3	Radiotherapy
+QZ 269	note1		Classify here works focusing on treatment of neoplasms. Classify works focusing on general aspects of radiotherapy in WN 250.
 QZ 270	caption	3	Combined modality therapy
+QZ 271	caption	2	Onco-anesthesia
 QZ 275	caption	2	Pediatric oncology. Adolescent oncology (General)
 QZ 275	note1		Classify here all aspects of pediatric and adolescent neoplasms in general; classify works on particular neoplasms with the neoplasm. Classify works on neoplasms by site or tissue if applicable.
 QZ 310-380	range		Specific Types of Neoplasms
@@ -143,5 +155,6 @@ QZ 345	caption	3	Sarcoma
 QZ 350	caption	2	[This number not used]
 QZ 350	note1		Classify works on hematologic neoplasms and lymphoma in WH 525. Classify works on leukemia in WH 250.
 QZ 360	caption	2	Melanoma (General or not elsewhere classified)
+QZ 360	note1		Classify works on skin melanoma in WR 510; uveal melanoma in WW 240.
 QZ 365	caption	2	Glandular and epithelial tissue. Carcinoma (General or not elsewhere classified)
 QZ 380	caption	2	Nerve tissue

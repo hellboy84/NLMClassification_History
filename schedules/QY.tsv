@@ -6,12 +6,11 @@ QY 1	caption	1	Organizations. Societies (General or not elsewhere classified)
 QY 1	cutter		(Cutter from name of organization or society)
 QY 1	table_g		Table G
 QY 1	usage		Monographs and Serials
-QY 1	note1		Includes membership lists issued serially or separately. Classify directories in QY 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see QY 23-24.
+QY 1	note1		Includes membership lists and administrative reports issued serially or separately. Classify directories in QY 22. Classify other serials issued by societies in W1. For academies and institutes, see QY 23-24.
 QY 4	caption	1	General works
-QY 5-7	subheading	1	Collected works (General)
-QY 5	caption	2	By several authors
-QY 7	caption	2	By individual authors
-QY 9	caption	1	Addresses. Essays. Lectures (General)
+QY 5	caption	1	Collected works by several authors
+QY 7	caption	1	Collected works by individual authors
+QY 9	caption	1	Addresses. Essays. Lectures
 QY 11	caption	1	History
 QY 11	table_g		Table G
 QY 11.1	caption	2	General coverage
@@ -37,28 +36,24 @@ QY 19	note1		Classify works on schools of clinical pathology in QZ 19.
 QY 20	caption	1	Research (General)
 QY 20	note1		Classify here works about research in general. Classify works about research on a particular subject by subject.
 QY 21	caption	1	Clinical laboratory science as a profession. Ethics. Peer review
-QY 22	caption	1	Directories of clinical laboratory science
+QY 22	caption	2	Directories
 QY 22	table_g		Table G
-QY 22	usage		Monographs and Serials
-QY 22	note1		Classify directories of all pathologists in QZ 22.
-QY 22.1	caption	2	Directories of clinical laboratory science
+QY 22.1	caption	2	General coverage
 QY 22.1	table_g		Not Table G
 QY 22.1	usage		Monographs and Serials
-QY 23-24	subheading	1	Laboratories, academies, institutes, etc.
-QY 23-24	subheading.note1		Classify here works on clinical laboratories in general. Classify works on research laboratories in general in W 23-24. Classify works on specific types of laboratories in the appropriate schedule, e.g., hospital laboratories in WX 207.
-QY 23	caption	2	Collective
-QY 24	caption	2	Individual
+QY 23	caption	1	Collective laboratories, academies, institutes, etc.
+QY 23	note1		Classify here works on clinical laboratories in general. Classify works on research laboratories in general in W 23-24. Classify works on specific types of laboratories in the appropriate schedule, e.g., hospital laboratories in WX 207.
+QY 24	caption	1	Individual laboratories, academies, institutes, etc.
 QY 24	cutter		(Cutter from name of institution)
 QY 25	caption	1	Laboratory manuals (General)
 QY 25	note1		Classify works on specific techniques or tests by type. Classify laboratory manuals on specific clinical techniques with the technique.
 QY 26	caption	1	Equipment and supplies
 QY 26	usage		Monographs and Serials
 QY 26	note1		Classify catalogs here.
-QY 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+QY 26.5	caption	1	Informatics. Electronic data processing. Computers (General)
 QY 26.5	note1		Classify works on use for special subjects by subject.
-QY 27-28	subheading	1	Museums, exhibitions, etc.
-QY 27	caption	2	Collective
-QY 28	caption	2	Individual
+QY 27	caption	1	Collective museums, exhibitions, etc.
+QY 28	caption	1	Individual museums, exhibitions, etc.
 QY 28	cutter		(Cutter from name of museum, etc.)
 QY 28	table_g		Table G
 QY 32	caption	1	Laws
@@ -93,17 +88,23 @@ QY 60.B4	caption	3	Birds
 QY 60.C2	caption	3	Cats
 QY 60.D6	caption	3	Dogs
 QY 60.F4	caption	3	Fishes
+QY 60.I5	caption	3	Insects
 QY 60.L3	caption	3	Lagomorpha (Rabbits, etc.)
 QY 60.M2	caption	3	Mammals (General or not elsewhere classified)
+QY 60.M6	caption	3	Mollusca
 QY 60.P7	caption	3	Primates
 QY 60.R6	caption	3	Rodents
 QY 60.S8	caption	3	Swine
-QY 80-110	range		Laboratory Techniques
+QY 70-110	range		Laboratory Services. Laboratory Techniques
+QY 70	caption	1	Clinical laboratory services
+QY 70	note1		Include here works on the administration of clinical laboratories and standards of practice.
+QY 75	caption	1	Laboratory safety
+QY 75	note1		Classify works on laboratory infection in WC 195.
 QY 80	caption	1	Clinical laboratory techniques (General)
 QY 90	caption	2	Chemical techniques
 QY 95	caption	2	Cytological techniques
-QY 95	note1		Classify techniques associated with a specific type of cell with the cell.
-QY 100	caption	2	Bacteriological techniques
+QY 95	note1		Classify techniques associated with a specific type of cell with the cell. Classify works on cytological techniques in cell biology in QU 25.
+QY 100	caption	2	Microbiological techniques
 QY 102	caption	2	Molecular diagnostic techniques (General)
 QY 102	note1		Classify works on genetic testing in QZ 52.
 QY 105	caption	2	[This number not used]
@@ -115,7 +116,7 @@ QY 118	caption	1	Specimen handling (General)
 QY 120	caption	1	Sputum culture
 QY 125	caption	1	Saliva tests
 QY 130	caption	1	Gastric analysis
-QY 140	caption	1	Liver function tests (General)
+QY 140	caption	1	Liver function tests. Pancreatic function tests
 QY 143	caption	2	[This number not used]
 QY 143	note1		Works on the testing and analysis of bile pigments are classed in QY 140.
 QY 147	caption	2	[This number not used]
@@ -126,11 +127,13 @@ QY 185	caption	1	Urinalysis
 QY 190	caption	1	Semen analysis
 QY 210	caption	1	Serous fluid analysis
 QY 220	caption	1	Cerebrospinal fluid analysis
+QY 230	caption	1	Hair analysis
 QY 250	caption	1	Immunodiagnostic tests
 QY 250	note1		Cf. QW 525 for techniques of administering other immunologic tests.
 QY 260	caption	2	Diagnostic skin tests
 QY 265	caption	2	Serologic tests (General)
-QY 275	caption	3	Syphilis serodiagnosis
+QY 275	caption	3	[This number not used]
+QY 275	note1		Classify works on syphilis serodiagnosis in WC 160.5.
 QY 330	caption	1	Assay of hormones
 QY 335	caption	2	Pregnancy tests
 QY 350	caption	1	Assay of vitamins

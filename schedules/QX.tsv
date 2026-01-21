@@ -1,16 +1,18 @@
 number	element	level	content
-QX	schedule		Parasitology
-QX 1-45	range		Reference Works. General Works
+QX	schedule		Parasitology. Disease Vectors
+QX	schedule.note1		Classify works on unicellular parasites in QW 200-260.
+QX	schedule.note2		Classify works on parasitic diseases in WC 695-950
+QX 1-195	range		Reference Works. General Works
 QX 1	caption	1	Organizations. Societies (General or not elsewhere classified)
 QX 1	cutter		(Cutter from name of organization or society)
 QX 1	table_g		Table G
 QX 1	usage		Monographs and Serials
-QX 1	note1		Includes membership lists issued serially or separately. Classify directories in QX 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see QX 23-24.
+QX 1	note1		Includes membership lists and administrative reports issued serially or separately. Classify directories in QX 22. Classify other serials issued by societies in W1. For academies and institutes, see QX 23-24.
 QX 4	caption	1	General works
-QX 5-7	subheading	1	Collected works (General)
-QX 5	caption	2	By several authors
-QX 7	caption	2	By individual authors
-QX 9	caption	1	Addresses. Essays. Lectures (General)
+QX 4	note1		Classify here general works on parasites, or general works on parasites, parasitic diseases, and parasitology. Classify works on parasitology only in QS 21. Classify works on parasitic diseases only in WC 695-890; parasitic skin diseases in WR 345.
+QX 5	caption	1	Collected works by several authors
+QX 7	caption	1	Collected works by individual authors
+QX 9	caption	1	Addresses. Essays. Lectures
 QX 11	caption	1	History
 QX 11	table_g		Table G
 QX 11.1	caption	2	General coverage
@@ -41,25 +43,22 @@ QX 19.1	usage		Monographs and Serials
 QX 20	caption	1	Research (General)
 QX 20	note1		Classify here works about research in general. Classify works about research on a particular subject by subject.
 QX 21	caption	1	Parasitology as a profession. Ethics. Peer review
-QX 22	caption	1	Directories
+QX 22	caption	2	Directories
 QX 22	table_g		Table G
-QX 22	usage		Monographs and Serials
 QX 22.1	caption	2	General coverage
 QX 22.1	table_g		Not Table G
 QX 22.1	usage		Monographs and Serials
-QX 23-24	subheading	1	Laboratories, academies, institutes, etc.
-QX 23	caption	2	Collective
-QX 24	caption	2	Individual
+QX 23	caption	1	Collective laboratories, academies, institutes, etc.
+QX 24	caption	1	Individual laboratories, academies, institutes, etc.
 QX 24	cutter		(Cutter from name of institution)
 QX 25	caption	1	Laboratory manuals. Technique
 QX 26	caption	1	Equipment and supplies
 QX 26	usage		Monographs and Serials
 QX 26	note1		Classify catalogs here.
-QX 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+QX 26.5	caption	1	Informatics. Electronic data processing. Computers (General)
 QX 26.5	note1		Classify works on use for special subjects by subject.
-QX 27-28	subheading	1	Museums, exhibitions, etc.
-QX 27	caption	2	Collective
-QX 28	caption	2	Individual
+QX 27	caption	1	Collective museums, exhibitions, etc.
+QX 28	caption	1	Individual museums, exhibitions, etc.
 QX 28	cutter		(Cutter from name of museum, etc.)
 QX 28	table_g		Table G
 QX 32	caption	1	Laws
@@ -76,68 +75,98 @@ QX 33.1	table_g		Not Table G
 QX 33.1	usage		Monographs and Serials
 QX 39	caption	1	Handbooks. Resource guides
 QX 39	usage		Monographs and Serials
-QX 45	caption	1	Host-parasite relations
-QX 50-151	range		Unicellular Eukaryota
-QX 50	caption	1	Unicellular eukaryota (General or not elsewhere classified)
-QX 55	caption	2	Amoebozoa
-QX 70	caption	2	Diplomonadida. Trichomonadida. Trypanosomatina
-QX 123	caption	2	Apicomplexa
-QX 135	caption	3	Plasmodium
-QX 140	caption	3	Toxoplasma
-QX 151	caption	2	Ciliophora
+QX 45	caption	1	Host-parasite interactions
+QX 47	caption	1	Disease transmission. Disease vectors (General or not elsewhere classified)
+QX 47	note1		Classify works on public health aspects of disease transmission in WA 110.
+QX 50	caption	1	[This number not used]
+QX 50	note1		Classify works on unicellular eukaryota in QW 200-260.
+QX 55	caption	2	[This number not used]
+QX 55	note1		Classify works on amoebozoa in QW 225-230.
+QX 70	caption	2	[This number not used]
+QX 70	note1		Classify works on diplomonadida in QW 235, works on trichomonadida in QW 250, works on trypanosomatina in QW 243.
+QX 123	caption	2	[This number not used]
+QX 123	note1		Classify works on apicomplexa in QW 208-214.
+QX 135	caption	3	[This number not used]
+QX 135	note1		Classify works on plasmodium in QW 214.
+QX 140	caption	3	[This number not used]
+QX 140	note1		Classify works on toxoplasma in QW 212.
+QX 151	caption	2	[This number not used]
+QX 151	note1		Classify works on ciliophora in QW 217-220.
 QX 190	caption	1	[This number not used]
-QX 190	note1		Classify Toxoplasma in QX 140.
 QX 195	caption	1	[This number not used]
-QX 200-451	range		Helminths. Annelida
-QX 200	caption	1	Helminths
-QX 203	caption	2	Nematoda
-QX 207	caption	3	Trichuroidea
-QX 243	caption	3	Strongyloidea
-QX 248	caption	3	Trichostrongyloidea
-QX 271	caption	3	Oxyuroidea
-QX 277	caption	3	Ascaroidea
-QX 301	caption	3	Filarioidea
-QX 350	caption	2	Platyhelminths
-QX 352	caption	3	Turbellaria
-QX 353	caption	3	Trematoda
-QX 355	caption	4	Schistosoma
-QX 365	caption	4	Fasciola
-QX 400	caption	3	Cestoda
-QX 442	caption	4	Echinococcus
-QX 451	caption	1	Annelida
-QX 460-483	range		Arthropods
-QX 460	caption	1	Arthropods
-QX 463	caption	2	Crustacea
-QX 465	caption	1	[This number not used]
+QX 195	note1		Classify works on cnidaria in QL 375-379.
+QX 199	range		Invertebrates (General)
+QX 199	caption	1	Invertebrates (General or not elsewhere classified)
+QX 200-451	range		Helminths. Leeches
+QX 200	caption	2	Helminths
+QX 203	caption	3	Nematoda
+QX 207	caption	4	[This number not used]
+QX 207	note1		Classify works on trichuroidea in QX 203.
+QX 243	caption	4	Strongylida
+QX 248	caption	5	[This number not used]
+QX 248	note1		Classify works on trichostrongyloidea in QX 243.
+QX 271	caption	4	[This number not used]
+QX 271	note1		Classify works on oxyuroidea in QX 203.
+QX 277	caption	4	Ascaridoidea
+QX 301	caption	4	Filarioidea
+QX 350	caption	3	Platyhelminths
+QX 352	caption	4	Turbellaria
+QX 353	caption	4	Trematoda
+QX 355	caption	5	Schistosoma
+QX 365	caption	5	Fasciola
+QX 400	caption	4	Cestoda
+QX 442	caption	5	Echinococcus
+QX 451	caption	2	Leeches
+QX 460-483	range		Arthropods. Arthropod Vectors
+QX 460	caption	2	Arthropods. Arthropod vectors (General or not elsewhere classified)
+QX 460	note1		Classify works on control of arthropods in QX 600.
+QX 463	caption	3	Crustacea
+QX 465	caption	3	[This number not used]
 QX 465	note1		Classify centipedes, millipedes in QX 460.
-QX 467	caption	2	Arachnida
-QX 469	caption	3	Scorpions
-QX 471	caption	3	Spiders
-QX 473	caption	3	Acari
-QX 475	caption	4	Sarcoptidae (Mites)
-QX 475	note1		(e.g., Sarcoptes scabiei)
-QX 479	caption	4	Ticks
-QX 483	caption	4	Trombiculidae
-QX 500-675	range		Insects. Other Parasites
-QX 500	caption	1	Insects
-QX 500	note1		Classify works on diseases of insects in SB 942.
-QX 501	caption	2	Phthiraptera
-QX 502	caption	3	Pediculus
-QX 502	note1		Classify here works on human body and head lice.
-QX 503	caption	2	Hemiptera
-QX 503	note1		(e.g., Bedbugs)
-QX 505	caption	2	Diptera
-QX 510	caption	3	Mosquitoes
-QX 515	caption	4	Anopheles
-QX 525	caption	4	Aedes
-QX 530	caption	4	Culex
-QX 550	caption	2	Siphonaptera (Fleas)
-QX 555	caption	2	Coleoptera (Beetles)
-QX 560	caption	2	Lepidoptera (Moths. Butterflies)
-QX 565	caption	2	Hymenoptera (Bees. Wasps. Ants)
-QX 570	caption	2	Orthoptera
-QX 570	note1		(e.g., Grasshoppers)
-QX 600	caption	1	Insect control. Tick control
-QX 600	note1		Classify works on pest control in general and other public health aspects in WA 240.
-QX 650	caption	1	Insect vectors
-QX 675	caption	1	Mollusca
+QX 467	caption	3	Arachnida. Arachnid vectors (General or not elsewhere classified)
+QX 467	note1		Classify works on control of arachnids in QX 600.
+QX 469	caption	4	[This number not used]
+QX 469	note1		Classify general works on scorpions in QL 548.7-.72. Classify works on scorpion stings in WO 830.
+QX 471	caption	4	[This number not used]
+QX 471	note1		Classify general works on spiders in QL 458.4-.42. Classify works on spider bites in WO 830.
+QX 473	caption	4	Acari
+QX 475	caption	5	Mites
+QX 479	caption	5	Ticks
+QX 479	note1		Classify works on tick control in QX 600.
+QX 483	caption	5	[This number not used]
+QX 483	note1		Classify works on the parasitology of trombiculidae in QX 475.
+QX 500-570	range		Insecta. Insect Vectors
+QX 500	caption	3	Insecta. Insect vectors (General or not elsewhere classified)
+QX 500	note1		Classify works on diseases of insects in SB 942. Classify general works on insect control in QX 600.
+QX 501	caption	4	Phthiraptera
+QX 502	caption	5	Anoplura
+QX 502	note1		Classify here works on head and body lice in humans.
+QX 503	caption	4	Hemiptera
+QX 505	caption	4	Diptera
+QX 510	caption	5	Culicidae. Mosquito vectors
+QX 510	note1		Classify works on mosquito control in QX 600.
+QX 515	caption	5	Anopheles
+QX 525	caption	5	Aedes
+QX 530	caption	5	Culex
+QX 550	caption	4	Siphonaptera
+QX 555	caption	4	Coleoptera
+QX 560	caption	4	Lepidoptera
+QX 565	caption	4	Hymenoptera
+QX 570	caption	4	Cockroaches
+QX 600-650	range		Arthropod Control
+QX 600	caption	3	Arthropod control
+QX 600	note1		Classify here all works on control of arthropods regardless of the specific type. Classify works on pest control in general and other public health aspects in WA 240.
+QX 650	caption	3	[This number not used]
+QX 650	note1		Classify works on insect vectors in QX 500.
+QX 675	range		Mollusca
+QX 675	caption	2	Mollusca
+QX 700	range		Chordata (General)
+QX 700	caption	1	Chordata (General or not elsewhere classified)
+QX 710	range		Birds
+QX 710	caption	2	Birds
+QX 720-735	range		Mammals
+QX 720	caption	2	Mammals (General or not elsewhere classified)
+QX 725	caption	3	Artiodactyla
+QX 730	caption	3	Carnivora
+QX 735	caption	3	Rodentia
+QX 735	note1		Classify works on rodent control in WA 240.

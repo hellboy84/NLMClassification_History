@@ -5,15 +5,14 @@ WX 1	caption	1	Organizations. Societies (General or not elsewhere classified)
 WX 1	cutter		(Cutter from name of organization or society)
 WX 1	table_g		Table G
 WX 1	usage		Monographs and Serials
-WX 1	note1		Includes membership lists issued serially or separately. Classify directories in WX 22. Classify annual reports, journals, etc., in W1.
+WX 1	note1		Includes membership lists and administrative reports issued serially or separately. Classify directories in WX 22. Classify other serials issued by societies in W1.
 WX 2	caption	1	Hospital or health facility serial reports
 WX 2	table_g		Table G
-WX 2	usage		Monographs and Serials
+WX 2	usage		Serials and serial analytics only
 WX 2	note1		Classify here hospital or health facility administrative reports and statistics. Classify clinical material, e.g., Bulletin of the Johns Hopkins Hospital, Guy's Hospital Reports, etc., in W1. Classify administrative reports and statistics of several hospitals or health facilities under governmental administration in W2.
-WX 5-7	subheading	1	Collected works (General)
-WX 5	caption	2	By several authors
-WX 7	caption	2	By individual authors
-WX 9	caption	1	Addresses. Essays. Lectures (General)
+WX 5	caption	1	Collected works by several authors
+WX 7	caption	1	Collected works by individual authors
+WX 9	caption	1	Addresses. Essays. Lectures
 WX 11	caption	1	History
 WX 11	table_g		Table G
 WX 11	note1		Cf. WX 27-28 History of individual hospitals or groups of individual hospitals. Classify history of emergency or ambulance services in WX 215.
@@ -55,35 +54,39 @@ WX 22.1	table_g		Not Table G
 WX 22.1	usage		Monographs and Serials
 WX 26	caption	1	[This number not used]
 WX 26	note1		Classify works on equipment and supplies in WX 147. Classify catalogs in W 26.
-WX 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+WX 26.5	caption	1	Informatics. Electronic data processing. Computers (General)
 WX 26.5	note1		Classify works on use for special subjects by subject.
-WX 27-28	subheading	1	Specific hospitals, medical centers, and health facilities
-WX 27-28	subheading.note1		Classify here non-serial hospital reports. Classify serial reports in WX 2. Classify reports of army hospitals in UH 470-475; on those of naval hospitals in VG 410-450. Classify works on special types of hospitals or of specialized departments of general hospitals in the appropriate schedule for the field, e.g., isolation hospitals in WC 27-28. Classify works on psychiatric departments of general hospitals in WM 27-28, etc.
-WX 27	caption	2	Collective
+WX 27	caption	1	Collective hospitals, medical centers, and health facilities
 WX 27	table_g		Table G
-WX 27.1	caption	3	General coverage
+WX 27	note1		Classify here non-serial hospital reports. Classify serial reports in WX 2. Classify reports of army hospitals in WD 927-928; on those of naval hospitals in WD 827-828. Classify works on special types of hospitals or of specialized departments of general hospitals in the appropriate schedule for the field, e.g., isolation hospitals in WC 27-28. Classify works on psychiatric departments of general hospitals in WM 27-28, etc.
+WX 27.1	caption	2	General coverage
 WX 27.1	table_g		Not Table G
-WX 28	caption	2	Individual
+WX 28	caption	1	Individual hospitals, medical centers, and health facilities
 WX 28	cutter		(Cutter from name of hospital)
 WX 28	table_g		Table G
-WX 28.5-28.55	subheading	1	Museums, exhibitions, etc.
-WX 28.5	caption	2	Collective
-WX 28.55	caption	2	Individual
+WX 28.5	caption	1	Collective museums, exhibitions, etc.
+WX 28.55	caption	1	Individual museums, exhibitions, etc.
 WX 28.55	cutter		(Cutter from name of museum, etc.)
 WX 28.55	table_g		Table G
-WX 28.6-28.62	subheading	1	Hospices and hospice care programs
-WX 28.6-28.62	subheading.note1		Classify works on pediatric hospices in WS 27-28.
-WX 28.6	caption	2	Collective
+WX 28.6	caption	1	Collective hospices and hospice care programs
 WX 28.6	table_g		Table G
-WX 28.61	caption	3	General coverage
+WX 28.6	note1		Classify works on pediatric hospices in WS 27-28.
+WX 28.61	caption	2	General coverage
 WX 28.61	table_g		Not Table G
-WX 28.62	caption	2	Individual
+WX 28.62	caption	1	Individual hospices and hospice care programs
 WX 28.62	table_g		Table G
 WX 29	caption	1	Day care centers and programs
 WX 29	table_g		Table G
 WX 29.1	caption	2	General coverage
 WX 29.1	table_g		Not Table G
 WX 29.1	note1		Cf. WA 310-320 Child day care centers; WT 29-29.1 Geriatric day care centers; WX 205 Hospital outpatient clinics.
+WX 30	caption	1	Collective nursing homes
+WX 30	table_g		Table G
+WX 30.1	caption	2	General coverage
+WX 30.1	table_g		Not Table G
+WX 31	caption	1	Individual nursing homes
+WX 31	cutter		(Cutter from name of nursing home)
+WX 31	table_g		Table G
 WX 32	caption	1	Laws
 WX 32	table_g		Table G
 WX 32	usage		Monographs and Serials
@@ -136,23 +139,25 @@ WX 159.5	caption	2	Volunteers
 WX 159.5	note1		Classify works on professional hospital social work in W 322.
 WX 159.8	caption	2	Collective bargaining in hospital employment
 WX 160	caption	1	Public relations. Inter-institutional relations. Staff relations and attitude
+WX 160.5	caption	1	Harassment or violence in health facilities
 WX 161	caption	1	Hospital shops
 WX 162	caption	1	Hospital care. Patient care planning. Long-term care
 WX 162	note1		Classify works limited to nursing care in WY; on long term care of geriatric patients in WT 31. For general comprehensive works on patient care planning, use W 84.7-84.8.
 WX 162.5	caption	2	Patient care team
 WX 165	caption	1	General housekeeping. Maintenance. Laundries. Environmental control
 WX 167	caption	1	Cross infection prevention and control
-WX 167	note1		Cf. WC 195 for general works on infection control; WU 29 for dental infection control.
+WX 167	note1		Cf. WC 195 for general works on infection control; WU 29.5 for dental infection control.
 WX 168	caption	1	Hospital food service
 WX 173	caption	1	Medical records. Medical record administrators
-WX 173	note1		Cf. WB 290 for works on medical history taking in general.
-WX 175	caption	2	Computerized medical records
+WX 173	note1		Classify works on personal health records in WB 291; classify works on medical records in private practice in W 80. Cf. WB 290 for works on medical history taking in general.
+WX 175	caption	2	Electronic health records. Computer security
 WX 179	caption	1	Hospital pharmacy service. Hospital medication systems
-WX 185	caption	1	Safety management
+WX 185	caption	1	Safety
 WX 186	caption	1	Disaster planning and response
 WX 186	note1		Classify here works pertaining to health facility responses to disasters outside of the hospital, including emergency response associated with disasters. Cf. WA 295 for works on public health aspects.
 WX 187	caption	1	Chaplaincy service
 WX 190	caption	1	Mobile health units
+WX 190	note1		Classify works on military field hospitals in WD 927-928.
 WX 200-225	range		Clinical Departments and Units
 WX 200-225	range.note1		Classify works on specialty departments in the hospital number for the specialty, e.g., psychiatric wards in WM 27-28.
 WX 200	caption	1	General works
@@ -168,7 +173,7 @@ WX 215	note1		Include here works on general emergency health services not indexe
 WX 216	caption	1	Transportation of patients. Ambulance service
 WX 216	note1		Includes non-emergency transportation of patients. Cf. WX 158 Patient transfer
 WX 218	caption	1	Intensive care units. Critical care (General)
-WX 218	note1		Cf. WY 154 for works on nursing care. Classify works on critical care in the specialty fields with the specialty, e.g., Cardiac emergencies WG 205; Coronary care units WG 27-28. Classify works on critical care of infants and children in WS 366, of neonates in WS 421.
+WX 218	note1		Cf. WY 154 for works on nursing care. Classify works on critical care in the specialty fields with the specialty, e.g., Cardiac emergencies WG 205; Coronary care units WG 27-28. Classify works on critical care of infants and children in WS 366, of premature infants in WS 410, of newborn infants in WS 421.
 WX 221	caption	1	[This number not used]
 WX 221	note1		Classify X-ray services in WN 27-28.
 WX 223	caption	1	Physical therapy department

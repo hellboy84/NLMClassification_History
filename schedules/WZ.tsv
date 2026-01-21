@@ -6,11 +6,10 @@ WZ 1	caption	1	Organizations. Societies (General or not elsewhere classified)
 WZ 1	cutter		(Cutter from name of organization or society)
 WZ 1	table_g		Table G
 WZ 1	usage		Monographs and Serials
-WZ 1	note1		Includes membership lists issued serially or separately. Classify directories in WZ 22. Classify annual reports, journals, etc., in W1. For academies and institutes, see WZ 23.
-WZ 5-7	subheading	1	Collected works (General)
-WZ 5	caption	2	By several authors
-WZ 7	caption	2	By individual authors
-WZ 9	caption	1	Addresses. Essays. Lectures (General)
+WZ 1	note1		Includes membership lists and administrative reports issued serially or separately. Classify directories in WZ 22. Classify other serials issued by societies in W1. For academies and institutes, see WZ 23.
+WZ 5	caption	1	Collected works by several authors
+WZ 7	caption	1	Collected works by individual authors
+WZ 9	caption	1	Addresses. Essays. Lectures
 WZ 11	caption	1	[This number not used]
 WZ 13	caption	1	Dictionaries. Encyclopedias
 WZ 13	usage		Monographs and Serials
@@ -26,14 +25,18 @@ WZ 22	usage		Monographs and Serials
 WZ 22.1	caption	2	General coverage
 WZ 22.1	table_g		Not Table G
 WZ 22.1	usage		Monographs and Serials
-WZ 23	caption	1	Academies, institutes, etc
-WZ 23	cutter		(Cutter from name of institute)
-WZ 23	note1		Classify here histories of institutes devoted to medical history; classify other institutes with the field
+WZ 23	caption	1	Collective academies, institutes, etc
+WZ 23	table_g		Table G
+WZ 23	note1		Classify here histories of institutes devoted to medical history; classify other institutes with the field.
+WZ 23.1	caption	2	General coverage
+WZ 23.1	table_g		Not Table G
+WZ 23.5	caption	1	Individual academies, institutes, etc
+WZ 23.5	cutter		(Cutter from name of institution)
+WZ 23.5	table_g		Table G
 WZ 24	caption	1	Archives (General)
 WZ 24	note1		Classify here general works on medical archives; classify archives from a specific institute with the institute.
-WZ 27-28	subheading	1	Museums, exhibitions, etc.
-WZ 27	caption	2	Collective
-WZ 28	caption	2	Individual
+WZ 27	caption	1	Collective museums, exhibitions, etc.
+WZ 28	caption	1	Individual museums, exhibitions, etc.
 WZ 28	cutter		(Cutter from name of museum)
 WZ 28	table_g		Table G
 WZ 29	caption	1	[This number not used]
@@ -60,17 +63,19 @@ WZ 80	caption	1	History (Special groups, general or not elsewhere classified)
 WZ 80	note1		For groups not listed below, prefer classification by locality WZ 70 when applicable.
 WZ 80.5	caption	2	Specific groups, A-Z
 WZ 80.5.A8	caption	3	Arabic and Islamic groups
-WZ 80.5.B5	caption	3	African Continental Ancestry Group
+WZ 80.5.B5	caption	3	Black people
 WZ 80.5.H6	caption	3	Hindu
-WZ 80.5.H8	caption	3	Hispanic Americans
-WZ 80.5.I3	caption	3	American Indians. Inuits
+WZ 80.5.H8	caption	3	Hispanic or Latino
+WZ 80.5.I3	caption	3	American Indian or Alaska Native
 WZ 80.5.J3	caption	3	Jews
-WZ 80.5.O6	caption	3	Asian
+WZ 80.5.N2	caption	3	Native Hawaiian or Pacific Islander
+WZ 80.5.O6	caption	3	Asian people
+WZ 80.5.S4	caption	3	Sexual and gender minorities
 WZ 80.5.W5	caption	3	Women
 WZ 100-150	range		Biography
 WZ 100	caption	1	Individual biography
 WZ 100	cutter		(Cutter from name of biographee)
-WZ 100	note1		Classify here biographies and bibliographies of persons in the medical field, allied health sciences, preclinical sciences and other related fields. Cf. WZ 294 Modern criticism and bibliographies of early works. Include here works about two persons or a family, e.g., the Mayos.
+WZ 100	note1		Classify here biographies and bibliographies (including abstracts) of persons in the medical field, allied health sciences, preclinical sciences and other related fields. Cf. WZ 294 Modern criticism and bibliographies of early works. Include here works about two persons or a family, e.g., the Mayos.
 WZ 112	caption	1	Collective biography (General or not specified below)
 WZ 112	usage		Monographs and Serials
 WZ 112	note1		Classify here collective biographies in the fields of medicine, allied health, and the preclinical sciences by specialty. Classify collective biographies by period, locality, and ethnic or other special groups in WZ 121-150. Classify collective biographies of persons outside the field of medicine in the appropriate LC schedule.
@@ -87,8 +92,10 @@ WZ 112.5.G2	caption	3	Gastroenterologists
 WZ 112.5.G4	caption	3	Geneticists
 WZ 112.5.G9	caption	3	Gynecologists
 WZ 112.5.I5	caption	3	Immunologists
+WZ 112.5.M2	caption	3	Microbiologists
 WZ 112.5.M3	caption	3	Midwives. Nurse midwives
 WZ 112.5.M4	caption	3	Military health personnel
+WZ 112.5.N2	caption	3	Naval personnel
 WZ 112.5.N4	caption	3	Neurologists, neurosurgeons, etc.
 WZ 112.5.N8	caption	3	Nurses
 WZ 112.5.O2	caption	3	Obstetricians
@@ -102,11 +109,13 @@ WZ 112.5.P3	caption	3	Pediatricians
 WZ 112.5.P4	caption	3	Pharmacists
 WZ 112.5.P5	caption	3	Physiologists
 WZ 112.5.P6	caption	3	Psychiatrists
+WZ 112.5.P7	caption	3	Psychologists. Psychotherapists
 WZ 112.5.R2	caption	3	Radiologists
 WZ 112.5.S8	caption	3	Surgeons
 WZ 112.5.S8	note1		Cf. WZ 112.5.M4 above.
-WZ 121-129	subheading	1	Collective biography (By period)
-WZ 121-129	subheading.note1		Prefer specialty numbers above, or if not applicable, locality number below.
+WZ 112.5.T7	caption	3	Traditional medicine practitioners
+WZ 112.5.V4	caption	3	Veterinarians
+WZ 112.5.Z7	caption	3	Zoologists
 WZ 121	caption	2	Ancient (before 500 C.E.)
 WZ 121	usage		Monographs and Serials
 WZ 124	caption	2	Medieval (500-1450 C.E.)
@@ -127,12 +136,12 @@ WZ 140	usage		Monographs and Serials
 WZ 140	note1		Prefer classification by specialty if applicable.
 WZ 150	caption	1	Collective biography (Special groups)
 WZ 150	usage		Monographs and Serials
-WZ 150	note1		(e.g., African-American physicians, Women physicians, etc.)
-WZ 150	note2		Prefer classification by specialty if applicable.
+WZ 150	note1		Prefer classification by specialty if applicable.
 WZ 220-225	range		Manuscripts
 WZ 220	caption	1	Early Western manuscripts
-WZ 220	note1		Note that at NLM manuscripts produced before 1601 are classified in WZ 220, those produced after 1601 are classified as MS B (Manuscripts Books), MS C (Manuscripts Collections), or MS F (Manuscripts Oversize books).
+WZ 220	note1		NLM no longer assigns this number to manuscripts as of 2002. Classify facsimiles or reproductions of manuscripts in WZ 290.
 WZ 225	caption	1	Other early manuscripts
+WZ 225	note1		NLM no longer assigns this number to manuscripts as of 2002. Classify facsimiles or reproductions of manuscripts in WZ 290.
 WZ 230-260	range		Early Printed Books
 WZ 230-260	range.note1		Works published before 1801 (or later if considered Americana) are not classed by subject; instead, they are arranged alphabetically by author under classification number for period during which they were printed. These numbers are used only for original publications. Reproductions are classified in WZ 290.
 WZ 230	caption	1	Incunabula
@@ -140,7 +149,6 @@ WZ 230	note1		pre-1501
 WZ 240	caption	1	16th Century
 WZ 250	caption	1	17th Century
 WZ 260	caption	1	18th Century
-WZ 260	note1		For 19th century publications see separate schedule.
 WZ 270	range		Americana
 WZ 270	range.note1		This number is used only for original publications. Reproductions are classified in WZ 290.
 WZ 270	caption	1	Americana
@@ -217,7 +225,7 @@ WZ 292	note1		Classify here collections (including those serially issued) which 
 WZ 294	caption	1	Modern commentaries of early works and bibliographies of single titles
 WZ 294	cutter		(Cutter from work being criticized)
 WZ 294	note1		Classify here studies, commentaries, etc, of pre-1801 works including Americana unless they are largely the biography of one or two authors, in which case classify them in WZ 100. Classify in WZ 290 works that include the original text unless it is decidedly subordinate to the commentary. Classify here a bibliography of a single work. Cf. WZ 100 for bibliography of a single author's works.
-WZ 305-350	range		Miscellany Relating to Medicine
+WZ 305-400	range		Miscellany Relating to Medicine
 WZ 305	caption	1	Anecdotes. Humor. Light verse
 WZ 305	note1		Classify cartoons in WZ 336.
 WZ 305.5	caption	2	Surgery. Hospitalization
@@ -229,11 +237,10 @@ WZ 310	note1		Classify here works the subject of which the author considers quac
 WZ 313	caption	1	Biographical clinics (Diagnosis of diseases or psychological conditions of famous persons)
 WZ 313	cutter		(Cutter from name of biographee; collective, cutter from main entry)
 WZ 320	caption	1	Grave robbing. Resurrectionists
-WZ 330	caption	1	Medicine, as depicted in literature
-WZ 330	note1		(e.g., Medicine in the works of Rabelais)
-WZ 330	note2		Include here works on medicine in literature and art. Cf. WM 49 Literature as related to psychiatry. Cf. WZ 350 Literary works by health professionals.
-WZ 331	caption	1	Medicine, as depicted in art and film
-WZ 331	note1		Classify works on medicine in literature and art in WZ 330. Cf. WM 49 Art as related to psychiatry. Cf. WZ 350 Artistic works by health professionals.
+WZ 330	caption	1	Medicine, as depicted in literature, drama, and music
+WZ 330	note1		Also include here works on medicine in both literature and art. Cf. WM 49 Literature as related to psychiatry. Cf. WZ 350 Literary works by health professionals.
+WZ 331	caption	1	Medicine, as depicted in the fine arts, film, and television
+WZ 331	note1		Classify works on medicine in both literature and art in WZ 330. Cf. WM 49 Art as related to psychiatry. Cf. WZ 350 Artistic works by health professionals.
 WZ 332	caption	1	[This number not used]
 WZ 334	caption	1	Emblems, insignia, etc.
 WZ 336	caption	1	Caricatures. Cartoons
@@ -244,3 +251,4 @@ WZ 345	note1		Classify works on specific subjects by subject.
 WZ 348	caption	1	Medical illustration (General)
 WZ 350	caption	1	Literary and artistic works by health professionals and associations
 WZ 350	note1		Cf. WZ 330-331 Medicine in literature and art.
+WZ 400	caption	1	Awards and prizes

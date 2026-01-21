@@ -1,29 +1,29 @@
 number	element	level	content
 W	schedule		General Medicine. Health Professions
+W	schedule.note1		Note: Even though form numbers W 1–W 9 are displayed online with a space in between, do not input a space when recording these numbers in a bibliographic record.
 W 1-28	range		Reference Works. General Works
 W1	caption	1	Serials. Periodicals
-W1	usage		Monographs and Serials
+W1	usage		Serials and serial analytics only
 W2	caption	1	Serial documents
 W2	table_g		Table G
-W2	usage		Monographs and Serials
+W2	usage		Serials and serial analytics only
 W2	note1		Classify here government administrative reports and statistics, including administrative reports and statistics on several hospitals under governmental administration. Cf. WX 2 Hospital administrative reports and statistics.
-W3	caption	1	Congresses
+W3	caption	1	Conference proceedings
+W3	usage		Serials and serial analytics only
 W3	note1		As of July 1, 1988, NLM no longer assigns W3 to newly acquired publications, with the exception of analytics to ongoing serial publications already classified in W3.
-W 3.5	caption	1	Directories of congresses
+W 3.5	caption	1	Directories of conference proceedings
 W 3.5	usage		Monographs and Serials
-W 3.5	note1		As of July 1, 1988, NLM no longer assigns W3.5 or ZW 3 to newly acquired publications.
+W 3.5	note1		As of July 1, 1988, NLM no longer assigns W 3.5 or ZW 3 to newly acquired publications.
 W4	caption	1	Dissertations on clinical research by university
 W4	usage		Monographs and Serials
 W4	note1		Classify other topics and reproductions by subject. NLM does not use W4 for current materials.
 W 4A	caption	1	American dissertations on clinical research, by author
 W 4A	usage		Monographs and Serials
 W 4A	note1		Classify other topics and reproductions by subject; classify dissertations which qualify as Americana in WZ 270. NLM does not use W 4A for current materials.
-W5-7	subheading	1	Collected works (General)
-W5	caption	2	By several authors
-W6	caption	2	Pamphlet volumes. Miscellaneous reprint volumes
-W7	caption	2	By individual authors
-W9	caption	1	Addresses. Essays. Lectures (General)
-W9	note1		Classify works on specific topics by subject.
+W5	caption	2	Collections by several authors
+W6	caption	1	Collected pamphlet volumes. Miscellaneous reprint volumes
+W7	caption	1	Collected works by individual authors
+W9	caption	1	Addresses. Essays. Lectures
 W 10	caption	1	Travels (including expeditions and voyages)
 W 10	note1		Classify works on travel medicine at WA 108.
 W 11	caption	1	[This number not used]
@@ -57,50 +57,69 @@ W 19.1	usage		Monographs and Serials
 W 19.5	caption	1	School catalogs, announcements, etc.
 W 19.5	table_g		Table G
 W 19.5	usage		Monographs and Serials
-W 19.5	note1		Classify here works of all schools including schools of dentistry and nursing.
+W 19.5	note1		Classify here works of all schools including schools of dentistry and nursing. Also include here catalogs and announcements from other institutions that offer educational opportunities.
 W 20	caption	1	Graduate and continuing medical education (including fellowships, internships, residencies, etc.)
 W 20.5	caption	1	Biomedical research (General)
 W 20.5	note1		Classify here material on the various aspects and accomplishments of medical research. Classify works on research limited to a particular subject with the subject.
 W 20.55	caption	2	Special topics, A-Z
 W 20.55.A5	caption	3	Animal experimentation. Animal testing alternatives
+W 20.55.A9	caption	3	Autoexperimentation
 W 20.55.C5	caption	3	Clinical trials
+W 20.55.D5	caption	3	Diffusion of innovation
 W 20.55.E7	caption	3	Ethics in research
 W 20.55.F4	caption	3	Fetal research
 W 20.55.H9	caption	3	Human experimentation. Research subjects
-W 20.55.T7	caption	3	Translational medical research
+W 20.55.O6	caption	3	Operations research
+W 20.55.T7	caption	3	Translational biomedical research
 W 20.9	caption	1	Fraternities
 W 20.9	cutter		(Cutter from name of fraternity)
-W 21	caption	1	Medicine as a profession. Peer review
+W 21	caption	1	Medicine or biomedical research as a profession. Peer review
 W 21	note1		Classify here works about medical careers. Classify those about other specific careers with the specialty, e.g., those about nursing in WY 16. Classify works on the specialties in general in W 87.
-W 21.5	caption	1	Allied health personnel. Allied health professions
+W 21.5	caption	1	Allied health personnel. Allied health occupations
 W 21.5	note1		Classify here works about supply and distribution as well as those about careers. Classify works on specific personnel in more specific number when available, e.g., those on nurses aides in WY 193. Classify works on health manpower including physicians in W 76.
-W 22	caption	1	Directories
+W 22	caption	2	Directories
 W 22	table_g		Table G
-W 22	usage		Monographs and Serials
 W 22.1	caption	2	General coverage
 W 22.1	table_g		Not Table G
 W 22.1	usage		Monographs and Serials
-W 23-24	subheading	1	Laboratories, academies, institutes, etc.
-W 23-24	subheading.note1		Classify here works on research laboratories in general. Classify works on clinical laboratories in general in QY 23-24. Classify works on specific types of laboratories in the appropriate schedule, e.g., hospital laboratories in WX 207.
-W 23	caption	2	Collective
-W 24	caption	2	Individual
+W 23	caption	1	Collective laboratories, academies, institutes, etc.
+W 23	note1		Classify here works on research laboratories in general. Classify works on clinical laboratories in general in QY 23-24. Classify works on specific types of laboratories in the appropriate schedule, e.g., hospital laboratories in WX 207.
+W 24	caption	1	Individual laboratories, academies, institutes, etc.
 W 24	cutter		(Cutter from name of institution)
 W 26	caption	1	Equipment and supplies
 W 26	usage		Monographs and Serials
 W 26	note1		Classify here medical and surgical supply and instrument catalogs as well as catalogs of special equipment, e.g., tables and chairs in doctors' waiting rooms. Include works on history of instruments in general.
-W 26.5	caption	1	Informatics. Health informatics
+W 26.5	caption	1	Medical informatics. Computing methodologies. Information Technology
 W 26.5	note1		Classify works on use for special subjects by subject.
 W 26.55	caption	2	Special topics, A-Z
-W 26.55.A7	caption	3	Artificial intelligence. Expert systems
-W 26.55.A9	caption	3	Automatic data processing
-W 26.55.C7	caption	3	Computers. Computer systems
-W 26.55.D2	caption	3	Decision making, Computer-assisted
+W 26.55.A5	caption	3	Algorithms
+W 26.55.A7	caption	3	Artificial intelligence
+W 26.55.A9	caption	3	Electronic data processing
+W 26.55.C5	caption	3	Cloud computing
+W 26.55.C58	caption	3	Computer security
+W 26.55.C6	caption	3	Computer simulation. Data display
+W 26.55.C7	caption	3	Computer systems
+W 26.55.D13	caption	3	Data science
+W 26.55.D14	caption	3	Data visualization
+W 26.55.D17	caption	3	Database management systems
+W 26.55.D2	caption	3	Decision making, Computer-assisted. Decision support techniques
 W 26.55.D2	note1		Classify works on computer-assisted diagnosis (general) in WB 141; on computer-assisted therapy (general) in WB 300.
-W 26.55.I4	caption	3	Information systems. Information storage and retrieval
+W 26.55.D4	caption	3	Digital technology
+W 26.55.I2	caption	3	Image processing, Computer-assisted
+W 26.55.I3	caption	3	Information management
+W 26.55.I35	caption	3	Information storage and retrieval
+W 26.55.I4	caption	3	Information systems
+W 26.55.M2	caption	3	Machine learning
+W 26.55.M25	caption	3	Mathematical computing
+W 26.55.M4	caption	3	Medical informatics applications
+W 26.55.S4	caption	3	Signal processing, Computer-assisted
 W 26.55.S6	caption	3	Software
-W 27-28	subheading	1	Museums, exhibitions, etc.
-W 27	caption	2	Collective
-W 28	caption	2	Individual
+W 26.55.S9	caption	3	Systems analysis
+W 26.55.T4	caption	3	Telecommunications
+W 26.55.V6	caption	3	[This number not used]
+W 26.55.V6	note1		Classify works on virtual reality in W 26.55.C6.
+W 27	caption	1	Collective museums, exhibitions, etc.
+W 28	caption	1	Individual museums, exhibitions, etc.
 W 28	cutter		(Cutter from name of institution or exhibit)
 W 28	table_g		Table G
 W 32-64	range		Law. Ethics. Professional-Patient Relations
@@ -129,7 +148,7 @@ W 40	caption	2	Licensure
 W 40	table_g		Table G
 W 40.1	caption	3	General coverage
 W 40.1	table_g		Not Table G
-W 44	caption	2	Malpractice
+W 44	caption	2	Malpractice. Liability
 W 44	table_g		Table G
 W 44.1	caption	3	General coverage
 W 44.1	table_g		Not Table G
@@ -143,20 +162,29 @@ W 62	caption	1	Health professionals' interpersonal relations. Attitude (General)
 W 62	note1		Classify here works on relations with patients and other professionals. Classify works on the interpersonal relations of allied health personnel in W 21.5. Classify works on interpersonal relations within a particular specialty in the appropriate number in that schedule.
 W 64	caption	1	Referral and consultation (General)
 W 64	note1		Classify here works on referral, etc., initiated by the physician. Classify works on particular medical problems by subject; works on problems referred by specialists with the specialty.
-W 74-80	range		Medical Economics
+W 67-81	range		Access to Health Information and Health Care. Medical Economics
+W 67	caption	1	Health services accessibility
+W 67	table_g		Table G
+W 67.1	caption	2	General coverage
+W 67.1	table_g		Not Table G
+W 68	caption	1	Right to health
+W 68	table_g		Table G
+W 68.1	caption	2	General coverage
+W 68.1	table_g		Not Table G
+W 70	caption	1	Health information
 W 74	caption	1	Medical economics. Health care costs (General)
 W 74	table_g		Table G
 W 74	note1		Cf. W 50 for economic aspects of medical ethics.
 W 74.1	caption	2	General coverage
 W 74.1	table_g		Not Table G
-W 76	caption	2	Health manpower and services, distribution and characteristics
+W 76	caption	2	Health workforce and services, distribution and characteristics
 W 76	table_g		Table G
-W 76	note1		Classify works limited to allied health manpower in W 21.5.
+W 76	note1		Classify works limited to allied health workforce in W 21.5.
 W 76.1	caption	3	General coverage
 W 76.1	table_g		Not Table G
 W 79	caption	2	Income of physicians
 W 80	caption	2	Practice management (including business administration)
-W 80	note1		Classify here medical secretaries' handbooks
+W 80	note1		Classify here medical secretaries' handbooks.
 W 81	caption	1	Medical tourism
 W 82-83.1	range		Biomedical Technology
 W 82	caption	1	Biomedical technology (General)
@@ -164,7 +192,7 @@ W 83	caption	1	Telemedicine (General)
 W 83	table_g		Table G
 W 83.1	caption	2	General coverage
 W 83.1	table_g		Not Table G
-W 84-85.5	range		Health Services. Patients and Patient Advocacy
+W 84-86	range		Health Services. Patients and Patient Advocacy
 W 84	caption	1	Health services. Delivery of health care (General)
 W 84	table_g		Table G
 W 84	note1		Classify works on public health administration in appropriate WA number.
@@ -176,7 +204,7 @@ W 84.4	table_g		Table G
 W 84.4	note1		Classify works on quality of health care relating only to private practice in WB 50.
 W 84.41	caption	3	General coverage
 W 84.41	table_g		Not Table G
-W 84.5	caption	2	Comprehensive health care. Community medicine
+W 84.5	caption	2	Comprehensive health care. Community medicine. Culturally competent care
 W 84.5	note1		Cf. WA 546 Community health service.
 W 84.6	caption	2	Primary health care (General)
 W 84.6	table_g		Table G
@@ -192,6 +220,8 @@ W 85.2	caption	2	Patient satisfaction
 W 85.4	caption	3	Patient rights. Advocacy
 W 85.5	caption	4	Right to die. Advance directives. Living wills
 W 85.5	note1		Cf. WB 310 Hospice care. Terminal care.
+W 86	caption	1	Health care fraud. Health services misuse
+W 86	note1		Classify works on Medicare fraud in WT 31.5; classify works on Medicaid fraud in W 250.
 W 87-96	range		Professional Practice
 W 87	caption	1	Professional practice
 W 87	note1		Cf. W 21 Medicine as a profession. Include here general works about types of practice in medicine and allied fields. Classify works on specific medical specialties or allied fields by subject, e.g., on surgery in WO 21; on nursing in WY 101-145, etc.
@@ -250,25 +280,29 @@ W 270	caption	1	Psychiatric insurance
 W 270	table_g		Table G
 W 270.1	caption	2	General coverage
 W 270.1	table_g		Not Table G
-W 275	caption	1	Medical, dental, pharmaceutical and/or psychiatric service plans, by country (General or not elsewhere classified)
+W 273	caption	1	Vision insurance
+W 273	table_g		Table G
+W 273.1	caption	2	General coverage
+W 273.1	table_g		Not Table G
+W 275	caption	1	General service plans, by country
 W 275	table_g		Table G
 W 275	note1		Cf. W 100 General works, not subdivided by country. Classify works on specific types of insurance with the insurance.
-W 322-323	range		Social Welfare through Medicine
+W 322-600	range		Social Welfare through Medicine
 W 322	caption	1	Medical social work
 W 322	note1		Include works on social service in hospitals here. Cf. WM 30.5 Psychiatric social work.
 W 323	caption	1	Missions. Missionaries
 W 323	note1		Classify biographical or autobiographical works of medical missionary doctors and nurses in WZ 100.
-W 601-925	range		Forensic Sciences
-W 601-750	range		Reference and General Works
+W 600	caption	1	Medical jurisprudence
+W 600	note1		Use this number for 19th Century materials only. NLM does not use W 600 for current materials.
+W 601-750	range		Forensic Sciences Reference Works. General Works
 W 601	caption	1	Organizations. Societies (General or not elsewhere classified)
 W 601	cutter		(Cutter from name of organization or society)
 W 601	table_g		Table G
 W 601	usage		Monographs and Serials
-W 601	note1		Includes membership lists issued serially or separately. Classify directories in W 622. Classify annual reports, journals, etc. in W1. For academies and institutes, see W 623-624.
-W 605-607	subheading	1	Collected works (General)
-W 605	caption	2	By several authors
-W 607	caption	2	By individual authors
-W 609	caption	1	Addresses. Essays. Lectures (General)
+W 601	note1		Includes membership lists and administrative reports issued serially or separately. Classify directories in W 622. Classify other serials issued by societies in W1. For academies and institutes, see W 623-624.
+W 605	caption	1	Collected works by several authors
+W 607	caption	1	Collected works by individual authors
+W 609	caption	1	Addresses. Essays. Lectures
 W 611	caption	1	History
 W 611	table_g		Table G
 W 611.1	caption	2	General coverage
@@ -296,18 +330,16 @@ W 622	usage		Monographs and Serials
 W 622.1	caption	2	General coverage
 W 622.1	table_g		Not Table G
 W 622.1	usage		Monographs and Serials
-W 623-624	subheading	1	Laboratories, academies, institutes, etc.
-W 623	caption	2	Collective
-W 624	caption	2	Individual
+W 623	caption	1	Collective laboratories, academies, institutes, etc.
+W 624	caption	1	Individual laboratories, academies, institutes, etc.
 W 624	cutter		(Cutter from name of institution)
 W 625	caption	1	Laboratory manuals. Technique
 W 626	caption	1	Equipment and supplies
 W 626	note1		Classify catalogs in W 26.
-W 626.5	caption	1	Informatics. Automatic data processing. Computers (General)
+W 626.5	caption	1	Informatics. Electronic data processing. Computers (General)
 W 626.5	note1		Classify works on use for special subjects by subject.
-W 627-628	subheading	1	Museums, exhibitions, etc., on medicolegal subjects
-W 627	caption	2	Collective
-W 628	caption	2	Individual
+W 627	caption	1	Collective museums, exhibitions, etc., on forensic subjects
+W 628	caption	1	Individual museums, exhibitions, etc., on forensic subjects
 W 628	cutter		(Cutter from name of institution, exhibit, etc.)
 W 628	table_g		Table G
 W 632	caption	1	[This number not used]
@@ -319,27 +351,30 @@ W 700	note1		Classify here general works on medical and pathological examination
 W 705	caption	1	Forensic dentistry
 W 725	caption	1	Expert testimony
 W 740	caption	1	Forensic psychiatry. Forensic psychology
-W 740	note1		Classify works on commitment in WM 32-33.
+W 740	note1		Classify works on commitment in WM 37.
 W 750	caption	1	Other forensic sciences
-W 750	note1		Include here works on specialties not elsewhere classified, e.g., forensic chemistry, forensic anthropology, forensic toxicology, forensic genetics. Classify works on forensic nursing in WY 170.
-W 775-867	range		Medicolegal Examination
-W 775	caption	1	Medicolegal forensic examination (General)
-W 780	caption	2	Examination of the living
-W 783	caption	3	Malingering
-W 786	caption	3	Biometric identification. Genetic identification
-W 789	caption	3	Legal establishment of the beginning of life
-W 791	caption	3	Consanguinity. Paternity. Pregnancy
-W 795	caption	3	Rape. Sexual offenses
+W 750	note1		Include here works on specialties not elsewhere classified, e.g., forensic chemistry, forensic toxicology, forensic genetics. Classify works on forensic nursing in WY 170.
+W 775-867	range		Forensic Examination
+W 775	caption	1	General works
+W 780	caption	1	[This number not used]
+W 780	note1		Classify general works on forensic examination of the living of the living in W 775.
+W 783	caption	1	Malingering
+W 786	caption	1	Biometric identification. Genetic identification
+W 789	caption	1	Legal establishment of the beginning of life
+W 791	caption	1	Consanguinity. Paternity
+W 795	caption	1	Rape. Sexual offenses
 W 795	note1		Classify works on child sexual abuse in WA 325.
-W 800	caption	2	Examination of dead bodies. Duties of coroners
-W 820	caption	3	Signs of death. Time of death. Sudden death
-W 822	caption	3	Destruction and attempted destruction of the human body
-W 825	caption	3	Determination of cause of death. Forensic autopsy
-W 843	caption	4	Trauma
-W 860	caption	4	Criminal violence. Homicide
-W 864	caption	4	Suicide
-W 867	caption	4	Criminal abortion. Infanticide
-W 867	note1		Cf. WQ 225 for medical aspects of spontaneous abortion; WQ 440 for medical aspects of therapeutic or induced abortion; HQ 767-767.52 for social aspects of induced abortion.
+W 800	caption	1	Forensic anthropology. Examination of dead bodies. Duties of coroners
+W 820	caption	2	Signs of death. Time of death. Sudden death
+W 820	note1		Classify works on registration and certification of the dead in WA 54.
+W 822	caption	2	[This number not used]
+W 822	note1		Classify works on forensic aspects of destruction of body remains in W 800-867.
+W 825	caption	2	Determination of cause of death. Forensic autopsy
+W 843	caption	1	Trauma
+W 860	caption	1	Criminal violence. Homicide
+W 864	caption	1	Suicide
+W 867	caption	1	Illegal abortion
+W 867	note1		Cf. WQ 225 spontaneous abortion; WQ 445 induced abortion; HQ 767-767.52 sociological aspects of induced abortion.
 W 900-925	range		Disability Evaluation. Compensation
 W 900	caption	1	Forensic aspects of insurance
 W 900	note1		Classify works on liability insurance in form number 44 with malpractice when available in NLM schedules or in HG 9990 if general material.

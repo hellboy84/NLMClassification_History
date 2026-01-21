@@ -1,17 +1,16 @@
 number	element	level	content
-WR	schedule		Dermatology
-WR	schedule.note1		Classify general works on dermatology in children in WS 260.
+WR	schedule		Dermatology. Integumentary System
+WR	schedule.note1		Classify general works on dermatology in children in WS 260-265.
 WR	schedule.note2		Classify works on dermatologic nursing and nursing of patients with specific skin diseases in WY 154.5.
-WR 1-105	range		Reference Works. General Works
+WR 1-110	range		Reference Works. General Works
 WR 1	caption	1	Organizations. Societies (General or not elsewhere classified)
 WR 1	cutter		(Cutter from name of organization or society)
 WR 1	table_g		Table G
 WR 1	usage		Monographs and Serials
-WR 1	note1		Includes membership lists issued serially or separately. Classify directories in WR 22. Classify annual reports, journals, etc., in W1. For academies and institutes, see WR 23-24.
-WR 5-7	subheading	1	Collected works (General)
-WR 5	caption	2	By several authors
-WR 7	caption	2	By individual authors
-WR 9	caption	1	Addresses. Essays. Lectures (General)
+WR 1	note1		Includes membership lists and administrative reports issued serially or separately. Classify directories in WR 22. Classify other serials issued by societies in W1. For academies and institutes, see WR 23-24.
+WR 5	caption	1	Collected works by several authors
+WR 7	caption	1	Collected works by individual authors
+WR 9	caption	1	Addresses. Essays. Lectures
 WR 11	caption	1	History
 WR 11	table_g		Table G
 WR 11.1	caption	2	General coverage
@@ -43,32 +42,30 @@ WR 19.1	usage		Monographs and Serials
 WR 20	caption	1	Research (General)
 WR 20	note1		Classify here works about research in general. Classify works about research on a particular subject by subject.
 WR 21	caption	1	Dermatology as a profession. Ethics. Peer review
+WR 21	note1		Classify works on the specialty alone here. Classify works on both the specialty and diseases in WR 100.
 WR 22	caption	1	Directories
 WR 22	table_g		Table G
 WR 22	usage		Monographs and Serials
 WR 22.1	caption	2	General coverage
 WR 22.1	table_g		Not Table G
 WR 22.1	usage		Monographs and Serials
-WR 23-24	subheading	1	Laboratories, academies, institutes, etc.
-WR 23	caption	2	Collective
-WR 24	caption	2	Individual
+WR 23	caption	1	Collective laboratories, academies, institutes, etc.
+WR 24	caption	1	Individual laboratories, academies, institutes, etc.
 WR 24	cutter		(Cutter from name of institution)
 WR 25	caption	1	Laboratory manuals. Technique
 WR 26	caption	1	Equipment and supplies
 WR 26	note1		Classify catalogs in W 26.
-WR 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+WR 26.5	caption	1	Informatics. Electronic data processing. Computers (General)
 WR 26.5	note1		Classify works on use for special subjects by subject.
-WR 27-28	subheading	1	Hospitals, dispensaries, clinics, etc.
-WR 27	caption	2	Collective
+WR 27	caption	1	Collective hospitals, dispensaries, clinics, etc.
 WR 27	table_g		Table G
-WR 27.1	caption	3	General coverage
+WR 27.1	caption	2	General coverage
 WR 27.1	table_g		Not Table G
-WR 28	caption	2	Individual
+WR 28	caption	1	Individual hospitals, dispensaries, clinics, etc.
 WR 28	cutter		(Cutter from name of hospital)
 WR 28	table_g		Table G
-WR 28.5-28.6	subheading	1	Museums, exhibitions, etc.
-WR 28.5	caption	2	Collective
-WR 28.6	caption	2	Individual
+WR 28.5	caption	1	Collective museums, exhibitions, etc.
+WR 28.6	caption	1	Individual museums, exhibitions, etc.
 WR 28.6	cutter		(Cutter from name of museum, etc.)
 WR 28.6	table_g		Table G
 WR 32	caption	1	Laws
@@ -88,17 +85,23 @@ WR 39	usage		Monographs and Serials
 WR 100	caption	1	General works
 WR 100	note1		Classify works on specialty and on the specialty and diseases here. Classify works on diseases alone in WR 140.
 WR 101	caption	1	Anatomy. Histology. Embryology
-WR 102	caption	1	Physiology. Chemistry and metabolism of the skin. Sensory functions. Skin temperature
+WR 102	caption	1	Integumentary system physiological phenomena
+WR 103	caption	1	Radiation effects on the skin. Sunburn
+WR 104	caption	1	Touch
 WR 105	caption	1	Pathology
+WR 110	caption	1	Skin care
 WR 140-340	range		Skin Diseases
 WR 140	caption	1	Skin diseases (General)
+WR 140	note1		Classify works on both the specialty and diseases in WR 100.
 WR 141	caption	2	Examination. Diagnosis. Diagnostic methods. Monitoring
 WR 143	caption	1	Skin manifestations
-WR 150	caption	1	Erythemas
-WR 150	note1		(e.g., E. multiforme. E. nodosum)
+WR 147	caption	1	Acneiform eruptions
+WR 149	caption	1	Rosacea
+WR 150	caption	1	Erythema
 WR 152	caption	1	Cutaneous lupus erythematosus
-WR 160	caption	1	Diseases associated with hypersensitivity. Dermatitis
-WR 160	note1		Cf. WD 300 for general works on hypersensitivity. Classify works on dermatitis herpetiformis in WR 200; on occupational dermatitis in WR 600; on neurodermatitis in WR 280.
+WR 155	caption	1	Keratosis (General or not elsewhere classified)
+WR 160	caption	1	Skin diseases associated with hypersensitivity. Dermatitis. Eczematous skin diseases
+WR 160	note1		Cf. QW 900 for general works on hypersensitivity. Classify works on dermatitis herpetiformis in WR 200; on occupational dermatitis in WR 600; on neurodermatitis in WR 280.
 WR 165	caption	2	Drug eruptions
 WR 170	caption	2	Urticaria. Angioedema
 WR 170	note1		Classify works on urticaria pigmentosa in WR 267.
@@ -108,58 +111,62 @@ WR 180	caption	2	Dermatitis exfoliativa
 WR 190	caption	2	Eczema
 WR 200	caption	1	Vesiculobullous skin diseases
 WR 200	note1		Classify works on erythema multiforme in WR 150.
-WR 204	caption	1	Papulosquamous dermatoses
+WR 204	caption	1	Papulosquamous skin diseases
 WR 204	note1		Classify works on exfoliative dermatitis in WR 180; on seborrhea in WR 415.
 WR 205	caption	2	Psoriasis
 WR 215	caption	2	Lichen planus
 WR 218	caption	1	Genetic skin diseases (General or not elsewhere classified)
 WR 220	caption	1	Infectious skin diseases (General, bacterial, or not elsewhere classified)
 WR 220	note1		Classify works on viral skin infections in WC 570-590; parasitic skin diseases in WR 345.
-WR 225	caption	2	Impetigo. Ecthyma
-WR 235	caption	2	Furunculosis. Carbuncle
+WR 225	caption	2	Impetigo
+WR 235	caption	2	Furunculosis
 WR 245	caption	2	Cutaneous tuberculosis
-WR 245	note1		(e.g., Lupus)
 WR 260	caption	1	Scleroderma
 WR 265	caption	1	Pigmentation disorders
-WR 265	note1		(e.g., Lentigo. Vitiligo)
-WR 267	caption	2	Of metabolic origin
-WR 267	note1		(e.g., Hemochromatosis. Albinism)
-WR 280	caption	1	Neurodermatitis and related sensory disorders
+WR 267	caption	2	[This number not used]
+WR 267	note1		Classify pigmentation disorders of metabolic origin in WR 265.
+WR 280	caption	1	Neurodermatitis. Somatosensory disorders
 WR 280	note1		Classify works on causalgia in WL 544.
 WR 282	caption	2	Pruritus. Prurigo
 WR 300	caption	1	Dermatomycoses
-WR 310	caption	2	Tinea. Tinea pedis
-WR 330	caption	3	Tinea capitis
+WR 310	caption	2	Tinea
+WR 330	caption	3	[This number not used]
+WR 330	note1		Class tinea capitis infections in WR 310.
 WR 340	caption	2	Mycetoma
-WR 345-375	range		Parasitic Skin Diseases
+WR 345-380	range		Parasitic Skin Diseases
 WR 345	caption	1	Parasitic skin diseases (General or not elsewhere classified)
-WR 345	note1		Classify works on mucocutaneous leishmaniasis in WR 350.
+WR 345	note1		Classify works on cutaneous leishmaniasis in WR 350.
 WR 350	caption	1	Tropical diseases of the skin (General or not elsewhere classified)
-WR 350	note1		(e.g., Leishmaniasis)
-WR 350	note2		Cf. WC 715 Visceral leishmaniasis.
+WR 350	note1		Cf. WC 715 Visceral leishmaniasis.
 WR 360	caption	1	Skin diseases caused by arthropods (General or not elsewhere classified)
-WR 365	caption	2	Scabies
+WR 365	caption	2	Mite infestations
+WR 365	note1		Classify works on mite-borne rickettsial infections in WC 635.
 WR 375	caption	2	Lice infestations
-WR 390-475	range		Skin Appendages
-WR 390	caption	1	Skin appendages
-WR 400	caption	2	Sweat glands. Disorders of the sweat glands
-WR 410	caption	2	Sebaceous glands. Disorders of the sebaceous glands
-WR 415	caption	3	Seborrhea
-WR 420	caption	3	Epidermal cyst
-WR 430	caption	3	Acne. Acneform lesions
-WR 450	caption	2	Hair. Scalp. Diseases of the hair and scalp
-WR 455	caption	3	Hypertrichosis
+WR 380	caption	2	Tick infestations
+WR 380	note1		Classify tick-borne rickettsial infections at WC 625.
+WR 390-430	range		Sweat Glands. Sebaceous Glands
+WR 390	caption	1	[This number not used]
+WR 400	caption	1	Sweat. Sweat glands
+WR 410	caption	1	Sebaceous glands
+WR 415	caption	2	Seborrheic dermatitis
+WR 420	caption	2	Epidermal cyst
+WR 430	caption	2	Acne vulgaris
+WR 450-475	range		Hair. Scalp. Nails
+WR 450	caption	2	Hair. Scalp
+WR 455	caption	3	Hypertrichosis. Hirsutism
 WR 460	caption	3	Alopecia
-WR 465	caption	3	Care of the hair
-WR 475	caption	2	Nails. Diseases of the nails
-WR 500-600	range		Neoplasms. Ulcers. Occupational Dermatitis
-WR 500	caption	1	Neoplasms. Keratosis (General or not elsewhere classified)
-WR 598	caption	1	Decubitus ulcer and other skin ulcers
+WR 465	caption	3	Hair care. Hair preparations
+WR 475	caption	2	Nails
+WR 500-598	range		Skin Neoplasms. Skin Ulcers
+WR 500	caption	1	Skin neoplasms
+WR 510	caption	2	Skin melanoma
+WR 598	caption	1	Skin ulcers
 WR 598	note1		Classify works on leg ulcer in WE 850.
+WR 600	range		Occupational Dermatitis
 WR 600	caption	1	Occupational dermatitis
 WR 600	note1		Cf. WR 175 Contact dermatitis.
 WR 650-670	range		Therapy
 WR 650	caption	1	Therapy (General or not elsewhere classified)
 WR 650	note1		Classify laser therapy in WO 511.
 WR 660	caption	2	Radiotherapy
-WR 670	caption	2	Surgery
+WR 670	caption	2	Dermatologic surgical procedures

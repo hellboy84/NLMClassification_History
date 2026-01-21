@@ -15,13 +15,12 @@ QV 1	caption	1	Organizations. Societies (General or not elsewhere classified)
 QV 1	cutter		(Cutter from name of organization or society)
 QV 1	table_g		Table G
 QV 1	usage		Monographs and Serials
-QV 1	note1		Includes membership lists issued serially or separately. Classify directories in QV 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see QV 23-24. Classify works on pharmaceutical organizations and societies in QV 701.
+QV 1	note1		Includes membership lists and administrative reports issued serially or separately. Classify directories in QV 22. Classify other serials issued by societies in W1. For academies and institutes, see QV 23-24. Classify works on pharmaceutical organizations and societies in QV 701.
 QV 4	caption	1	General works
 QV 4	note1		Classify here works discussing both pharmacological phenomena and pharmaceutical preparations. Classify works on pharmacological phenomena only in QV 37.
-QV 5-7	subheading	1	Collected works (General)
-QV 5	caption	2	By several authors
-QV 7	caption	2	By individual authors
-QV 9	caption	1	Addresses. Essays. Lectures (General)
+QV 5	caption	1	Collected works by several authors
+QV 7	caption	1	Collected works by individual authors
+QV 9	caption	1	Addresses. Essays. Lectures
 QV 11	caption	1	History
 QV 11	table_g		Table G
 QV 11.1	caption	2	General coverage
@@ -55,27 +54,24 @@ QV 20	caption	1	Graduate and continuing education in pharmacy (including fellows
 QV 20.5	caption	1	Research (General)
 QV 20.5	note1		Classify here works about research and experimental pharmacology in general. Classify works about research on a particular subject by subject.
 QV 21	caption	1	Pharmacology as a profession. Pharmacy as a profession. Ethics. Peer review
-QV 21.5	caption	1	Pharmacists' aides
-QV 22	caption	1	Directories
+QV 21.5	caption	1	Pharmacy technicians
+QV 22	caption	2	Directories
 QV 22	table_g		Table G
-QV 22	usage		Monographs and Serials
 QV 22.1	caption	2	General coverage
 QV 22.1	table_g		Not Table G
 QV 22.1	usage		Monographs and Serials
-QV 23-24	subheading	1	Laboratories, academies, institutes, etc.
-QV 23	caption	2	Collective
-QV 24	caption	2	Individual
+QV 23	caption	1	Collective laboratories, academies, institutes, etc.
+QV 24	caption	1	Individual laboratories, academies, institutes, etc.
 QV 24	cutter		(Cutter from name of institution)
 QV 25	caption	1	Laboratory manuals, including those on microscopic and chemical analysis. Technique
 QV 25	note1		Cf. QV 744 Pharmaceutical chemistry.
 QV 26	caption	1	Equipment and supplies
 QV 26	usage		Monographs and Serials
 QV 26	note1		Classify drug catalogs in QV 772.
-QV 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+QV 26.5	caption	1	Informatics. Electronic data processing. Computers (General)
 QV 26.5	note1		Classify works on use for special subjects by subject.
-QV 27-28	subheading	1	Museums, exhibitions, etc.
-QV 27	caption	2	Collective
-QV 28	caption	2	Individual
+QV 27	caption	1	Collective museums, exhibitions, etc.
+QV 28	caption	1	Individual museums, exhibitions, etc.
 QV 28	cutter		(Cutter from name of museum, etc.)
 QV 28	table_g		Table G
 QV 29	caption	1	Registration of pharmacists
@@ -111,18 +107,17 @@ QV 39	caption	1	Handbooks. Resource guides
 QV 39	usage		Monographs and Serials
 QV 39	note1		Cf. QV 607 Toxicology; QV 735 Pharmacy
 QV 50	caption	1	Dental pharmacology
-QV 50	note1		Cf. WU 180-190 Dental materials.
+QV 50	note1		Cf. WU 180-WU 195 Dental materials.
 QV 55	caption	1	Pharmaceutical preparations (General)
 QV 55	note1		Class here general works on pharmaceutical preparations and works on specific drugs not elsewhere classified. Cf. QV 38 Pharmacokinetics; QV 704 Pharmacy; QY 450-490 Blood chemical analysis.
 QV 56	caption	2	Adverse effects (General)
 QV 56	note1		Classify adverse effects of specific drugs, with the drug.
 QV 57	caption	2	Nonprescription drugs
-QV 58	caption	1	Drug overdose. Prescription drug misuse
+QV 58	caption	1	Drug overdose. Drug misuse
 QV 60-75	range		Dermatologic Agents. Gastrointestinal Agents
 QV 60	caption	1	Dermatologic agents
 QV 60	note1		Classify works on topical anti-inflammatory agents here. Cf. QV 247 for other anti-inflammatory agents. Classify works on local anti-infective agents in QV 220.
-QV 63	caption	2	Protective agents
-QV 63	note1		(e.g., Adsorbents. Emollients)
+QV 63	caption	2	Dermatologic protective agents
 QV 65	caption	2	Irritants. Astringents
 QV 66	caption	1	Gastrointestinal agents (General or not elsewhere classified)
 QV 66	note1		Cf. WI 703 Bile acids, salts, etc.
@@ -132,7 +127,7 @@ QV 69	caption	2	Antacids. Anti-ulcer agents
 QV 71	caption	2	Antidiarrheals
 QV 73	caption	2	Emetics. Antiemetics
 QV 75	caption	2	Cathartics. Laxatives
-QV 76-113	range		Central Nervous System Agents. Local Anesthetics
+QV 76-115	range		Central Nervous System Agents. Local Anesthetics
 QV 76	caption	1	Antitussive agents
 QV 76.5	caption	1	Neuropharmacology. Nervous system agents (General or not elsewhere classified)
 QV 77	caption	1	Psychopharmacology
@@ -155,7 +150,7 @@ QV 88	caption	3	Barbiturates
 QV 88	note1		Classify works on hexobarbital in QV 81.
 QV 89	caption	2	Opioid analgesics. Narcotics. Narcotic antagonists
 QV 89	note1		Cf. QV 95 Non-steroidal anti-inflammatory agents.
-QV 90	caption	3	Opium alkaloids
+QV 90	caption	3	Opiate alkaloids
 QV 92	caption	3	Morphine. Morphine derivatives
 QV 93	caption	3	[This number not used]
 QV 93	note1		Classify morphine substitutes, e.g., meperidine, etc., in QV 92.
@@ -167,7 +162,6 @@ QV 102	caption	3	Amphetamines
 QV 102	note1		Classify the abuse of amphetamines at WM 275.
 QV 103	caption	3	Convulsants
 QV 107	caption	3	Xanthines
-QV 107	note1		(e.g., Caffeine. Theobromine. Theophylline)
 QV 108	caption	3	[This number not used]
 QV 108	note1		Classify antidepressive agents in QV 77.5.
 QV 109	caption	1	[This number not used]
@@ -184,6 +178,7 @@ QV 122	caption	1	Parasympathomimetics
 QV 124	caption	1	Cholinergic agents
 QV 126	caption	1	Neurotransmitters (General or not elsewhere classified)
 QV 126	note1		Classify works on epinephrine, norepinephrine, and other catecholamines in WK 725.
+QV 128	caption	1	Anti-Obesity agents
 QV 129	caption	1	Sympathomimetics
 QV 129	note1		See note under QV 126 above. Classify works on amphetamines in QV 102.
 QV 132	caption	1	Sympatholytics. Parasympatholytics
@@ -196,7 +191,7 @@ QV 138.P4	caption	2	Phosphorus
 QV 138.S5	caption	2	Selenium
 QV 140	caption	1	Neuromuscular agents
 QV 140	note1		Classify works on tranquilizers in QV 77.9.
-QV 150-160	range		Cardiovascular Agents. Anti-Allergic Agents. Natriuretic Agents
+QV 150-157	range		Cardiovascular Agents. Anti-Allergic Agents
 QV 150	caption	1	Cardiovascular agents (General or not elsewhere classified)
 QV 151	caption	2	Antihypertensive agents. Calcium channel blockers
 QV 152	caption	2	Anti-arrhythmia agents
@@ -204,16 +199,19 @@ QV 153	caption	3	Cardiac glycosides
 QV 155	caption	2	Quinidine
 QV 156	caption	2	Nitrates. Nitrites. Nitro compounds
 QV 157	caption	1	Histamine. Histamine antagonists
+QV 160-164	range		Natriuretic Agents. Genitourinary Agents
 QV 160	caption	1	Natriuretic agents
+QV 164	caption	1	Genitourinary agents
 QV 170-177	range		Reproductive Control Agents
 QV 170	caption	1	Reproductive control agents
 QV 170	note1		Classify here works on substances used either in the prevention, interruption, or facilitation of pregnancy.
 QV 173	caption	2	Oxytocics
 QV 174	caption	2	Ergot alkaloids
 QV 175	caption	2	Abortifacient agents
+QV 176	caption	2	Tocolytic agents
 QV 177	caption	2	Contraceptives
 QV 177	note1		Classify works on contraceptive devices in WP 640.
-QV 180-195	range		Hematologic Agents
+QV 180-205	range		Hematologic Agents. Lipid Regulating Agents. Hypoglycemic Agents
 QV 180	caption	1	Hematologic agents (General or not elsewhere classified)
 QV 180	note1		Classify works on folic acid and vitamin B12 in QU 188 and QU 194, respectively.
 QV 181	caption	2	Hematinics
@@ -224,8 +222,9 @@ QV 185	note1		Cf. QU 58 for works on biochemistry of nucleic acids and derivativ
 QV 190	caption	1	Drugs affecting blood coagulation
 QV 190	note1		Classify works on mechanism of blood coagulation at WH 310; on laboratory analysis of coagulation at QY 410.
 QV 193	caption	2	Anticoagulants
-QV 193	note1		(e.g., Coumarins. Heparin)
 QV 195	caption	2	Hemostatics. Coagulants
+QV 200	caption	1	Lipid regulating agents
+QV 205	caption	1	Hypoglycemic agents
 QV 220-241	range		Local Anti-Infective Agents. Coloring Agents. Complex Mixtures
 QV 220	caption	1	Local anti-infective agents
 QV 220	note1		Cf. QV 250 Anti-infective agents
@@ -234,9 +233,7 @@ QV 223	note1		Classify the toxicology of these agents in QV 627-633.
 QV 225	caption	2	Formaldehyde. Nitrofurazone
 QV 225	note1		Classify the toxicology of these agents in QV 627-633.
 QV 229	caption	2	Oxidizing antiseptics
-QV 229	note1		(e.g., Hydrogen peroxide. Potassium permanganate)
 QV 231	caption	2	Halogen antiseptics
-QV 231	note1		(e.g., Iodine)
 QV 233	caption	2	Detergents and other surface-active agents
 QV 235	caption	2	[This number not used]
 QV 235	note1		Classify works on pharmacology of dyes in QV 240.
@@ -245,7 +242,6 @@ QV 240	caption	1	Coloring agents
 QV 241	caption	1	Complex mixtures (General or not elsewhere classified)
 QV 243-269	range		Anti-Inflammatory Agents. Anti-Infective Agents. Antineoplastic Agents
 QV 243	caption	1	Urinary anti-infective agents
-QV 243	note1		(e.g., Methenamine. Mandelic acids)
 QV 247	caption	1	Anti-inflammatory agents (General or not elsewhere classified)
 QV 247	note1		Classify works on non-steroidal anti-inflammatory agents in QV 95; on topical anti-inflammatory agents in QV 60.
 QV 250	caption	1	Anti-infective agents. Disinfectants (General or not elsewhere classified)
@@ -258,9 +254,7 @@ QV 256	caption	3	Antimalarials
 QV 257	caption	4	Cinchona alkaloids
 QV 258	caption	4	Primaquine. Quinacrine
 QV 259	caption	2	Leprostatic agents
-QV 259	note1		(e.g., Chaulmoogra oil, Dapsone)
 QV 261	caption	2	Antitreponemal agents
-QV 261	note1		(e.g., Mercury compounds. Bismuth compounds. Iodides)
 QV 262	caption	3	Arsenicals (General or not elsewhere classified)
 QV 265	caption	2	Sulfonamides. Sulfur and other sulfur compounds (General or not elsewhere classified)
 QV 268	caption	2	Antitubercular agents. Antitubercular antibiotics
@@ -270,7 +264,7 @@ QV 269	caption	1	Antineoplastic agents. Antineoplastic antibiotics
 QV 269	note1		Cf. QZ 267 Drug therapy for neoplasms.
 QV 270-285	range		Water. Electrolytes
 QV 270	caption	1	Water. Inorganic ions. Electrolytes (General or not elsewhere classified)
-QV 270	note1		Cf. QU 105 Water-electrolyte balance; WD 220 Water-electrolyte imbalance.
+QV 270	note1		Cf. QU 105 Water-electrolyte balance; QU 270 Water-electrolyte imbalance.
 QV 273	caption	2	Sodium and sodium compounds
 QV 275	caption	2	Cations and their compounds. Light metals and their compounds (General or not elsewhere classified)
 QV 275	note1		Cf. QV 290-298 Heavy metals and their compounds.
@@ -315,13 +309,14 @@ QV 356	caption	2	Streptomycin
 QV 360	caption	2	Tetracyclines
 QV 370	caption	1	Tissue extracts
 QV 370	note1		Classify works on tissue therapy in WB 391; on therapy of specific diseases with the disease. Classify works on liver extracts in QV 184.
-QV 600-666	range		Toxicology
-QV 600-666	range.note1		Classify general works on industrial poisons and poisoning in WA 465; general works on food poisoning in WC 268; on public health aspects of food poisoning in WA 695-722; on animal poisons in WD 400-430; on plant poisons and poisoning by plant products in WD 500-530; on poisons acting on plants or animals in the appropriate LC schedules. Classify works on agents that are primarily air, water, or soil pollutants in WA or WN. Classify works on chemicals used extensively in drug therapy or in experimental pharmacology in the pharmacology numbers. Classify works on chemicals as a general cause of disease in QZ 59.
+QV 380	range		Radiation-Sensitizing Agents. Radiation-Protective Agents
+QV 380	caption	1	Radiation-sensitizing agents. Radiation-protective agents
 QV 600-607	range		General Toxicology
+QV 600-607	range.note1		Classify general works on industrial poisons and poisoning in WA 465; general works on food poisoning in WC 268; on public health aspects of food poisoning in WA 695-722; on animal venoms in QW 630.5.V4; on toxic plants in QV 762 and plant poisoning in WA 700; on poisons acting on plants or animals in the appropriate LC schedules. Classify works on agents that are primarily air, water, or soil pollutants in WA or WN. Classify works on chemicals used extensively in drug therapy or in experimental
 QV 600	caption	1	General works
 QV 601	caption	1	Antidotes and other therapeutic measures
 QV 602	caption	1	Detection of poisons. Tests. Laboratory manuals. Technique
-QV 602	note1		Classify works on medicolegal aspects in W 750.
+QV 602	note1		Classify works on forensic aspects in W 750.
 QV 604	caption	1	Lists of poisons, antidotes, etc.
 QV 605	caption	1	Directories of poison control centers
 QV 605	table_g		Table G
@@ -331,8 +326,8 @@ QV 605.1	table_g		Not Table G
 QV 605.1	usage		Monographs and Serials
 QV 607	caption	1	Handbooks. Resource guides
 QV 607	usage		Monographs and Serials
-QV 610-666	range		Poisons
-QV 610-666	range.note1		Classify works on chemicals used extensively in drug therapy or in experimental pharmacology in the pharmacology numbers.
+QV 610-667	range		Poisons
+QV 610-667	range.note1		Classify works on chemicals used extensively in drug therapy or in experimental pharmacology in the pharmacology numbers.
 QV 610	caption	1	Inorganic poisons
 QV 612	caption	1	Acids. Alkalies
 QV 618	caption	2	[This number not used]
@@ -353,19 +348,17 @@ QV 665	caption	1	Tear gases. Toxic smokes
 QV 666	caption	1	Irritant gases
 QV 666	note1		Cf. QV 664 for general works on lung irritants.
 QV 667	caption	2	[This number not used]
-QV 701-835	range		Pharmacy and Pharmaceutics
-QV 701-835	range.note1		Classify works on pharmacy as a profession in QV 21; on pharmacy education in QV 18-20.
 QV 701-737	range		General Pharmacy and Pharmaceutics
+QV 701-737	range.note1		Classify works on pharmacy as a profession in QV 21; on pharmacy education in QV 18-20.
 QV 701	caption	1	Organizations. Societies (General or not elsewhere classified)
 QV 701	cutter		(Cutter from name of organization or society)
 QV 701	table_g		Table G
 QV 701	usage		Monographs and Serials
-QV 701	note1		Includes membership lists issued serially or separately. Classify directories in QV 722. Classify annual reports, journals, etc. in W1. For academies and institutes, see QV 23-24.
+QV 701	note1		Includes membership lists and administrative reports issued serially or separately. Classify directories in QV 722. Classify other serials issued by societies in W1. For academies and institutes, see QV 23-24.
 QV 704	caption	1	General works
-QV 705-707	subheading	1	Collected works (General)
-QV 705	caption	2	By several authors
-QV 707	caption	2	By individual authors
-QV 709	caption	1	Addresses. Essays. Lectures (General)
+QV 705	caption	1	Collected works by several authors
+QV 707	caption	1	Collected works by individual authors
+QV 709	caption	1	Addresses. Essays. Lectures
 QV 711	caption	1	History
 QV 711	table_g		Table G
 QV 711.1	caption	2	General coverage
@@ -402,7 +395,7 @@ QV 737	table_g		Table G
 QV 737	note1		Classify works on hospital pharmacy service in WX 179; on public health aspects in WA 730.
 QV 737.1	caption	2	General coverage
 QV 737.1	table_g		Not Table G
-QV 738-772	range		Drug Standardization. Pharmacognosy. Medicinal Plants
+QV 738-772	range		Drug Standardization. Pharmacognosy. Toxic Plants. Medicinal Plants
 QV 738	caption	1	Pharmacopoeias
 QV 738	table_g		Table G
 QV 738	usage		Monographs and Serials
@@ -418,16 +411,36 @@ QV 740.1	usage		Monographs and Serials
 QV 743	caption	1	[This number not used]
 QV 744	caption	1	Pharmaceutical chemistry
 QV 744	note1		Classify works on techniques of drug analysis and laboratory manuals in QV 25.
-QV 745	caption	2	Drug design. Drug discovery
+QV 745	caption	2	Drug development. Drug discovery
 QV 746	caption	1	Drug incompatibility
 QV 748	caption	1	Prescription writing. Dosage. Dosage calculations
 QV 752	caption	1	Pharmacognosy
 QV 754	caption	1	Collection and preservation of drugs
 QV 754	note1		Cf. QV 820 Preservatives.
 QV 760	caption	1	Materia medica
-QV 766	caption	1	Medicinal plants (General)
+QV 762	caption	1	Toxic plants
+QV 766	caption	1	Medicinal plants (General or not elsewhere classified)
 QV 766	usage		Monographs and Serials
-QV 766	note1		Classify medicinal plants with geographic application in QV 770.
+QV 766	note1		Classify medicinal plants with geographic distribution in QV 770. Classify works on non-medicinal aspects of plants in the appropriate QK number.
+QV 766.5	caption	2	Specific medicinal plants, A-Z
+QV 766.5	note1		Classify specific medicinal plants with geographic distribution in QV 770.
+QV 766.5.A6	caption	3	Aloe
+QV 766.5.A7	caption	3	Apiaceae
+QV 766.5.A8	caption	3	Asteraceae
+QV 766.5.B7	caption	3	Brassicaceae
+QV 766.5.C2	caption	3	Cannabaceae
+QV 766.5.F2	caption	3	Fabaceae
+QV 766.5.G6	caption	3	Ginkgo biloba
+QV 766.5.L2	caption	3	Lamiales
+QV 766.5.L4	caption	3	Liliaceae
+QV 766.5.P2	caption	3	Panax
+QV 766.5.P6	caption	3	Polygonaceae
+QV 766.5.R2	caption	3	Ranunculaceae
+QV 766.5.R3	caption	3	Papaveraceae
+QV 766.5.R6	caption	3	Rosales
+QV 766.5.R8	caption	3	Rubiaceae
+QV 766.5.T5	caption	3	Ericales
+QV 766.5.Z5	caption	3	Zingiberaceae
 QV 767	caption	1	[This number not used]
 QV 767	note1		Classify medicinal herbs in QV 766-770.
 QV 770	caption	1	Medicinal plants with geographic distribution
@@ -455,7 +468,7 @@ QV 786.5.S6	caption	3	Solutions
 QV 786.5.S8	caption	3	Suppositories
 QV 786.5.T3	caption	3	Tablets
 QV 787	caption	2	[This number not used]
-QV 787	note1		Classify tablets in QV 786.5.T3.
+QV 787	note1		Classify tablets in QV 786.5.T3 .
 QV 790	caption	1	[This number not used]
 QV 790	note1		Classify pharmaceutical supplies in QV 26; QV 772.
 QV 800	caption	1	Pharmaceutic aids

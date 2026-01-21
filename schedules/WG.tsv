@@ -1,6 +1,6 @@
 number	element	level	content
 WG	schedule		Cardiovascular System
-WG	schedule.note1		Classify general works on the cardiovascular system and its diseases in children in WS 290.
+WG	schedule.note1		Classify general works on the cardiovascular system and its diseases in children in WS 290-295.
 WG	schedule.note2		Classify cardiovascular nursing and nursing of patients with specific cardiovascular diseases in WY 152.5.
 WG	schedule.note3		Classify works on blood supply of specific parts of other body systems with the system or part.
 WG 1-113	range		Reference Works. General Works
@@ -8,11 +8,10 @@ WG 1	caption	1	Organizations. Societies (General or not elsewhere classified)
 WG 1	cutter		(Cutter from name of organization or society)
 WG 1	table_g		Table G
 WG 1	usage		Monographs and Serials
-WG 1	note1		Includes membership lists issued serially or separately. Classify directories in WG 22.; Classify annual reports, journals, etc. in W1. For academies and institutes, see WG 23-24.
-WG 5-7	subheading	1	Collected works (General)
-WG 5	caption	2	By several authors
-WG 7	caption	2	By individual authors
-WG 9	caption	1	Addresses. Essays. Lectures (General)
+WG 1	note1		Includes membership lists and administrative reports issued serially or separately. Classify directories in WG 22. Classify other serials issued by societies in W1. For academies and institutes, see WG 23-24.
+WG 5	caption	1	Collected works by several authors
+WG 7	caption	1	Collected works by individual authors
+WG 9	caption	1	Addresses. Essays. Lectures
 WG 11	caption	1	History
 WG 11	table_g		Table G
 WG 11.1	caption	2	General coverage
@@ -44,33 +43,31 @@ WG 19.1	usage		Monographs and Serials
 WG 20	caption	1	Research (General)
 WG 20	note1		Classify here works about research in general. Classify works about research on a particular subject by subject.
 WG 21	caption	1	Cardiology as a profession. Ethics. Peer review
-WG 22	caption	1	Directories
+WG 21	note1		Classify works on the specialty alone here. Classify works on both the specialty and diseases in WG 100.
+WG 21.5	caption	1	Allied health personnel. Allied health occupations
+WG 22	caption	2	Directories
 WG 22	table_g		Table G
-WG 22	usage		Monographs and Serials
 WG 22.1	caption	2	General coverage
 WG 22.1	table_g		Not Table G
 WG 22.1	usage		Monographs and Serials
-WG 23-24	subheading	1	Institutes, academies. Laboratories of experimental research
-WG 23	caption	2	Collective
-WG 24	caption	2	Individual
+WG 23	caption	1	Collective laboratories, academies, institutes, etc.
+WG 24	caption	1	Individual laboratories, academies, institutes, etc.
 WG 24	cutter		(Cutter from name of institution)
 WG 25	caption	1	Laboratory manuals. Technique
 WG 25	note1		Cf. WG 140 for clinical examination and diagnosis.
 WG 26	caption	1	Equipment and supplies
 WG 26	note1		Classify works on artificial pacemakers here. Cf. WG 166.5.C2 for artificial cardiac pacing. Classify catalogs in W 26. Classify works on artificial and mechanical hearts in WG 169.5.
-WG 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+WG 26.5	caption	1	Informatics. Electronic data processing. Computers (General)
 WG 26.5	note1		Classify works on use for special subjects by subject.
-WG 27-28	subheading	1	Hospitals, clinics, dispensaries, etc.
-WG 27	caption	2	Collective
+WG 27	caption	1	Collective hospitals, clinics, dispensaries, etc.
 WG 27	table_g		Table G
-WG 27.1	caption	3	General coverage
+WG 27.1	caption	2	General coverage
 WG 27.1	table_g		Not Table G
-WG 28	caption	2	Individual
+WG 28	caption	1	Individual hospitals, clinics, dispensaries, etc.
 WG 28	cutter		(Cutter from name of hospital)
 WG 28	table_g		Table G
-WG 28.5-28.6	subheading	1	Museums, exhibitions, etc.
-WG 28.5	caption	2	Collective
-WG 28.6	caption	2	Individual
+WG 28.5	caption	1	Collective museums, exhibitions, etc.
+WG 28.6	caption	1	Individual museums, exhibitions, etc.
 WG 28.6	cutter		(Cutter from name of museum, etc.)
 WG 28.6	table_g		Table G
 WG 32	caption	1	Laws
@@ -100,9 +97,10 @@ WG 108	note1		Classify works on hypertension and hypotension in WG 340; on measu
 WG 110	caption	1	[This number not used]
 WG 110	note1		Classify works about research in WG 20.
 WG 113	caption	1	Popular works
-WG 113	note1		Classify here works on heart and vascular diseases in general or on coronary disease and congestive heart failure in particular. Classify works on other specific disorders with the disorder.
-WG 120-170	range		Cardiovascular Diseases, Diagnosis, and Therapeutics
+WG 113	note1		Classify here works on heart and vascular diseases in general or on coronary disease and heart failure in particular. Classify works on other specific disorders with the disorder.
+WG 120-180	range		Cardiovascular Diseases, Diagnosis, and Therapeutics
 WG 120	caption	1	Cardiovascular diseases (General or not elsewhere classified)
+WG 120	note1		Classify works on both the specialty and diseases in WG 100.
 WG 140	caption	1	Electrocardiography. Vectorcardiography. Monitoring (General)
 WG 141	caption	1	Examination. Diagnosis. Diagnostic methods (General and heart specifically)
 WG 141.5	caption	2	Specific diagnostic methods, A-Z
@@ -114,6 +112,7 @@ WG 141.5.C2	caption	3	Cardiac catheterization
 WG 141.5.E2	caption	3	Echocardiography
 WG 141.5.E2	note1		Classify works on fetal echocardiography in WQ 209.
 WG 141.5.F9	caption	3	Heart function tests (General or not else classified)
+WG 141.5.H3	caption	3	Hemodynamic monitoring
 WG 141.5.K5	caption	3	Kinetocardiography
 WG 141.5.K9	caption	3	Kymography
 WG 141.5.M2	caption	3	Magnetic resonance imaging
@@ -140,7 +139,8 @@ WG 169	note1		Classify works on surgery of coronary vessels in general, heart va
 WG 169.5	caption	3	Artificial heart. Heart-lung machine
 WG 170	caption	2	Vascular surgical procedures
 WG 170	note1		Classify works on surgery of arteries and veins in general here. Cf. WG 410 Aorta and numbers for other specific vessels.
-WG 200-460	range		Heart. Heart Diseases
+WG 180	caption	1	Cardiac rehabilitation
+WG 200-470	range		Heart. Heart Diseases
 WG 200	caption	1	General works
 WG 200	note1		Classify popular works in WG 113; works on examination in WG 140-141.5; on general therapeutics in WG 166-166.5; on surgery in WG 169-169.5.
 WG 201	caption	1	Anatomy. Histology. Embryology
@@ -188,10 +188,12 @@ WG 410	note1		Cf. WC 168 for aortic involvement in syphilis.
 WG 420	caption	1	Pulmonary embolism and related disorders. Pulmonary heart disease
 WG 460	caption	1	Special cardiac problems in anesthesia, dentistry, general surgery. Cardiac anesthesia
 WG 460	note1		Classify here works on choice of anesthetic for patients with cardiac disease. Cf. WO 235 for general works on choice of anesthetic. Classify works on problems in pregnancy in WQ 244; in labor specifically in WQ 330.
-WG 500-700	range		Blood Vessels (General)
-WG 500-505	range		Blood Vessels. Vascular Diseases
+WG 470	caption	1	Cardiotoxicity. Cardio-Oncology
+WG 500-505	range		Blood Vessels (General). Vascular Diseases
 WG 500-505	range.note1		Classify works on blood supply of specific parts of other body systems with that system or part. Classify works on coronary vessels in WG 299; on the aorta specifically in WG 410; on circulation in WG 103-104; on vascular resistance in WG 106; on vascular surgery in WG 170.
 WG 500	caption	1	General works
+WG 502	caption	1	Angiogenesis
+WG 504	caption	1	Vascular health
 WG 505	caption	1	Vascular diseases (General or not elsewhere classified)
 WG 510-595	range		Arteries
 WG 510	caption	1	Arteries (General or not elsewhere classified)

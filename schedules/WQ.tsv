@@ -1,16 +1,15 @@
 number	element	level	content
-WQ	schedule		Obstetrics
+WQ	schedule		Obstetrics. Pregnancy
 WQ	schedule.note1		Classify works on obstetrical nursing in WY 157.
-WQ 1-150	range		Reference Works. General Works
+WQ 1-155	range		Reference Works. General Works
 WQ 1	caption	1	Organizations. Societies (General or not elsewhere classified)
 WQ 1	cutter		(Cutter from name of organization or society)
 WQ 1	table_g		Table G
 WQ 1	usage		Monographs and Serials
-WQ 1	note1		Includes membership lists issued serially or separately. Classify directories in WQ 22. Classify annual reports, journals, etc., in W1. For academies and institutes, see WQ 23-24.
-WQ 5-7	subheading	1	Collected works (General)
-WQ 5	caption	2	By several authors
-WQ 7	caption	2	By individual authors
-WQ 9	caption	1	Addresses. Essays. Lectures (General)
+WQ 1	note1		Includes membership lists and administrative reports issued serially or separately. Classify directories in WQ 22. Classify other serials issued by societies in W1. For academies and institutes, see WQ 23-24.
+WQ 5	caption	1	Collected works by several authors
+WQ 7	caption	1	Collected works by individual authors
+WQ 9	caption	1	Addresses. Essays. Lectures
 WQ 11	caption	1	History
 WQ 11	table_g		Table G
 WQ 11.1	caption	2	General coverage
@@ -22,7 +21,7 @@ WQ 15	usage		Monographs and Serials
 WQ 16	caption	1	Tables. Statistics. Surveys
 WQ 16	table_g		Table G
 WQ 16	usage		Monographs and Serials
-WQ 16	note1		Classify here maternal mortality statistics without causes of death. Classify statistics including causes of death in WA 900. Classify Reproductive health surveys in WQ 90.
+WQ 16	note1		Classify here maternal mortality statistics without causes of death. Classify statistics including causes of death in WA 900. Classify reproductive health surveys in WP 50
 WQ 16.1	caption	2	General coverage
 WQ 16.1	table_g		Not Table G
 WQ 16.1	usage		Monographs and Serials
@@ -42,37 +41,35 @@ WQ 19.1	table_g		Not Table G
 WQ 19.1	usage		Monographs and Serials
 WQ 20	caption	1	Research (General)
 WQ 20	note1		Classify here works about research in general. Classify works about research on a particular subject by subject.
-WQ 21	caption	1	Obstetrics as a profession. Ethics. Peer review
+WQ 21	caption	1	Obstetrics as a profession. Perinatology as a profession. Ethics. Peer review
+WQ 21	note1		Classify works on the specialty alone here. Classify works on both obstetrics and pregnancy in WQ 100.
 WQ 22	caption	1	Directories
 WQ 22	table_g		Table G
 WQ 22	usage		Monographs and Serials
 WQ 22.1	caption	2	General coverage
 WQ 22.1	table_g		Not Table G
 WQ 22.1	usage		Monographs and Serials
-WQ 23-24	subheading	1	Clinics, dispensaries, academies, etc.
-WQ 23	caption	2	Collective
+WQ 23	caption	1	Collective laboratories, academies, institutes, etc.
 WQ 23	table_g		Table G
-WQ 23.1	caption	3	General coverage
+WQ 23.1	caption	2	General coverage
 WQ 23.1	table_g		Not Table G
-WQ 24	caption	2	Individual
-WQ 24	cutter		(Cutter from name of clinic)
+WQ 24	caption	1	Individual laboratories, academies, institutes, etc.
+WQ 24	cutter		(Cutter from name of institution)
 WQ 24	table_g		Table G
 WQ 25	caption	1	Laboratory manuals. Technique
 WQ 26	caption	1	Equipment and supplies
 WQ 26	note1		Classify catalogs in W 26.
-WQ 26.5	caption	1	Informatics. Automatic data processing. Computers (General)
+WQ 26.5	caption	1	Informatics. Electronic data processing. Computers (General)
 WQ 26.5	note1		Classify works on use for special subjects by subject.
-WQ 27-28	subheading	1	Maternity hospitals
-WQ 27	caption	2	Collective
+WQ 27	caption	1	Collective maternity hospitals, clinics and dispensaries
 WQ 27	table_g		Table G
-WQ 27.1	caption	3	General coverage
+WQ 27.1	caption	2	General coverage
 WQ 27.1	table_g		Not Table G
-WQ 28	caption	2	Individual
+WQ 28	caption	1	Individual maternity hospitals, clinics and dispensaries
 WQ 28	cutter		(Cutter from name of hospital)
 WQ 28	table_g		Table G
-WQ 28.5-28.6	subheading	1	Museums, exhibitions, etc.
-WQ 28.5	caption	2	Collective
-WQ 28.6	caption	2	Individual
+WQ 28.5	caption	1	Collective museums, exhibitions, etc.
+WQ 28.6	caption	1	Individual museums, exhibitions, etc.
 WQ 28.6	cutter		(Cutter from name of museum, etc.)
 WQ 28.6	table_g		Table G
 WQ 32	caption	1	Laws
@@ -87,70 +84,75 @@ WQ 33	usage		Monographs and Serials
 WQ 33.1	caption	3	General coverage
 WQ 33.1	table_g		Not Table G
 WQ 33.1	usage		Monographs and Serials
-WQ 34	caption	2	Malpractice
+WQ 34	caption	2	Malpractice. Liability
 WQ 34	table_g		Table G
 WQ 34.1	caption	3	General coverage
 WQ 34.1	table_g		Not Table G
 WQ 39	caption	1	Handbooks. Resource guides
 WQ 39	usage		Monographs and Serials
 WQ 39	note1		Classify handbooks for midwifery at WQ 165.
-WQ 90	caption	1	Reproductive health surveys
-WQ 90	table_g		Table G
-WQ 90	note1		Classify here narrative reproductive surveys. Classify statistics in WQ 16.
-WQ 90.1	caption	2	General coverage
-WQ 90.1	table_g		Not Table G
-WQ 100	caption	1	General works
+WQ 90	caption	1	[This number not used]
+WQ 90	note1		Classify reproductive health surveys in WP 50.
+WQ 90.1	caption	2	[This number not used]
+WQ 100	caption	1	General works on obstetrics and pregnancy
+WQ 100	note1		Classify works on both obstetrics and pregnancy here. Classify works on obstetrics alone in WQ 21. Classify general works on pregnancy alone in WQ 200.
 WQ 105	caption	1	Maternal health
 WQ 150	caption	1	Popular works on pregnancy and childbirth
-WQ 152-175	range		Childbirth. Prenatal Care
 WQ 152	caption	1	Natural childbirth
-WQ 155	caption	1	Home childbirth
+WQ 155	caption	1	Birth setting
+WQ 160-180	range		Midwifery. Prenatal Care
 WQ 160	caption	1	Midwifery
 WQ 165	caption	2	Manuals for midwives. Handbooks
-WQ 175	caption	1	Prenatal care
-WQ 200-212	range		Reproduction. Pregnancy
-WQ 200	caption	1	General works
+WQ 175	caption	1	Prenatal care. Prenatal education for the health professional
+WQ 175	note1		Classify works written for patients or the general public in WQ 150.
+WQ 180	caption	1	Perinatal care
+WQ 200-212	range		Pregnancy
+WQ 200	caption	1	Pregnancy (General)
 WQ 200	table_g		Table G
 WQ 200.1	caption	2	General coverage
 WQ 200.1	table_g		Not Table G
+WQ 201	caption	1	Pregnancy in adolescence (General)
 WQ 202	caption	1	Pregnancy determination
 WQ 202	note1		Cf. QY 335 Pregnancy tests.
 WQ 203	caption	1	Preimplantation diagnosis
-WQ 205	caption	1	Fertilization. Development of ovum. General physiology of reproduction
+WQ 205	caption	1	Fertilization
 WQ 206	caption	1	Sex determination analysis
 WQ 206	note1		Classify works on genetic sex determination in QS 638.
-WQ 208	caption	1	Reproductive techniques
-WQ 208	note1		(e.g., Artificial insemination. Embryo transfer. Fertilization in vitro)
-WQ 209	caption	1	Prenatal diagnosis. Fetal monitoring
-WQ 210	caption	1	Fetus. Extraembryonic membranes. Umbilical cord. Perinatology (General)
+WQ 208	caption	1	Assisted reproductive techniques (General or not elsewhere classified)
+WQ 208.2	caption	2	Artificial insemination
+WQ 208.4	caption	2	Fertilization in vitro
+WQ 208.6	caption	2	Surrogacy
+WQ 209	caption	1	Prenatal diagnosis
+WQ 209.5	caption	1	Fetal monitoring
+WQ 210	caption	1	Fetus (General)
 WQ 210	note1		Classify works on fetal experimentation in general in W 20.5.
 WQ 210.5	caption	2	Fetal anatomy, physiology, and biochemistry
 WQ 211	caption	2	Fetal diseases (General or not elsewhere classified)
 WQ 212	caption	1	Placenta
-WQ 212	note1		Cf. WK 920 Placental hormones.
 WQ 215-270	range		Pregnancy Complications
-WQ 215	caption	1	Toxemias
-WQ 215	note1		(e.g., Eclampsia)
+WQ 215	caption	1	Eclampsia. Pre-eclampsia
 WQ 220	caption	1	Ectopic pregnancy
 WQ 225	caption	1	Spontaneous abortion. Fetal death. Perinatal death
-WQ 225	note1		Cf. WQ 440 Induced abortion; W 867 Criminal abortion. Classify works on perinatal mortality in WA 900.
+WQ 225	note1		Cf. WQ 445 Induced abortion; W 867 Illegal abortion. Classify works on perinatal mortality in WA 900.
 WQ 235	caption	1	Multiple pregnancy
 WQ 240	caption	1	Pregnancy complications (General or not elsewhere classified)
 WQ 240	note1		Classify works on pre-enclampsia in WQ 215.
 WQ 244	caption	2	Cardiovascular complications
 WQ 248	caption	2	Diabetes
 WQ 252	caption	2	Hematologic complications
+WQ 254	caption	2	High-risk pregnancy
 WQ 256	caption	2	Infectious diseases
+WQ 258	caption	2	Obesity
 WQ 260	caption	2	Urologic complications
 WQ 270	caption	1	Maternal death
-WQ 300-330	range		Labor
+WQ 300-330	range		Childbirth. Obstetric Labor
 WQ 300	caption	1	General works
+WQ 300	note1		Classify works on natural childbirth in WQ 152; works on birth setting in WQ 155.
 WQ 305	caption	1	Physiology. Clinical course
 WQ 307	caption	1	Presentation
 WQ 310	caption	1	Dystocia
-WQ 320	caption	1	Disproportions of the pelvis
+WQ 320	caption	1	Cephalopelvic disproportion
 WQ 330	caption	1	Complications of labor
-WQ 330	note1		(e.g., Postpartum hemorrhage)
 WQ 400-450	range		Obstetric Surgical Procedures
 WQ 400	caption	1	General works
 WQ 400	note1		Classify works on obstetrical anesthesia in WO 450.
@@ -158,12 +160,13 @@ WQ 410	caption	1	[This number not used]
 WQ 410	note1		Classify preparatory manipulation in obstetrical surgery in WQ 415.
 WQ 415	caption	1	Delivery (including preparatory manipulation)
 WQ 425	caption	2	Use of forceps
-WQ 430	caption	2	Cesarean section. Symphysiotomy and similar techniques
+WQ 430	caption	2	Cesarean section. Symphysiotomy
 WQ 435	caption	1	[This number not used]
-WQ 435	note1		Classify embryotomy in WQ 440.
-WQ 440	caption	1	Induction of labor. Therapeutic abortion. Techniques of induced abortion
-WQ 440	note1		Cf. WQ 225 Spontaneous abortion and W 867 Criminal abortion. Classify works on sociological and religious aspects of induced abortion in HQ 767-767.52. Classify works on public health aspects of abortion in WA 550.
+WQ 440	caption	1	Induction of labor
+WQ 445	caption	1	Induced abortion
+WQ 445	note1		Cf. WQ 225 Spontaneous abortion, WQ 32 legal abortion, and W 867 Illegal abortion. Classify works on sociological and religious aspects of induced abortion in HQ 767-767.52. Classify works on public health aspects of abortion in WA 550.
 WQ 450	caption	1	Resuscitation of the newborn
-WQ 500-505	range		Postpartum Period
-WQ 500	caption	1	General works. Postnatal care
-WQ 505	caption	1	Puerperal infection
+WQ 500-507	range		Postpartum Period. Postnatal Care. Puerperal Disorders
+WQ 500	caption	1	Postpartum period. Postnatal care
+WQ 505	caption	1	Puerperal disorders
+WQ 507	caption	2	Postpartum depression
