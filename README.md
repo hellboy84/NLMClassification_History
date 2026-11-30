@@ -12,7 +12,7 @@ Medicine. The authoritative NLM Classification is at
 | tag | edition | published | state |
 |---|---|---|---|
 | `2016-base` | 2016 edition | 2016-05-03 | in the repository |
-| `2026-winter` | 2026 Winter Edition | 2026-01-21 | planned |
+| `2026-winter` | 2026 Winter Edition | 2026-01-21 | in the repository (pages retrieved 2026-11-30) |
 
 The editions in between are listed in `editions.tsv`. They will be added only
 from complete snapshots of all schedules.
@@ -40,12 +40,12 @@ tab-separated, with the columns `number`, `element` and `en`. `number` and
 | element | what |
 |---|---|
 | `schedule`, `schedule.note1` … | schedule name and its notes |
-| `range`, `range.note1` … | range header (number: the range, as in the outline) and its notes |
+| `range`, `range.note1` … | range header and its notes (number: the range; see below) |
 | `subheading`, `subheading.note1` … | heading without a number (number: the range of the numbers under it) |
 | `caption` | caption of a class number |
 | `cutter` | "(Cutter from …)" instruction |
 | `table_g` | `Table G` or `Not Table G` |
-| `usage` | `Monographs and Serials` |
+| `usage` | `Monographs and Serials` or `Serials and serial analytics only` |
 | `note1` … | note paragraphs |
 
 The files open in any spreadsheet program and in R, Python or DuckDB as they
@@ -60,6 +60,12 @@ are; no field contains a tab, a line break or a double quote.
   PDF text was used (`sources/2016/corrections.tsv`).
 - Later editions: the schedule pages of the NLM Classification website.
 
+The current site does not show the numbers of range headers. In 2016 they come
+from the schedule outline; later, a header keeps the previous edition's range
+when its text is the same and its class numbers lie inside that range, and
+otherwise gets the span of the class numbers under it
+(`sources/<tag>/ranges.tsv`).
+
 Modifications made to NLM's data:
 
 - "(Table G)", "(Not Table G)" and "(Cutter from …)" at the end of a caption are
@@ -69,6 +75,9 @@ Modifications made to NLM's data:
 - Line breaks inside a caption or note are replaced by a space; bullets at the
   start of a note and repeated spaces are removed.
 - Unused numbers are written without brackets in the `number` column.
+- The current site's "W 1" … "W 9" are written W1 … W9, as in the PDF schedules.
+- A note paragraph that the 2016 workbooks had split at a line break of the PDF
+  is joined again (12 places).
 
 Courtesy of the U.S. National Library of Medicine.
 

@@ -46,14 +46,14 @@ follow the order of the schedule as NLM presents it. Do not sort.
 |---|---|---|
 | `schedule` | schedule name | the schedule letters (`QS`) |
 | `schedule.note1` … | notes at the head of the schedule | the schedule letters |
-| `range` | range header | its range (`QS 1-132`), from the schedule outline |
+| `range` | range header | its range (`QS 1-132`); see "Range header keys" |
 | `range.note1` … | notes under a range header | its range |
 | `subheading` | heading without a number | range of the numbers directly under it (`QS 5-7`) |
 | `subheading.note1` … | notes under such a heading | the same |
 | `caption` | caption of a class number | the class number |
 | `cutter` | "(Cutter from …)" at the end of the caption | the class number |
 | `table_g` | `Table G` or `Not Table G` | the class number |
-| `usage` | `Monographs and Serials` | the class number |
+| `usage` | `Monographs and Serials` or `Serials and serial analytics only` | the class number |
 | `note1` … | note paragraphs of a class number | the class number |
 
 Rules:
@@ -69,13 +69,31 @@ Rules:
   hundreds of rows.
 - `cutter` and `table_g` are split off the caption because the current site
   shows them on lines of their own under the caption.
-- Class numbers are written as NLM writes them: `W1` … `W9` without a space,
-  everything else with one (`W 3.5`, `W 4A`, `QS 1`). An unused number is
-  written without brackets (`QS 32`), with the caption `[This number not used]`.
+- Class numbers are written as in NLM's PDF schedules and in the notes:
+  `W1` … `W9` without a space, everything else with one (`W 3.5`, `W 4A`,
+  `QS 1`). The current site's number cells show `W 1` … `W 9`; the parser
+  writes them `W1` … `W9`. An unused number is written without brackets
+  (`QS 32`), with the caption `[This number not used]`.
 - One row per note paragraph, so that a change in one paragraph shows in one
   row.
 - Lines with no number of their own under a class number (the table of
   closing dates under WZ 270) are further notes of that number.
+
+### Range header keys
+
+NLM published range numbers only in the outline of the older schedules. The
+current site shows none (the Outline page lists the schedules only), so a
+range header's key is decided as follows:
+
+- 2016: the range of the schedule outline (`QS 1-132`).
+- Later editions (`scripts/parse_nlm.py`): a header whose text is the same as
+  a range header of the previous edition (ignoring case, spacing and
+  punctuation) keeps that key, if the class numbers directly under it lie
+  inside that range. Otherwise the key is derived from the integer parts of
+  the first and last class numbers directly under it (`WA 670-674`).
+- Each decision is listed in `sources/<tag>/ranges.tsv`. A changed key shows
+  in a diff as one range row removed and one added, with the same or a new
+  text.
 
 ## The 2016 base
 
@@ -110,6 +128,26 @@ present as numbers in use.
 
 Counts: 35 schedules, 7,535 rows, 4,212 class numbers (107 unused), 332 range
 headers, 135 subheadings.
+
+## The 2026 Winter Edition
+
+- Source: the 35 schedule pages of <https://classification.nlm.nih.gov/>,
+  retrieved by the owner on 2026-11-30 with `scripts/fetch_nlm.py`; every
+  page names the 2026 Winter Edition. `sources/2026-winter/manifest.tsv`
+  lists the pages with their SHA-256.
+- Parsed by `scripts/parse_nlm.py`.
+- Counts: 8,395 rows, 4,876 class numbers (328 unused), 323 range headers, no
+  headings without a number (the site has none; the 2016 subheadings are now
+  part of the captions under them, e.g. "Collected works by several authors").
+- Checked against NLM's cumulative lists as saved with the pages: all 4,212
+  numbers of 2016 are still there; the 664 numbers new since 2016 are all on
+  the list of numbers added from 2017 on, except QS 523.1 (dated 2016 in that
+  list, see above), WX 30, WX 30.1 and WX 31 (listed as "WX 30-31") and W 600
+  (a 19th-century-only number now shown in W). Every number canceled from 2017
+  on is shown as unused; WC 900 is shown as unused but is not on the canceled
+  list.
+- Range header keys: 163 kept from 2016, 160 derived (34 of them for a header
+  whose text is unchanged but whose numbers now go beyond the 2016 range).
 
 If the workbooks or the PDF are rebuilt or re-read, both checks must again
 report no difference before the result is committed.
@@ -167,8 +205,8 @@ Add the trailer `Added: <date>` and record the edition in `editions.tsv` with
 ## Fetching from NLM
 
 - NLMC offers no bulk download. The schedule pages are
-  `https://classification.nlm.nih.gov/schedules/<code>`; range numbers come
-  from the Outline page.
+  `https://classification.nlm.nih.gov/schedules/<code>`. The site shows no
+  range numbers (see "Range header keys").
 - Be polite: at most one request every 5 seconds, a descriptive User-Agent
   with a contact address the owner provides, and reuse the saved copy in
   `raw/` instead of fetching the same page twice on the same day.
@@ -183,6 +221,8 @@ Add the trailer `Added: <date>` and record the edition in `editions.tsv` with
 - The contact in the User-Agent comes only from the environment variable
   `NLMC_CONTACT`, set by the owner when running the script. Never write an
   e-mail address into the repository.
+- `scripts/parse_nlm.py` turns the saved pages into `schedules/`; its
+  docstring lists the assumptions it makes about the pages.
 
 ## Checks
 

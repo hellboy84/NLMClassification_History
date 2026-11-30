@@ -1,0 +1,324 @@
+schedule	number	range header	derived	how
+QS	QS 1-133	Anatomy	QS 1-133	same header as QS 1-132 in the previous edition, but numbers outside it; derived from the numbers under it
+QS	QS 504-539	Histology	QS 504-539	same header as QS 504-532 in the previous edition, but numbers outside it; derived from the numbers under it
+QS	QS 604-681	Embryology	QS 604-681	same header in the previous edition
+QT	QT 1-33.1	Reference Works. General Works	QT 1-33	same header in the previous edition
+QT	QT 34-39	Physics. Mathematics. Engineering	QT 34-39	same header as QT 34-37 in the previous edition, but numbers outside it; derived from the numbers under it
+QT	QT 104-172	Human Physiology	QT 104-172	same header in the previous edition
+QT	QT 180-256	Hygiene. Leisure Activities	QT 180-256	derived from the numbers under it
+QT	QT 260-275	Sports. Sports Medicine	QT 260-275	derived from the numbers under it
+QU	QU 1-54	Reference Works. General Works	QU 1-54	same header in the previous edition
+QU	QU 55-70	Proteins. Amino Acids. Peptides	QU 55-70	same header in the previous edition
+QU	QU 75-99	Carbohydrates. Lipids	QU 75-99	same header in the previous edition
+QU	QU 100-133	Biochemistry of the Human Body	QU 100-133	same header in the previous edition
+QU	QU 135-144	Enzymes	QU 135-144	same header in the previous edition
+QU	QU 145-146	Nutrition	QU 145-146	derived from the numbers under it
+QU	QU 160-240	Vitamins. Vitamin Deficiencies	QU 160-240	derived from the numbers under it
+QU	QU 242-252	Nutrition Disorders	QU 242-252	derived from the numbers under it
+QU	QU 260-265	Metabolic Diseases	QU 260-265	derived from the numbers under it
+QU	QU 270-274	Water-Electrolyte Imbalance. Acid-Base Imbalance	QU 270-274	derived from the numbers under it
+QU	QU 300-385	Cells	QU 300-385	same header as QU 300-375 in the previous edition, but numbers outside it; derived from the numbers under it
+QU	QU 450-570	Genetics	QU 450-570	same header as QU 450-560 in the previous edition, but numbers outside it; derived from the numbers under it
+QV	QV 1-58	Reference Works. General Works	QV 1-58	same header in the previous edition
+QV	QV 60-75	Dermatologic Agents. Gastrointestinal Agents	QV 60-75	same header in the previous edition
+QV	QV 76-115	Central Nervous System Agents. Local Anesthetics	QV 76-115	same header as QV 76-113 in the previous edition, but numbers outside it; derived from the numbers under it
+QV	QV 120-140	Autonomic Agents. Nonmetallic Elements. Neuromuscular Agents	QV 120-140	same header in the previous edition
+QV	QV 150-157	Cardiovascular Agents. Anti-Allergic Agents	QV 150-157	derived from the numbers under it
+QV	QV 160-164	Natriuretic Agents. Genitourinary Agents	QV 160-164	derived from the numbers under it
+QV	QV 170-177	Reproductive Control Agents	QV 170-177	same header in the previous edition
+QV	QV 180-205	Hematologic Agents. Lipid Regulating Agents. Hypoglycemic Agents	QV 180-205	derived from the numbers under it
+QV	QV 220-241	Local Anti-Infective Agents. Coloring Agents. Complex Mixtures	QV 220-241	same header in the previous edition
+QV	QV 243-269	Anti-Inflammatory Agents. Anti-Infective Agents. Antineoplastic Agents	QV 243-269	same header in the previous edition
+QV	QV 270-285	Water. Electrolytes	QV 270-285	same header in the previous edition
+QV	QV 290-298	Heavy Metals	QV 290-298	same header in the previous edition
+QV	QV 310-325	Noble Gases. Oxygen. Antioxidants	QV 310-325	same header in the previous edition
+QV	QV 350-370	Anti-Bacterial Agents. Tissue Extracts	QV 350-370	same header in the previous edition
+QV	QV 380	Radiation-Sensitizing Agents. Radiation-Protective Agents	QV 380	derived from the numbers under it
+QV	QV 600-607	General Toxicology	QV 600-607	same header in the previous edition
+QV	QV 610-667	Poisons	QV 610-667	same header as QV 610-666 in the previous edition, but numbers outside it; derived from the numbers under it
+QV	QV 701-737	General Pharmacy and Pharmaceutics	QV 701-737	same header in the previous edition
+QV	QV 738-772	Drug Standardization. Pharmacognosy. Toxic Plants. Medicinal Plants	QV 738-772	derived from the numbers under it
+QV	QV 773-835	Pharmaceutical Technology. Packaging. Labeling	QV 773-835	same header in the previous edition
+QW	QW 1-48	Microbiology Reference Works. General Works	QW 1-48	derived from the numbers under it
+QW	QW 50-52	Bacteria. Archaea	QW 50-52	derived from the numbers under it
+QW	QW 55-120	Microbiology in Specific Environments	QW 55-120	derived from the numbers under it
+QW	QW 125-155	Specific Bacteria	QW 125-155	derived from the numbers under it
+QW	QW 160-170	Viruses	QW 160-170	same header in the previous edition
+QW	QW 180-190	Fungi	QW 180-190	derived from the numbers under it
+QW	QW 200-260	Unicellular Eukaryota	QW 200-260	derived from the numbers under it
+QW	QW 300	Biological Warfare	QW 300	same header in the previous edition
+QW	QW 501-539	Immunology Reference Works. General Works	QW 501-539	derived from the numbers under it
+QW	QW 540-569	Immunity	QW 540-569	derived from the numbers under it
+QW	QW 570-630	Antigens. Immunoglobulins. Toxins and Antitoxins	QW 570-630	derived from the numbers under it
+QW	QW 640-740	Specific Immune System Phenomena. Immune System Diseases	QW 640-740	derived from the numbers under it
+QW	QW 800-955	Immunotherapy and Hypersensitivity	QW 800-955	same header as QW 800-949 in the previous edition, but numbers outside it; derived from the numbers under it
+QX	QX 1-195	Reference Works. General Works	QX 1-195	same header as QX 1-45 in the previous edition, but numbers outside it; derived from the numbers under it
+QX	QX 199	Invertebrates (General)	QX 199	derived from the numbers under it
+QX	QX 200-451	Helminths. Leeches	QX 200-451	derived from the numbers under it
+QX	QX 460-483	Arthropods. Arthropod Vectors	QX 460-483	derived from the numbers under it
+QX	QX 500-570	Insecta. Insect Vectors	QX 500-570	derived from the numbers under it
+QX	QX 600-650	Arthropod Control	QX 600-650	derived from the numbers under it
+QX	QX 675	Mollusca	QX 675	derived from the numbers under it
+QX	QX 700	Chordata (General)	QX 700	derived from the numbers under it
+QX	QX 710	Birds	QX 710	derived from the numbers under it
+QX	QX 720-735	Mammals	QX 720-735	derived from the numbers under it
+QY	QY 1-39	Reference Works. General Works	QY 1-39	same header in the previous edition
+QY	QY 50-60	Laboratory Animals	QY 50-60	same header in the previous edition
+QY	QY 70-110	Laboratory Services. Laboratory Techniques	QY 70-110	derived from the numbers under it
+QY	QY 118-350	Specimen Analysis. Diagnostic Tests	QY 118-350	same header in the previous edition
+QY	QY 400-490	Hematologic Tests. Blood Chemical Analysis	QY 400-490	same header in the previous edition
+QZ	QZ 1-39	Reference Works. General Works	QZ 1-39	same header in the previous edition
+QZ	QZ 40-109	Pathogenesis. Etiology	QZ 40-109	same header as QZ 40-105 in the previous edition, but numbers outside it; derived from the numbers under it
+QZ	QZ 140-190	Pathologic Processes	QZ 140-190	same header as QZ 140-180 in the previous edition, but numbers outside it; derived from the numbers under it
+QZ	QZ 192-196	Connective Tissue Diseases. Collagen Diseases	QZ 192-196	derived from the numbers under it
+QZ	QZ 200-380	Neoplasms	QZ 200-275	same header in the previous edition
+QZ	QZ 310-380	Specific Types of Neoplasms	QZ 310-380	same header in the previous edition
+W	W 1-28	Reference Works. General Works	W 1-28	same header in the previous edition
+W	W 32-64	Law. Ethics. Professional-Patient Relations	W 32-64	same header in the previous edition
+W	W 67-81	Access to Health Information and Health Care. Medical Economics	W 67-81	derived from the numbers under it
+W	W 82-83.1	Biomedical Technology	W 82-83	same header in the previous edition
+W	W 84-86	Health Services. Patients and Patient Advocacy	W 84-86	same header as W 84-85.5 in the previous edition, but numbers outside it; derived from the numbers under it
+W	W 87-96	Professional Practice	W 87-96	same header in the previous edition
+W	W 100-275	Medical, Dental, and Pharmaceutical Service Plans	W 100-275	same header in the previous edition
+W	W 322-600	Social Welfare through Medicine	W 322-600	same header as W 322-323 in the previous edition, but numbers outside it; derived from the numbers under it
+W	W 601-750	Forensic Sciences Reference Works. General Works	W 601-750	derived from the numbers under it
+W	W 775-867	Forensic Examination	W 775-867	derived from the numbers under it
+W	W 900-925	Disability Evaluation. Compensation	W 900-925	same header in the previous edition
+WA	WA 1-106	Reference Works. General Works	WA 1-106	same header in the previous edition
+WA	WA 108-245	Preventive Medicine	WA 108-245	same header in the previous edition
+WA	WA 250-295	Accident and Injury Prevention. Disasters	WA 250-295	same header in the previous edition
+WA	WA 300-395	Health Issues of Specific Groups of People	WA 300-395	derived from the numbers under it
+WA	WA 400-495	Occupational Medicine, Health, and Hygiene	WA 400-495	same header in the previous edition
+WA	WA 525-590	Health Administration and Organization	WA 525-590	same header in the previous edition
+WA	WA 670-674	General Environmental Pollution and Sanitation	WA 670-674	derived from the numbers under it
+WA	WA 675-690	Water	WA 675-690	same header in the previous edition
+WA	WA 695-722	Food. Food Safety	WA 695-722	same header in the previous edition
+WA	WA 730-744	Drugs. Personal Care Products	WA 730-744	derived from the numbers under it
+WA	WA 750-776	Air. Noise	WA 750-776	same header in the previous edition
+WA	WA 778-790	Waste	WA 778-790	same header in the previous edition
+WA	WA 795-830	Housing. Buildings. Public Facilities	WA 795-830	same header in the previous edition
+WA	WA 840-847	Mortuary Practice	WA 840-847	same header in the previous edition
+WA	WA 900-950	Statistics. Surveys. Epidemiologic Methods	WA 900-950	derived from the numbers under it
+WB	WB 1-117	Reference Works. General Works	WB 1-117	same header in the previous edition
+WB	WB 120-130	Home Health Care. Works about Medicine for the Layperson	WB 120-130	same header in the previous edition
+WB	WB 141-142	General Diagnosis	WB 141-142	same header in the previous edition
+WB	WB 143-182	Signs and Symptoms	WB 143-182	same header in the previous edition
+WB	WB 200-289	Physical Diagnosis	WB 200-289	same header as WB 200-288 in the previous edition, but numbers outside it; derived from the numbers under it
+WB	WB 290-293	Medical History. Clinical Reports	WB 290-293	same header in the previous edition
+WB	WB 300-395	General Therapeutics	WB 300-395	same header in the previous edition
+WB	WB 400-449	Dietetics. Nutrition Therapy	WB 400-449	derived from the numbers under it
+WB	WB 460-760	Other Specific Therapeutics	WB 460-760	derived from the numbers under it
+WB	WB 880-962	Complementary and Alternative Therapies	WB 880-962	same header in the previous edition
+WC	WC 1-100	Reference Works. General Works	WC 1-100	same header in the previous edition
+WC	WC 140-185	Sexually Transmitted Diseases	WC 140-185	same header in the previous edition
+WC	WC 195	General Infection	WC 195	same header in the previous edition
+WC	WC 200-255	Bacterial Infections	WC 200-255	same header in the previous edition
+WC	WC 260-290	Enteric Infections	WC 260-290	same header in the previous edition
+WC	WC 302-425	Other Bacterial Infections. Zoonotic Bacterial Infections	WC 302-425	same header in the previous edition
+WC	WC 450-475	Mycoses	WC 450-475	same header in the previous edition
+WC	WC 500	General Virus Diseases	WC 500	same header in the previous edition
+WC	WC 501-502	General RNA Virus Infections	WC 501-502	same header in the previous edition
+WC	WC 503-503.7	Acquired Immunodeficiency Syndrome. HIV Infections	WC 503	same header in the previous edition
+WC	WC 505-520	Viral Respiratory Tract Infections. Respirovirus Infections	WC 505-520	same header in the previous edition
+WC	WC 522-532	Infectious Mononucleosis. Arbovirus Infections	WC 522-532	same header in the previous edition
+WC	WC 534-556	Viral Hemorrhagic Fevers. Other Virus Diseases	WC 534-556	same header in the previous edition
+WC	WC 570-593	Infectious Viral Skin Diseases	WC 570-593	same header as WC 570-590 in the previous edition, but numbers outside it; derived from the numbers under it
+WC	WC 600-660	Rickettsiaceae Infections. Chlamydiaceae Infections	WC 600-660	same header in the previous edition
+WC	WC 680-950	Tropical and Parasitic Diseases	WC 680-950	same header in the previous edition
+WD	WD 680	Wilderness Medicine	WD 680	derived from the numbers under it
+WD	WD 700-745	Aerospace Medicine	WD 700-745	derived from the numbers under it
+WD	WD 750-760	Space Flight	WD 750-760	derived from the numbers under it
+WD	WD 800-860	Naval Medicine	WD 800-860	same header as WD 800 in the previous edition, but numbers outside it; derived from the numbers under it
+WD	WD 900-939	Military Medicine	WD 900-939	derived from the numbers under it
+WE	WE 1-141	Reference Works. General Works	WE 1-141	same header in the previous edition
+WE	WE 168-190	Orthopedic Procedures	WE 168-190	same header in the previous edition
+WE	WE 200-259	Bones	WE 200-259	same header in the previous edition
+WE	WE 300-400	Joint and Connective Tissues	WE 300-400	same header in the previous edition
+WE	WE 500-600	Muscles and Tendons	WE 500-600	same header in the previous edition
+WE	WE 700-708	Head and Neck	WE 700-708	same header in the previous edition
+WE	WE 710-760	Torso	WE 710-760	same header in the previous edition
+WE	WE 800	General Extremities	WE 800	same header in the previous edition
+WE	WE 805-835	Upper Extremity	WE 805-835	same header in the previous edition
+WE	WE 850-886	Lower Extremity	WE 850-886	same header in the previous edition
+WE	WE 890	Podiatry	WE 890	same header in the previous edition
+WF	WF 1-110	Reference Works. General Works	WF 1-100	same header in the previous edition
+WF	WF 101-110	Anatomy and Physiology of the Respiratory System (General)	WF 101-110	derived from the numbers under it
+WF	WF 140	Respiratory System Diseases	WF 140	derived from the numbers under it
+WF	WF 141-150	Diagnosis. Therapeutics	WF 141-148	same header in the previous edition
+WF	WF 150	Respiratory Hypersensitivity	WF 150	derived from the numbers under it
+WF	WF 200-415	Tuberculosis	WF 200-415	same header in the previous edition
+WF	WF 450	Respiratory System Neoplasms	WF 450	derived from the numbers under it
+WF	WF 490-555	Pharynx. Trachea. Bronchi	WF 490-555	same header as WF 490-553 in the previous edition, but numbers outside it; derived from the numbers under it
+WF	WF 600-668	Lungs	WF 600-668	same header in the previous edition
+WF	WF 700-900	Pleura. Diaphragm. Mediastinum	WF 700-900	same header in the previous edition
+WF	WF 970-985	Thoracic Cavity. Thoracic Diseases. Thoracic Surgical Procedures	WF 970-985	derived from the numbers under it
+WG	WG 1-113	Reference Works. General Works	WG 1-113	same header in the previous edition
+WG	WG 120-180	Cardiovascular Diseases, Diagnosis, and Therapeutics	WG 120-180	same header as WG 120-170 in the previous edition, but numbers outside it; derived from the numbers under it
+WG	WG 200-470	Heart. Heart Diseases	WG 200-470	same header as WG 200-460 in the previous edition, but numbers outside it; derived from the numbers under it
+WG	WG 500-505	Blood Vessels (General). Vascular Diseases	WG 500-505	derived from the numbers under it
+WG	WG 510-595	Arteries	WG 510-595	same header in the previous edition
+WG	WG 600-700	Veins. Capillaries	WG 600-700	same header in the previous edition
+WH	WH 1-100	Reference Works. General Works	WH 1-100	same header in the previous edition
+WH	WH 120-470	Hematologic Diseases. Hematopoietic System	WH 120-470	derived from the numbers under it
+WH	WH 490-540	Hematologic Neoplasms (General). Lymphoma	WH 490-540	derived from the numbers under it
+WH	WH 600-720	Lymphatic System. Mononuclear Phagocyte System	WH 600-720	derived from the numbers under it
+WI	WI 1-100	Digestive System Reference Works. General Works	WI 1-100	derived from the numbers under it
+WI	WI 101-113	Anatomy. Physiology	WI 101-113	derived from the numbers under it
+WI	WI 140-150	Diseases. Diagnosis. Signs and Symptoms	WI 140-150	same header in the previous edition
+WI	WI 190-260	Gastrointestinal Tract	WI 190-260	derived from the numbers under it
+WI	WI 300-387	Stomach	WI 300-387	same header in the previous edition
+WI	WI 400-480	Intestines (General)	WI 400-480	same header in the previous edition
+WI	WI 500-512	Small Intestine	WI 500-512	same header in the previous edition
+WI	WI 518-560	Large Intestine	WI 518-560	same header as WI 520-560 in the previous edition, but numbers outside it; derived from the numbers under it
+WI	WI 575	Peritoneum	WI 575	same header in the previous edition
+WI	WI 600-650	Anus. Rectum	WI 600-650	same header in the previous edition
+WI	WI 700-770	Liver. Biliary Tract	WI 700-770	same header in the previous edition
+WI	WI 800-830	Pancreas	WI 800-830	same header in the previous edition
+WI	WI 900-970	Abdominal Cavity	WI 900-970	derived from the numbers under it
+WI	WI 980	Digestive System Surgical Procedures	WI 980	derived from the numbers under it
+WJ	WJ 1-190	Reference Works. General Works	WJ 1-102	same header in the previous edition
+WJ	WJ 140-160	Urogenital Diseases	WJ 140-160	derived from the numbers under it
+WJ	WJ 166-190	Therapeutics. Surgery	WJ 166-190	derived from the numbers under it
+WJ	WJ 300-379	Kidney	WJ 300-379	same header as WJ 300-378 in the previous edition, but numbers outside it; derived from the numbers under it
+WJ	WJ 400-875	Ureter. Urinary Bladder. Urethra	WJ 400-875	derived from the numbers under it
+WK	WK 1-148	Reference Works. General Works	WK 1-148	same header in the previous edition
+WK	WK 150-190	Hormones. Hormone Therapy	WK 150-190	same header in the previous edition
+WK	WK 200-300	Thyroid Gland. Parathyroid Glands	WK 200-300	same header in the previous edition
+WK	WK 350-400	Pineal Gland	WK 350-400	derived from the numbers under it
+WK	WK 500-590	Pituitary Gland	WK 500-590	same header in the previous edition
+WK	WK 700-790	Adrenal Glands	WK 700-790	same header in the previous edition
+WK	WK 800-885	Islets of Langerhans. Pancreatic Hormones. Diabetes Mellitus	WK 800-885	derived from the numbers under it
+WK	WK 900-945	Gonadal Hormones	WK 900-945	derived from the numbers under it
+WL	WL 1-102	Reference Works. General Works	WL 1-102	same header in the previous edition
+WL	WL 102.5-102.9	Neurons	WL 102	same header in the previous edition
+WL	WL 103-115	Psychophysiology. Neuroscience Specialties	WL 103-115	same header as WL 103-108 in the previous edition, but numbers outside it; derived from the numbers under it
+WL	WL 140-160	Diseases. Examination and Diagnosis (General)	WL 140-160	same header in the previous edition
+WL	WL 200-337	Central Nervous System	WL 200-337	same header in the previous edition
+WL	WL 340-346	Neurologic Manifestations	WL 340-346	same header in the previous edition
+WL	WL 348-362	Brain Diseases	WL 348-362	same header in the previous edition
+WL	WL 368-370	Brain Surgery	WL 368-370	same header in the previous edition
+WL	WL 385-390	Epilepsy. Movement Disorders	WL 385-390	same header in the previous edition
+WL	WL 400-405	Spinal Cord	WL 400-405	same header in the previous edition
+WL	WL 500-544	Peripheral Nerves	WL 500-544	same header in the previous edition
+WL	WL 600-610	Autonomic Nervous System	WL 600-610	same header in the previous edition
+WL	WL 700-710	Sense Organs	WL 700-710	same header in the previous edition
+WM	WM 1-110	Reference Works. General Works	WM 1-110	same header in the previous edition
+WM	WM 140-220	Mental Disorders. Behavioral Symptoms	WM 140-220	derived from the numbers under it
+WM	WM 270-295	Substance-Related Disorders and Behaviors	WM 270-295	derived from the numbers under it
+WM	WM 300-308	Intellectual Disability	WM 300-308	same header in the previous edition
+WM	WM 400-460.7	Therapies	WM 400-460	same header in the previous edition
+WM	WM 475-611	Other Disorders	WM 475-605	same header in the previous edition
+WM	WM 607-615	Sexual Dysfunctions	WM 607-615	derived from the numbers under it
+WM	WM 617-620	Gender Identity. Sexual Behavior	WM 617-620	derived from the numbers under it
+WN	WN 1-160	Reference Works. General Works	WN 1-160	derived from the numbers under it
+WN	WN 180-240	Diagnostic Imaging	WN 180-240	derived from the numbers under it
+WN	WN 250-420	Radiotherapy	WN 250-420	same header as WN 250-250.6 in the previous edition, but numbers outside it; derived from the numbers under it
+WN	WN 440-450	Nuclear Medicine	WN 440-450	same header in the previous edition
+WN	WN 600-665	Radiologic Health	WN 600-665	derived from the numbers under it
+WO	WO 1-102	Reference Works. General Works	WO 1-102	same header in the previous edition
+WO	WO 113-149	Antisepsis. Surgical Diagnostic Techniques. Surgical Shock	WO 113-149	derived from the numbers under it
+WO	WO 162-176	Surgical Equipment	WO 162-176	derived from the numbers under it
+WO	WO 178-198	Perioperative Care. Ambulatory and Minor Surgical Procedures	WO 178-198	derived from the numbers under it
+WO	WO 200-233	Anesthesia and Analgesia Reference Works. General Works	WO 200-233	derived from the numbers under it
+WO	WO 234-250	Preanesthetic Treatment. Equipment. Adverse Effects	WO 234-250	derived from the numbers under it
+WO	WO 275-340	Specific Types of Anesthesia	WO 275-340	derived from the numbers under it
+WO	WO 350-375	Induced Hypothermia	WO 350-375	derived from the numbers under it
+WO	WO 440-460	Anesthesia in Medical Specialties	WO 440-460	derived from the numbers under it
+WO	WO 500-517	Operative Surgical Procedures. Techniques	WO 500-517	same header in the previous edition
+WO	WO 595-640	Cosmetic Techniques. Reconstructive Surgical Procedures	WO 595-640	derived from the numbers under it
+WO	WO 660-690	Transplantation. Transplants	WO 660-690	derived from the numbers under it
+WO	WO 700-840	Wounds and Injuries	WO 700-840	derived from the numbers under it
+WO	WO 925-950	Special Age Groups	WO 925-950	same header in the previous edition
+WP	WP 1-390	Reference Works. General Works	WP 1-100	same header in the previous edition
+WP	WP 101-390	Anatomy. Genital Diseases. Injuries	WP 101-390	derived from the numbers under it
+WP	WP 400	Uterus General Works	WP 400	derived from the numbers under it
+WP	WP 440-468	Uterine Diseases	WP 440-468	same header in the previous edition
+WP	WP 470-480	Cervix Uteri. Cervix Diseases	WP 470-480	same header in the previous edition
+WP	WP 505-560	Physiology	WP 505-560	same header in the previous edition
+WP	WP 565-575	Fertility. Infertility	WP 565-575	same header as WP 565-570 in the previous edition, but numbers outside it; derived from the numbers under it
+WP	WP 580-615	Physiological Sexual Dysfunction	WP 580-615	derived from the numbers under it
+WP	WP 620-645	Reproductive Techniques	WP 620-645	derived from the numbers under it
+WP	WP 650-660	Therapy of Genital Diseases	WP 650-660	derived from the numbers under it
+WP	WP 800-825	Breast (General)	WP 800-825	same header in the previous edition
+WP	WP 840-870	Breast Diseases. Neoplasms	WP 840-870	same header in the previous edition
+WP	WP 900-930	Therapy. Surgery	WP 900-930	same header as WP 900-910 in the previous edition, but numbers outside it; derived from the numbers under it
+WP	WP 940-965	Prostate. Penis. Testis	WP 940-965	derived from the numbers under it
+WQ	WQ 1-155	Reference Works. General Works	WQ 1-155	same header as WQ 1-150 in the previous edition, but numbers outside it; derived from the numbers under it
+WQ	WQ 160-180	Midwifery. Prenatal Care	WQ 160-180	derived from the numbers under it
+WQ	WQ 200-212	Pregnancy	WQ 200-212	derived from the numbers under it
+WQ	WQ 215-270	Pregnancy Complications	WQ 215-270	same header in the previous edition
+WQ	WQ 300-330	Childbirth. Obstetric Labor	WQ 300-330	derived from the numbers under it
+WQ	WQ 400-450	Obstetric Surgical Procedures	WQ 400-450	same header in the previous edition
+WQ	WQ 500-507	Postpartum Period. Postnatal Care. Puerperal Disorders	WQ 500-507	derived from the numbers under it
+WR	WR 1-110	Reference Works. General Works	WR 1-110	same header as WR 1-105 in the previous edition, but numbers outside it; derived from the numbers under it
+WR	WR 140-340	Skin Diseases	WR 140-340	same header in the previous edition
+WR	WR 345-380	Parasitic Skin Diseases	WR 345-380	same header as WR 345-375 in the previous edition, but numbers outside it; derived from the numbers under it
+WR	WR 390-430	Sweat Glands. Sebaceous Glands	WR 390-430	derived from the numbers under it
+WR	WR 450-475	Hair. Scalp. Nails	WR 450-475	derived from the numbers under it
+WR	WR 500-598	Skin Neoplasms. Skin Ulcers	WR 500-598	derived from the numbers under it
+WR	WR 600	Occupational Dermatitis	WR 600	derived from the numbers under it
+WR	WR 650-670	Therapy	WR 650-670	same header in the previous edition
+WS	WS 1-100	Reference Works. General Works	WS 1-100	same header in the previous edition
+WS	WS 103-105	Growth and Development	WS 103-105	same header in the previous edition
+WS	WS 106-110	Exceptional Child	WS 106-110	derived from the numbers under it
+WS	WS 113-132	Child Care. Nutrition	WS 113-132	derived from the numbers under it
+WS	WS 135-141	Immunization. Physical Examination	WS 135-141	derived from the numbers under it
+WS	WS 200-220	General Diseases of Children and Adolescents	WS 200-220	derived from the numbers under it
+WS	WS 260-342	By System	WS 260-342	same header in the previous edition
+WS	WS 350	Child Psychiatry. Child Mental Disorders	WS 350	derived from the numbers under it
+WS	WS 360-370	Pediatric Therapeutics	WS 360-370	derived from the numbers under it
+WS	WS 405-460	Topics Related to Specific Age Groups	WS 405-460	derived from the numbers under it
+WS	WS 462-470	Adolescent Psychology. Adolescent Psychiatry. Adolescent Mental Disorders	WS 462-470	derived from the numbers under it
+WT	WT 1-100	Reference Works. General Works	WT 1-100	derived from the numbers under it
+WT	WT 101-141	Aged. Aging	WT 101-141	derived from the numbers under it
+WT	WT 145-161	Geriatric Psychology, Psychiatry and Mental Disorders	WT 145-161	derived from the numbers under it
+WT	WT 166	Geriatric Therapeutics	WT 166	derived from the numbers under it
+WT	WT 500	Chronic Disease	WT 500	same header in the previous edition
+WU	WU 1-100	Reference Works. General Works	WU 1-100	same header as WU 1-49 in the previous edition, but numbers outside it; derived from the numbers under it
+WU	WU 101-120	Stomatognathic System	WU 101-120	derived from the numbers under it
+WU	WU 140-170	Stomatognathic Diseases. Injuries. Technology. Therapeutics	WU 140-170	derived from the numbers under it
+WU	WU 180-195	Dental Materials	WU 180-195	derived from the numbers under it
+WU	WU 210-240	Dentition	WU 210-240	derived from the numbers under it
+WU	WU 241-272	Periodontal Diseases. Tooth Diseases	WU 241-272	derived from the numbers under it
+WU	WU 280-290	Neoplasms. Oral Manifestations	WU 280-290	derived from the numbers under it
+WU	WU 300-360	Operative Dentistry	WU 300-360	same header in the previous edition
+WU	WU 400-440	Orthodontics	WU 400-440	same header in the previous edition
+WU	WU 450-495	Other Dental Specialties and Special Patient Groups	WU 450-495	derived from the numbers under it
+WU	WU 500-530	Prosthodontics	WU 500-530	same header in the previous edition
+WU	WU 600-640	Oral Surgical Procedures	WU 600-640	derived from the numbers under it
+WV	WV 1-101	Reference Works. General Works	WV 1-101	same header in the previous edition
+WV	WV 140-190	Diseases. Therapeutics	WV 140-190	same header in the previous edition
+WV	WV 200-290	Ear	WV 200-290	same header in the previous edition
+WV	WV 300-401	Nose	WV 300-401	derived from the numbers under it
+WV	WV 410-430	Pharynx. Palate	WV 410-430	derived from the numbers under it
+WV	WV 440	Cleft Abnormalities	WV 440	derived from the numbers under it
+WV	WV 480-540	Larynx. Voice. Speech	WV 480-540	derived from the numbers under it
+WW	WW 1-100	Reference Works. General Works	WW 1-100	same header in the previous edition
+WW	WW 101-113	Eye Anatomy. Physiology	WW 101-113	derived from the numbers under it
+WW	WW 140-160	Diseases. Color Perception	WW 140-160	same header in the previous edition
+WW	WW 166-170	Therapeutics. Eye Banks	WW 166-170	same header in the previous edition
+WW	WW 202-290	Eye Structures and their Diseases	WW 202-290	same header in the previous edition
+WW	WW 300-340	Ocular Refraction. Refractive Errors	WW 300-340	derived from the numbers under it
+WW	WW 350-358	Optometry	WW 350-358	same header as WW 704-722.1 in the previous edition, but numbers outside it; derived from the numbers under it
+WW	WW 400-460	Eye Movements. Oculomotor Muscles. Neuro-Ophthalmic Conditions	WW 400-460	derived from the numbers under it
+WW	WW 475-480	Manifestations of Disease	WW 475-480	derived from the numbers under it
+WW	WW 505-525	Occupational Ophthalmology. Eye Injuries	WW 505-525	same header in the previous edition
+WW	WW 600-722	Age Groups	WW 600-722	same header as WW 600-620 in the previous edition, but numbers outside it; derived from the numbers under it
+WX	WX 1-100	Reference Works. General Works	WX 1-100	same header in the previous edition
+WX	WX 140-147	Facility Design and Construction. Equipment	WX 140-147	same header in the previous edition
+WX	WX 150-190	Hospital Administration and Health Facility Administration	WX 150-190	same header in the previous edition
+WX	WX 200-225	Clinical Departments and Units	WX 200-225	same header in the previous edition
+WY	WY 1-49	Reference Works	WY 1-49	same header in the previous edition
+WY	WY 77-88	Economics. Ethics. Philosophy. Psychological Aspects	WY 77-88	same header in the previous edition
+WY	WY 90-100.7	Referral. Nursing Care, Assessment and Audit	WY 90-100	same header in the previous edition
+WY	WY 101-145	Nursing Specialties	WY 101-145	same header in the previous edition
+WY	WY 150-172	Nursing in Special Fields of Medicine	WY 150-172	same header as WY 150-170 in the previous edition, but numbers outside it; derived from the numbers under it
+WY	WY 191-300	Other Services	WY 191-300	same header as WY 191-200 in the previous edition, but numbers outside it; derived from the numbers under it
+WZ	WZ 1-40	Reference Works. General Works	WZ 1-40	same header in the previous edition
+WZ	WZ 51-80	History by Period, Locality, etc.	WZ 51-80	same header in the previous edition
+WZ	WZ 100-150	Biography	WZ 100-150	same header in the previous edition
+WZ	WZ 220-225	Manuscripts	WZ 220-225	same header in the previous edition
+WZ	WZ 230-260	Early Printed Books	WZ 230-260	same header in the previous edition
+WZ	WZ 270	Americana	WZ 270	same header in the previous edition
+WZ	WZ 290-294	Modern Versions and Commentaries of Early Works	WZ 290-294	same header in the previous edition
+WZ	WZ 305-400	Miscellany Relating to Medicine	WZ 305-400	same header as WZ 305-350 in the previous edition, but numbers outside it; derived from the numbers under it
