@@ -1,0 +1,32 @@
+schedule	where	text	what
+QS	QS 26	omic models even if used for educational / purposes. Classify digital anatomic mode	note split at a line break of the PDF; joined
+QS	QS 26	sify works on use of anatomic models for / special subjects by subject.	note split at a line break of the PDF; joined
+QZ	row 4	QZ 1-39	value in column A of the outline row; ignored
+QZ	row 96	Neoplasms	second row marked with the schedule letters; read as a range header
+W	W2	cs, including administrative reports and / statistics on several hospitals under go	note split at a line break of the PDF; joined
+W	W2	Cf. WX 2 Hospital administrative reports / and statistics.	note split at a line break of the PDF; joined
+WA	WA 292	First aid in illness and injury / (e.g., Bandaging. Minor injuries)	line break inside the caption; replaced by a space
+WA	WA 18.2	(Used for both monographs and serials)	usage line in the same paragraph as the first note; split
+WB	WB 1	Organizations. Societies (General or not elsewhere classified) (Cutter from name of / organization or society)( Table G )	line break inside the caption; replaced by a space
+WB	WB 141-142 / WB 141-293		range headers put in the order of the outline
+WB	WB 1	fy directories in WB 22. Classify annual / reports, journals, etc. in W1. For acade	note split at a line break of the PDF; joined
+WB	WB 18	peutics or other topics specific to this / schedule. Classify materials on general 	note split at a line break of the PDF; joined
+WB	WB 18.2	ons and answers, programmed instruction, / computer-assisted instruction, etc., reg	note split at a line break of the PDF; joined
+WB	WB 18.2	sify textbooks, regardless of format, by / subject.	note split at a line break of the PDF; joined
+WB	WB 23-24	assify works on clinical laboratories in / general in QY 23-24. Classify works on s	note split at a line break of the PDF; joined
+WB	WB 23-24	ories in the appropriate schedule, e.g., / hospital laboratories in WX 207.	note split at a line break of the PDF; joined
+WB	WB 26	 26. Classify works on self help devices / in WB 320.	note split at a line break of the PDF; joined
+WB	WB 26.5	mputers used in medicine in W 26.5 or by / subject.	note split at a line break of the PDF; joined
+WC	WC 195 / WC 195-425		range headers put in the order of the outline
+WC	WC 500 / WC 500-590		range headers put in the order of the outline
+WC	WC 1	(Used for both monographs and serials)	usage line in the same paragraph as the first note; split
+WC	WC 18.2	(Used for both monographs and serials)	usage line in the same paragraph as the first note; split
+WG	row 40	WG 22．1	full-width character in the number; read as WG 22.1
+WG	WG 120-170	header: Cardiovascular Diseases, Diagnosis and Therapeutics / outline: Cardiovascular Diseases, Diagnosis, and Therapeutics	range header and outline differ in punctuation or spacing
+WI	outline	WI 200-250 Stomatognathic System. Esophagus WI 300-387 Stomach	two ranges on one line of the outline; split
+WL	WL 200-337 / WL 200-405		range headers put in the order of the outline
+WP	row 4	(range header marker)	value in column A of the outline row; ignored
+WP	WP 400 / WP 400-480		range headers put in the order of the outline
+WU	row 35	WU19.1	no space in the number; read as WU 19.1
+WV	row 33	WV19.1	no space in the number; read as WV 19.1
+WZ	WZ 270	63 lines	subheadings with no number read as further notes of this number

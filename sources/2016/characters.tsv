@@ -1,0 +1,261 @@
+schedule	where	before	after	what
+QS	QS note	·Classify works on anatomy of a part of the body with the part.	Classify works on anatomy of a part of the body with the part.	leading bullet removed
+QS	QS note	·Classify works on surgical anatomy in WO 101.	Classify works on surgical anatomy in WO 101.	leading bullet removed
+QS	QS note	·Classify works on artistic anatomy of human or animal in NC 760-783.8.	Classify works on artistic anatomy of human or animal in NC 760-783.8.	leading bullet removed
+QS	QS note	·Classify works on anatomy of animals in QL or SF.	Classify works on anatomy of animals in QL or SF.	leading bullet removed
+QT	QT note	·Classify physiology of a part of the body with the part.	Classify physiology of a part of the body with the part.	leading bullet removed
+QT	QT note	·Classify animal physiology in QP, QL, or SF.	Classify animal physiology in QP, QL, or SF.	leading bullet removed
+QU	QU note	·Classify genetic causes of disease in QZ 50.	Classify genetic causes of disease in QZ 50.	leading bullet removed
+QU	QU note	·Classify microbial genetics in QW 51.	Classify microbial genetics in QW 51.	leading bullet removed
+QU	QU note	·Classify viral genetics in QW 160.	Classify viral genetics in QW 160.	leading bullet removed
+QU	QU note	·Classify plant genetics in QK.	Classify plant genetics in QK.	leading bullet removed
+QV	QV note	·Classify works on an individual drug according to its principal action.	Classify works on an individual drug according to its principal action.	leading bullet removed
+QV	QV note	·Note that occasionally agents are classed together because they are frequently treated together regardless of their different actions, e.g., sulfur and sulfur compounds.	Note that occasionally agents are classed together because they are frequently treated together regardless of their different actions, e.g., sulfur and sulfur compounds.	leading bullet removed
+QV	QV note	·Classify works on the use of an individual drug in the treatment of a particular disease with the disease.	Classify works on the use of an individual drug in the treatment of a particular disease with the disease.	leading bullet removed
+QV	QV note	·Classify works on the purely chemical or technological use of chemicals in the QD or the T schedules.	Classify works on the purely chemical or technological use of chemicals in the QD or the T schedules.	leading bullet removed
+QV	QV note	·Classify a drug derived from a plant with the drug.	Classify a drug derived from a plant with the drug.	leading bullet removed
+QV	QV note	·Classify works on vitamins in QU; on endocrine preparations in WJ, WK, or WP; and non-endocrine biologicals in QW.	Classify works on vitamins in QU; on endocrine preparations in WJ, WK, or WP; and non-endocrine biologicals in QW.	leading bullet removed
+QV	QV note	·Classify the abuse of a drug in the appropriate WM number.	Classify the abuse of a drug in the appropriate WM number.	leading bullet removed
+W	W2 caption	Serial documents (Table G）	Serial documents (Table G)	full-width or no-break characters to ASCII
+W	W 62 caption	Health professionals' interpersonal relations.  Attitude (General)	Health professionals' interpersonal relations. Attitude (General)	repeated spaces to one
+WA	WA note	·Classify works on public health nursing in WY 108.	Classify works on public health nursing in WY 108.	leading bullet removed
+WA	WA 465 note	Classify works on toxicology of chemicals with no industrial health emphasis and on specific chemicals in QV 600-662; or if pesticideｓ in WA 240.	Classify works on toxicology of chemicals with no industrial health emphasis and on specific chemicals in QV 600-662; or if pesticides in WA 240.	full-width or no-break characters to ASCII
+WC	WC note	·Classify tuberculosis in WF 200-415.	Classify tuberculosis in WF 200-415.	leading bullet removed
+WC	WC note	·Classify works on an infection which affects a single organ with the organ.	Classify works on an infection which affects a single organ with the organ.	leading bullet removed
+WD	WD note	·Classify works on history or societies in the general number for each table.	Classify works on history or societies in the general number for each table.	leading bullet removed
+WD	WD 720 note	(e.g., G force)                                        Classify works on airsickness in WD 630.	(e.g., G force) Classify works on airsickness in WD 630.	repeated spaces to one
+WE	WE note	·Classify general works on the musculoskeletal system and its diseases in children in WS 270.	Classify general works on the musculoskeletal system and its diseases in children in WS 270.	leading bullet removed
+WE	WE note	·Classify works on musculoskeletal disease nursing and nursing of patients with specific musculoskeletal diseases in WY 157.6.	Classify works on musculoskeletal disease nursing and nursing of patients with specific musculoskeletal diseases in WY 157.6.	leading bullet removed
+WE	WE 1 caption	Organizations. Societies （General or not elsewhere classified) （Cutter from name of organization or society) (Table G)	Organizations. Societies (General or not elsewhere classified) (Cutter from name of organization or society) (Table G)	full-width or no-break characters to ASCII
+WE	WE 1 note	（Used for both monographs and serials)	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WE	WE 5-7 subheading	Collected works （General)	Collected works (General)	full-width or no-break characters to ASCII
+WE	WE 9 caption	Addresses. Essays. Lectures （General)	Addresses. Essays. Lectures (General)	full-width or no-break characters to ASCII
+WE	WE 11 caption	History （Table G)	History (Table G)	full-width or no-break characters to ASCII
+WE	WE 11.1 caption	General coverage （Not Table G)	General coverage (Not Table G)	full-width or no-break characters to ASCII
+WE	WE 13 note	（Used for both monographs and serials)	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WE	WE 15 note	（Used for both monographs and serials)	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WE	WE 16 note	（Used for both monographs and serials)	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WE	WE 18.2 note	（Used for both monographs and serials)	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WE	WE 19 caption	Schools, departments and faculties of orthopedics　（Table G）	Schools, departments and faculties of orthopedics (Table G)	full-width or no-break characters to ASCII
+WE	WE 19 note	（Used for both monographs and serials)	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WE	WE 19.1 caption	General coverage （Not Table G)	General coverage (Not Table G)	full-width or no-break characters to ASCII
+WE	WE 19.1 note	（Used for both monographs and serials)	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WE	WE 20 caption	Research （General)	Research (General)	full-width or no-break characters to ASCII
+WE	WE 22 caption	Directories （Table G)	Directories (Table G)	full-width or no-break characters to ASCII
+WE	WE 22 note	（Used for both monographs and serials)	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WE	WE 22.1 caption	General coverage （Not Table G)	General coverage (Not Table G)	full-width or no-break characters to ASCII
+WE	WE 22.1 note	（Used for both monographs and serials)	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WE	WE 24 caption	Individual （Cutter from name of institution)	Individual (Cutter from name of institution)	full-width or no-break characters to ASCII
+WE	WE 26.5 caption	Informatics. Automatic data processing. Computers （General)	Informatics. Automatic data processing. Computers (General)	full-width or no-break characters to ASCII
+WE	WE 27 caption	Collective （Table G)	Collective (Table G)	full-width or no-break characters to ASCII
+WE	WE 27.1 caption	General coverage （Not Table G)	General coverage (Not Table G)	full-width or no-break characters to ASCII
+WE	WE 28 caption	Individual （Cutter from name of hospital) （Table G)	Individual (Cutter from name of hospital) (Table G)	full-width or no-break characters to ASCII
+WE	WE 32 caption	Laws （Table G)	Laws (Table G)	full-width or no-break characters to ASCII
+WE	WE 32 note	（Used for both monographs and serials)	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WE	WE 32.1 caption	General coverage （Not Table G)	General coverage (Not Table G)	full-width or no-break characters to ASCII
+WE	WE 32.1 note	（Used for both monographs and serials)	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WE	WE 33 caption	Discussion of law （Table G)	Discussion of law (Table G)	full-width or no-break characters to ASCII
+WE	WE 33 note	（Used for both monographs and serials)	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WE	WE 33.1 caption	General coverage （Not Table G)	General coverage (Not Table G)	full-width or no-break characters to ASCII
+WE	WE 33.1 note	（Used for both monographs and serials)	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WE	WE 39 note	（Used for both monographs and serials)	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WE	WE 101 caption	Anatomy. Histology. Embryology （General)	Anatomy. Histology. Embryology (General)	full-width or no-break characters to ASCII
+WE	WE 140 caption	Diseases （General)	Diseases (General)	full-width or no-break characters to ASCII
+WE	WE 168 caption	Orthopedic procedures （General or not elsewhere classified)	Orthopedic procedures (General or not elsewhere classified)	full-width or no-break characters to ASCII
+WE	WE 180 caption	Fractures （General or not elsewhere classified)	Fractures (General or not elsewhere classified)	full-width or no-break characters to ASCII
+WE	WE 200 caption	Bone and bones （General)	Bone and bones (General)	full-width or no-break characters to ASCII
+WE	WE 225 caption	Bone diseases （General or not elsewhere classified)	Bone diseases (General or not elsewhere classified)	full-width or no-break characters to ASCII
+WE	WE 500 caption	Muscles （General). Fascia	Muscles (General). Fascia	full-width or no-break characters to ASCII
+WE	WE 550 caption	Muscular diseases. Neuromuscular diseases  (General or not elsewhere classified)	Muscular diseases. Neuromuscular diseases (General or not elsewhere classified)	repeated spaces to one
+WE	WE 710 caption	Torso （General or not elsewhere classified)	Torso (General or not elsewhere classified)	full-width or no-break characters to ASCII
+WF	WF note	·Classify general works on the respiratory system and its diseases in children in WS 280.	Classify general works on the respiratory system and its diseases in children in WS 280.	full-width or no-break characters to ASCII; leading bullet removed
+WF	WF note	·Classify works on respiratory system disease nursing and nursing of patients with specific respiratory diseases in WY 163.	Classify works on respiratory system disease nursing and nursing of patients with specific respiratory diseases in WY 163.	leading bullet removed
+WF	WF 1-110 range	Reference Works.  General Works	Reference Works. General Works	repeated spaces to one
+WF	WF 1 caption	Organizations.  Societies (General or not elsewhere classified) (Cutter from name of organization or society) (Table G)	Organizations. Societies (General or not elsewhere classified) (Cutter from name of organization or society) (Table G)	repeated spaces to one
+WF	WF 1 note	Includes membership lists issued serially or separately.  Classify directories in WF 22. Classify annual reports, journals, etc.  in W1.  For academies and institutes, see WF 23-24.	Includes membership lists issued serially or separately. Classify directories in WF 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see WF 23-24.	repeated spaces to one
+WF	WF 5-7 subheading	Collected works (General）	Collected works (General)	full-width or no-break characters to ASCII
+WF	WF 9 caption	Addresses.  Essays.  Lectures (General）	Addresses. Essays. Lectures (General)	full-width or no-break characters to ASCII; repeated spaces to one
+WF	WF 11 caption	History (Table G）	History (Table G)	full-width or no-break characters to ASCII
+WF	WF 11.1 caption	General coverage (Not Table G）	General coverage (Not Table G)	full-width or no-break characters to ASCII
+WF	WF 13 caption	Dictionaries.  Encyclopedias	Dictionaries. Encyclopedias	repeated spaces to one
+WF	WF 13 note	(Used for both monographs and serials）	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WF	WF 15 caption	Classification.  Terminology	Classification. Terminology	repeated spaces to one
+WF	WF 15 note	(Used for both monographs and serials）	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WF	WF 16 caption	Tables.  Statistics. Surveys (Table G)	Tables. Statistics. Surveys (Table G)	repeated spaces to one
+WF	WF 16 note	(Used for both monographs and serials）	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WF	WF 16.1 note	(Used for both monographs and serials）	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WF	WF 17 caption	Atlases.  Pictorial works	Atlases. Pictorial works	repeated spaces to one
+WF	WF 18.2 note	(Used for both monographs and serials）	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WF	WF 18.2 note	Classify here educational materials, e. g. , outlines, questions and answers, programmed instruction, computer-assisted instruction, etc. , regardless of format.  Classify textbooks, regardless of format, by subject.	Classify here educational materials, e. g. , outlines, questions and answers, programmed instruction, computer-assisted instruction, etc. , regardless of format. Classify textbooks, regardless of format, by subject.	repeated spaces to one
+WF	WF 19 note	(Used for both monographs and serials）	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WF	WF 19 note	Include here works on the history of schools.  Classify courses of study, college catalogs, etc. , in W 19.5.	Include here works on the history of schools. Classify courses of study, college catalogs, etc. , in W 19.5.	repeated spaces to one
+WF	WF 19.1 caption	General coverage (Not Table G）	General coverage (Not Table G)	full-width or no-break characters to ASCII
+WF	WF 19.1 note	(Used for both monographs and serials）	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WF	WF 20 caption	Research (General）	Research (General)	full-width or no-break characters to ASCII
+WF	WF 20 note	Classify here works about research in general.  Classify works about research on a particular subject by subject.	Classify here works about research in general. Classify works about research on a particular subject by subject.	repeated spaces to one
+WF	WF 21 caption	Pneumology as a profession.  Ethics.  Peer review	Pneumology as a profession. Ethics. Peer review	repeated spaces to one
+WF	WF 22 caption	Directories (Table G）	Directories (Table G)	full-width or no-break characters to ASCII
+WF	WF 22 note	(Used for both monographs and serials）	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WF	WF 22.1 caption	General coverage (Not Table G）	General coverage (Not Table G)	full-width or no-break characters to ASCII
+WF	WF 22.1 note	(Used for both monographs and serials）	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WF	WF 23-24 subheading	Institutes, academies.  Laboratories of experimental research	Institutes, academies. Laboratories of experimental research	repeated spaces to one
+WF	WF 24 caption	Individual (Cutter from name of institution）	Individual (Cutter from name of institution)	full-width or no-break characters to ASCII
+WF	WF 25 caption	Laboratory manuals.  Technique	Laboratory manuals. Technique	repeated spaces to one
+WF	WF 26 note	Classify catalogs in W 26.	Classify catalogs in W 26.	full-width or no-break characters to ASCII
+WF	WF 26.5 caption	Informatics.  Automatic data processing.  Computers (General）	Informatics. Automatic data processing. Computers (General)	full-width or no-break characters to ASCII; repeated spaces to one
+WF	WF 27 caption	Collective (Table G）	Collective (Table G)	full-width or no-break characters to ASCII
+WF	WF 27.1 caption	General coverage (Not Table G）	General coverage (Not Table G)	full-width or no-break characters to ASCII
+WF	WF 28 caption	Individual (Cutter from name of hospital） (Table G）	Individual (Cutter from name of hospital) (Table G)	full-width or no-break characters to ASCII
+WF	WF 32 caption	Laws (Table G）	Laws (Table G)	full-width or no-break characters to ASCII
+WF	WF 32 note	(Used for both monographs and serials）	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WF	WF 32 note	Classify legislation on tuberculosis in WF 200.	Classify legislation on tuberculosis in WF 200.	full-width or no-break characters to ASCII
+WF	WF 32.1 caption	General coverage (Not Table G）	General coverage (Not Table G)	full-width or no-break characters to ASCII
+WF	WF 32.1 note	(Used for both monographs and serials）	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WF	WF 33 caption	Discussion of law (Table G）	Discussion of law (Table G)	full-width or no-break characters to ASCII
+WF	WF 33 note	(Used for both monographs and serials）	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WF	WF 33.1 caption	General coverage (Not Table G）	General coverage (Not Table G)	full-width or no-break characters to ASCII
+WF	WF 33.1 note	(Used for both monographs and serials）	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WF	WF 39 caption	Handbooks.  Resource guides	Handbooks. Resource guides	repeated spaces to one
+WF	WF 39 note	(Used for both monographs and serials）	(Used for both monographs and serials)	full-width or no-break characters to ASCII
+WF	WF 100 note	Classify works on specialty and on the specialty and diseases here.  Classify works on diseases alone in WF 140.	Classify works on specialty and on the specialty and diseases here. Classify works on diseases alone in WF 140.	full-width or no-break characters to ASCII; repeated spaces to one
+WF	WF 101-110 range	Anatomy, Physiology, Biochemistry, etc.  of the Respiratory System (General）	Anatomy, Physiology, Biochemistry, etc. of the Respiratory System (General)	full-width or no-break characters to ASCII; repeated spaces to one
+WF	WF 101 caption	Anatomy.  Histology.  Embryology.  Abnormalities	Anatomy. Histology. Embryology. Abnormalities	repeated spaces to one
+WF	WF 140 caption	Diseases of the respiratory system (General）	Diseases of the respiratory system (General)	full-width or no-break characters to ASCII
+WF	WF 141-150 range	Diagnosis.  Therapeutics	Diagnosis. Therapeutics	repeated spaces to one
+WF	WF 141 caption	Examination.  Diagnosis.  Diagnostic methods.  Monitoring	Examination. Diagnosis. Diagnostic methods. Monitoring	repeated spaces to one
+WF	WF 150 caption	Respiratory hypersensitivity (General）	Respiratory hypersensitivity (General)	full-width or no-break characters to ASCII
+WF	WF 150 note	Classify localized reactions with organs affected, e. g. , Hay fever in WV 335.	Classify localized reactions with organs affected, e. g. , Hay fever in WV 335.	full-width or no-break characters to ASCII
+WF	WF 200 caption	Tuberculosis (General）	Tuberculosis (General)	full-width or no-break characters to ASCII
+WF	WF 200 note	Classify works on tuberculosis of organs of other systems, with the organ or system.  Classify here also legislation on tuberculosis.	Classify works on tuberculosis of organs of other systems, with the organ or system. Classify here also legislation on tuberculosis.	repeated spaces to one
+WF	WF 205 caption	Epidemiology (Table G）	Epidemiology (Table G)	full-width or no-break characters to ASCII
+WF	WF 205.1 caption	General coverage (Not Table G）	General coverage (Not Table G)	full-width or no-break characters to ASCII
+WF	WF 220 caption	Diagnosis.  Prognosis	Diagnosis. Prognosis	repeated spaces to one
+WF	WF 250 note	(e. g. , BCG vaccine）	(e. g. , BCG vaccine)	full-width or no-break characters to ASCII
+WF	WF 290 caption	Lymph node tuberculosis.  Scrofula	Lymph node tuberculosis. Scrofula	repeated spaces to one
+WF	WF 300 note	Classify works on silicotuberculosis in WF 654.	Classify works on silicotuberculosis in WF 654.	full-width or no-break characters to ASCII
+WF	WF 315 caption	Diet.  Rest.  Exercise.  Home care	Diet. Rest. Exercise. Home care	repeated spaces to one
+WF	WF 330 caption	Hospitalization.  Climatotherapy.  Heliotherapy	Hospitalization. Climatotherapy. Heliotherapy	repeated spaces to one
+WF	WF 450 range	Neoplasms (General）	Neoplasms (General)	full-width or no-break characters to ASCII
+WF	WF 450 caption	Neoplasms (General）	Neoplasms (General)	full-width or no-break characters to ASCII
+WF	WF 490-553 range	Pharynx.  Trachea.  Bronchi	Pharynx. Trachea. Bronchi	repeated spaces to one
+WF	WF 490 caption	Pharynx.  Trachea	Pharynx. Trachea	repeated spaces to one
+WF	WF 490 note	Classify works for the otolaryngologist in WV 410.  Classify works on tracheoesophageal fistula in WI 250.	Classify works for the otolaryngologist in WV 410. Classify works on tracheoesophageal fistula in WI 250.	full-width or no-break characters to ASCII; repeated spaces to one
+WF	WF 546 caption	Bronchitis.  Tracheitis	Bronchitis. Tracheitis	repeated spaces to one
+WF	WF 600 note	Classify works on the pneumonias in WC 202-209； on pulmonary tuberculosis in WF 300-360.	Classify works on the pneumonias in WC 202-209; on pulmonary tuberculosis in WF 300-360.	full-width or no-break characters to ASCII
+WF	WF 668 note	(e. g. , Pneumonectomy）	(e. g. , Pneumonectomy)	full-width or no-break characters to ASCII
+WF	WF 700-900 range	Pleura.  Diaphragm.  Mediastinum	Pleura. Diaphragm. Mediastinum	repeated spaces to one
+WF	WF 700 caption	Pleura.  Pleural cavity	Pleura. Pleural cavity	repeated spaces to one
+WF	WF 744 caption	Pleurisy.  Pleuritis	Pleurisy. Pleuritis	repeated spaces to one
+WF	WF 746 caption	Pneumothorax.  Hemothorax	Pneumothorax. Hemothorax	repeated spaces to one
+WF	WF 805 note	(e. g. , Hiccup）	(e. g. , Hiccup)	full-width or no-break characters to ASCII
+WF	WF 815 note	Classify subdiaphragmatic abscess in WI 575.	Classify subdiaphragmatic abscess in WI 575.	full-width or no-break characters to ASCII
+WF	WF 970-985 range	Thoracic Cavity.  Thoracic Surgery	Thoracic Cavity. Thoracic Surgery	repeated spaces to one
+WF	WF 970 note	Classify here works on two or more systems within the thoracic cavity, e. g. , on respiratory and cardiovascular systems.  Classify works on the skeletal portion of the thorax in WE 715.	Classify here works on two or more systems within the thoracic cavity, e. g. , on respiratory and cardiovascular systems. Classify works on the skeletal portion of the thorax in WE 715.	repeated spaces to one
+WF	WF 975 caption	Diagnosis.  Diagnostic imaging	Diagnosis. Diagnostic imaging	repeated spaces to one
+WG	WG note	·Classify general works on the cardiovascular system and its diseases in children in WS 290.	Classify general works on the cardiovascular system and its diseases in children in WS 290.	leading bullet removed
+WG	WG note	·Classify cardiovascular nursing and nursing of patients with specific cardiovascular diseases in WY 152.5.	Classify cardiovascular nursing and nursing of patients with specific cardiovascular diseases in WY 152.5.	leading bullet removed
+WG	WG note	·Classify works on blood supply of specific parts of other body systems with the system or part.	Classify works on blood supply of specific parts of other body systems with the system or part.	leading bullet removed
+WG	WG 1 note	Includes membership lists issued serially or separately. Classify directories in WG 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see WG 23-24.	Includes membership lists issued serially or separately. Classify directories in WG 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see WG 23-24.	full-width or no-break characters to ASCII
+WG	WG 25 note	Cf. WG 140 for clinical examination and diagnosis.	Cf. WG 140 for clinical examination and diagnosis.	full-width or no-break characters to ASCII
+WG	WG 141.5.E2 note	Classify works on fetal echocardiography in WQ 209.	Classify works on fetal echocardiography in WQ 209.	full-width or no-break characters to ASCII
+WG	WG 166 note	Includes works on the heart only. Classify works on drugs acting on the cardiovascular system in QV 150.	Includes works on the heart only. Classify works on drugs acting on the cardiovascular system in QV 150.	full-width or no-break characters to ASCII
+WG	WG 169 note	Classify works on surgery of coronary vessels in general, heart valves, myocardium, etc., here. Classify works on surgery of the aorta in WG 410. Classify works on surgery of a particular disorder with the disorder. Classify works on cardiac anesthesia in WG 460.	Classify works on surgery of coronary vessels in general, heart valves, myocardium, etc., here. Classify works on surgery of the aorta in WG 410. Classify works on surgery of a particular disorder with the disorder. Classify works on cardiac anesthesia in WG 460.	full-width or no-break characters to ASCII
+WG	WG 170 note	Classify works on surgery of arteries and veins in general here. Cf. WG 410 Aorta and numbers for other specific vessels.	Classify works on surgery of arteries and veins in general here. Cf. WG 410 Aorta and numbers for other specific vessels.	full-width or no-break characters to ASCII
+WG	WG 280 note	Classify material on myocardial infarct in WG 310.	Classify material on myocardial infarct in WG 310.	full-width or no-break characters to ASCII
+WG	WG 410 note	Cf. WC 168 for aortic involvement in syphilis.	Cf. WC 168 for aortic involvement in syphilis.	full-width or no-break characters to ASCII
+WG	WG 580 note	Classify works on aortic aneurysm in WG 410; on heart aneurysm in WG 300; on cerebral aneurysm in WL 354-355.	Classify works on aortic aneurysm in WG 410; on heart aneurysm in WG 300; on cerebral aneurysm in WL 354-355.	full-width or no-break characters to ASCII
+WG	WG 595 note	Classify works on the aorta in WG 410; on coronary arteries in WG 299.	Classify works on the aorta in WG 410; on coronary arteries in WG 299.	full-width or no-break characters to ASCII
+WG	WG 595.I6 note	Classify innominate artery in WG 595.B72.	Classify innominate artery in WG 595.B72.	full-width or no-break characters to ASCII
+WG	WG 625 note	Classify works on coronary veins in WG 300; on the portal system in WI 720.	Classify works on coronary veins in WG 300; on the portal system in WI 720.	full-width or no-break characters to ASCII
+WG	WG 625.I6 note	Classify innominate vein in WG 625.B7.	Classify innominate vein in WG 625.B7.	full-width or no-break characters to ASCII
+WG	WG 700 note	Classify works on capillary resistance in WG 106; on microcirculation in WG 104.	Classify works on capillary resistance in WG 106; on microcirculation in WG 104.	full-width or no-break characters to ASCII
+WH	WH note	·Classify general works on the hemic and lymphatic systems and their diseases in children in WS 300.	Classify general works on the hemic and lymphatic systems and their diseases in children in WS 300.	leading bullet removed
+WH	WH note	·Classify works on hemic and lymphatic disease nursing and nursing of patients with specific hemic or lymphatic diseases in WY 152.5.	Classify works on hemic and lymphatic disease nursing and nursing of patients with specific hemic or lymphatic diseases in WY 152.5.	leading bullet removed
+WH	WH 1 caption	Organizations. Societies (General or not elsewhere classified) (Cutter from name of organization or society) (Table G)	Organizations. Societies (General or not elsewhere classified) (Cutter from name of organization or society) (Table G)	full-width or no-break characters to ASCII
+WH	WH 1 note	Includes membership lists issued serially or separately. Classify directories in WH 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see WH 23-24.	Includes membership lists issued serially or separately. Classify directories in WH 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see WH 23-24.	full-width or no-break characters to ASCII
+WH	WH 25 note	Classify works on laboratory examination of blood in QY 400-490.	Classify works on laboratory examination of blood in QY 400-490.	full-width or no-break characters to ASCII
+WH	WH 26 note	Classify catalogs in W 26.	Classify catalogs in W 26.	full-width or no-break characters to ASCII
+WH	WH 100 note	Classify works on specialty and on the specialty and diseases here. Classify works on diseases alone in WH 120.	Classify works on specialty and on the specialty and diseases here. Classify works on diseases alone in WH 120.	full-width or no-break characters to ASCII
+WH	WH 155 note	Classify works on neonatal anemia in WS 420; on splenic anemia in WH 600; on blood group incompatibility in WH 420.	Classify works on neonatal anemia in WS 420; on splenic anemia in WH 600; on blood group incompatibility in WH 420.	full-width or no-break characters to ASCII
+WH	WH 170 note	Classify works on favism in WD 515; on hemoglobinuria in WJ 344; on kernicterus in WL 362.	Classify works on favism in WD 515; on hemoglobinuria in WJ 344; on kernicterus in WL 362.	full-width or no-break characters to ASCII
+WH	WH 190 note	Classify general works on porphyrins in QU 110; on porphyria in WD 205.5.P6.	Classify general works on porphyrins in QU 110; on porphyria in WD 205.5.P6.	full-width or no-break characters to ASCII
+WH	WH 310 note	Classify works on blood coagulation disorders in WH 322-325.	Classify works on blood coagulation disorders in WH 322-325.	full-width or no-break characters to ASCII
+WH	WH 312 note	Classify works on blood platelet disorders in WH 300.	Classify works on blood platelet disorders in WH 300.	full-width or no-break characters to ASCII
+WH	WH 380 note	Cf. WH 175 Anemias; WH 180 Polycythemia vera.	Cf. WH 175 Anemias; WH 180 Polycythemia vera.	full-width or no-break characters to ASCII
+WH	WH 420 note	Classify works on blood typing in QY 415; on medicolegal examination in W 791.	Classify works on blood typing in QY 415; on medicolegal examination in W 791.	full-width or no-break characters to ASCII
+WH	WH 425 note	Classify works on kernicterus in WL 362.	Classify works on kernicterus in WL 362.	full-width or no-break characters to ASCII
+WH	WH 460 note	Classify material on blood banks in WH 23 or WH 24; on blood transfusion in WB 356.	Classify material on blood banks in WH 23 or WH 24; on blood transfusion in WB 356.	full-width or no-break characters to ASCII
+WH	WH 650 note	Classify works on the lipoidoses alone in WD 205.5.L5.	Classify works on the lipoidoses alone in WD 205.5.L5.	full-width or no-break characters to ASCII
+WH	WH 700 note	Classify works on cells in general in WH 140; on blood cells by type in the numbers provided above.	Classify works on cells in general in WH 140; on blood cells by type in the numbers provided above.	full-width or no-break characters to ASCII
+WI	WI note	·Classify general works on the digestive system and its diseases in children in WS 310-312.	Classify general works on the digestive system and its diseases in children in WS 310-312.	leading bullet removed
+WI	WI note	·Classify works on gastroenterologic nursing and nursing of patients with specific gastroenterologic diseases in WY 156.5	Classify works on gastroenterologic nursing and nursing of patients with specific gastroenterologic diseases in WY 156.5	leading bullet removed
+WI	WI 1 caption	Organizations. Societies (General or not elsewhere classified) (Cutter from name of organization or society)  (Table G)	Organizations. Societies (General or not elsewhere classified) (Cutter from name of organization or society) (Table G)	full-width or no-break characters to ASCII; repeated spaces to one
+WI	WI 1 note	Includes membership lists issued serially or separately. Classify directories in WI 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see WI 23-24.	Includes membership lists issued serially or separately. Classify directories in WI 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see WI 23-24.	full-width or no-break characters to ASCII
+WI	WI 26 note	Classify catalogs in W 26.	Classify catalogs in W 26.	full-width or no-break characters to ASCII
+WI	WI 100 note	Classify works on surgery of the digestive or gastrointestinal system in general in WI 900.	Classify works on surgery of the digestive or gastrointestinal system in general in WI 900.	full-width or no-break characters to ASCII
+WI	WI 200 note	Classify works for the dentist in WU 140; on neoplasms written for the dentist in WU 280.	Classify works for the dentist in WU 140; on neoplasms written for the dentist in WU 280.	full-width or no-break characters to ASCII
+WI	WI 420 note	Classify works on regional enteritis in WI 512.	Classify works on regional enteritis in WI 512.	full-width or no-break characters to ASCII
+WI	WI 505 note	Classify works on duodenal ulcer in WI 370.	Classify works on duodenal ulcer in WI 370.	full-width or no-break characters to ASCII
+WI	WI 520 note	Classify works on diverticulitis and diverticulum in WI 425. Cf. WC 280 Dysentery. Classify Colorectal surgery in WI 650.	Classify works on diverticulitis and diverticulum in WI 425. Cf. WC 280 Dysentery. Classify Colorectal surgery in WI 650.	full-width or no-break characters to ASCII
+WI	WI 610 note	Classify works on colorectal neoplasms in WI 529.	Classify works on colorectal neoplasms in WI 529.	full-width or no-break characters to ASCII
+WI	WI 700 note	Classify general works dealing with the liver and biliary tract here, as well as general works on the liver and liver dieases only. Classify general works on the biliary tract and biliary tract diseases in WI 750. Classify works on surgery of the liver and/or biliary tract in WI 770.	Classify general works dealing with the liver and biliary tract here, as well as general works on the liver and liver dieases only. Classify general works on the biliary tract and biliary tract diseases in WI 750. Classify works on surgery of the liver and/or biliary tract in WI 770.	full-width or no-break characters to ASCII
+WI	WI 800 note	Classify works on the islands of Langerhans in WK 800-885.	Classify works on the islands of Langerhans in WK 800-885.	full-width or no-break characters to ASCII
+WJ	WJ note	·Classify general works on the urogenital system and its diseases in children in WS 320-322.	Classify general works on the urogenital system and its diseases in children in WS 320-322.	leading bullet removed
+WJ	WJ note	·Classify works on urologic nursing and nursing of patients with specific urologic diseases in WY 164.	Classify works on urologic nursing and nursing of patients with specific urologic diseases in WY 164.	leading bullet removed
+WJ	WJ 1 note	Includes membership lists issued serially or separately. Classify directories in WJ 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see WJ 23-24.	Includes membership lists issued serially or separately. Classify directories in WJ 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see WJ 23-24.	full-width or no-break characters to ASCII
+WJ	WJ 19 caption	Schools, departments, and faculties of urology  (Table G)	Schools, departments, and faculties of urology (Table G)	full-width or no-break characters to ASCII; repeated spaces to one
+WJ	WJ 26 note	Classify catalogs in W 26.	Classify catalogs in W 26.	full-width or no-break characters to ASCII
+WJ	WJ 100 note	Classify works on specialty and on the specialty and diseases here. Classify works on diseases alone in WJ 140.	Classify works on specialty and on the specialty and diseases here. Classify works on diseases alone in WJ 140.	full-width or no-break characters to ASCII
+WJ	WJ 140 note	General and male only. Cf. WJ 190 Gynecologic urology.	General and male only. Cf. WJ 190 Gynecologic urology.	full-width or no-break characters to ASCII
+WJ	WJ 141 note	Classify material on examination of single organ with the organ. Classify works on urinalysis in QY 185.	Classify material on examination of single organ with the organ. Classify works on urinalysis in QY 185.	full-width or no-break characters to ASCII
+WJ	WJ 166 note	Classify works on the pharmacodynamics of diuretics in QV 160; on the pharmacodynamics of anti-infective agents in QV 243.	Classify works on the pharmacodynamics of diuretics in QV 160; on the pharmacodynamics of anti-infective agents in QV 243.	full-width or no-break characters to ASCII
+WJ	WJ 190 note	Classify works that include obstetrical urology here. Classify those on urologic diseases in pregnancy (when treated separately) in WQ 260. Cf. WP 180 Vesicovaginal fistula. For surgical procedures, see WJ 168.	Classify works that include obstetrical urology here. Classify those on urologic diseases in pregnancy (when treated separately) in WQ 260. Cf. WP 180 Vesicovaginal fistula. For surgical procedures, see WJ 168.	full-width or no-break characters to ASCII
+WJ	WJ 300 note	Classify works on kidney functions tests in QY 175; on urinalysis in QY 185.	Classify works on kidney functions tests in QY 175; on urinalysis in QY 185.	full-width or no-break characters to ASCII
+WJ	WJ 500 note	Classify works on vesicovaginal fistula in WP 180.	Classify works on vesicovaginal fistula in WP 180.	full-width or no-break characters to ASCII
+WJ	WJ 709 note	Cf. WP 570 for general works on infertility.	Cf. WP 570 for general works on infertility.	full-width or no-break characters to ASCII
+WJ	WJ 710 note	Classify works on contraception generally and female contraception in WP 630. Classify works on sociological and religious aspects in HQ 763-766.5. Classify works on contraceptive drugs in QV 177.	Classify works on contraception generally and female contraception in WP 630. Classify works on sociological and religious aspects in HQ 763-766.5. Classify works on contraceptive drugs in QV 177.	full-width or no-break characters to ASCII
+WJ	WJ 875 note	Classify general works on anabolic agents in WK 150.	Classify general works on anabolic agents in WK 150.	full-width or no-break characters to ASCII
+WK	WK note	·Classify general works on the endocrine system and its diseases in children in WS 330.	Classify general works on the endocrine system and its diseases in children in WS 330.	leading bullet removed
+WK	WK note	·Classify works on endocrine disease nursing and nursing of patients with specific endocrine diseases in WY 155.	Classify works on endocrine disease nursing and nursing of patients with specific endocrine diseases in WY 155.	leading bullet removed
+WK	WK 1 note	Includes membership lists issued serially or separately. Classify directories in WK 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see WK 23-24.	Includes membership lists issued serially or separately. Classify directories in WK 22. Classify annual reports, journals, etc. in W1. For academies and institutes, see WK 23-24.	full-width or no-break characters to ASCII
+WK	WK 19 caption	Schools, departments and faculties of endocrinology  (Table G)	Schools, departments and faculties of endocrinology (Table G)	full-width or no-break characters to ASCII; repeated spaces to one
+WK	WK 26 note	Classify catalogs in W 26.	Classify catalogs in W 26.	full-width or no-break characters to ASCII
+WK	WK 100 note	Classify works on the specialty and on both the specialty and diseases here. Classify works on diseases alone in WK 140.	Classify works on the specialty and on both the specialty and diseases here. Classify works on diseases alone in WK 140.	full-width or no-break characters to ASCII
+WK	WK 187 note	Classify with hormones in WK 150-190, etc.	Classify with hormones in WK 150-190, etc.	full-width or no-break characters to ASCII
+WK	WK 259 note	Classify here works on goiter in general and on specific goiters, except exophthalmic goiter which is classed in WK 265.	Classify here works on goiter in general and on specific goiters, except exophthalmic goiter which is classed in WK 265.	full-width or no-break characters to ASCII
+WK	WK 375 note	Classify carotid body in WL 102.9.	Classify carotid body in WL 102.9.	full-width or no-break characters to ASCII
+WK	WK 520 note	Classify works on antidiuretic vasopressin in QV 160; on oxytocin in QV 173.	Classify works on antidiuretic vasopressin in QV 160; on oxytocin in QV 173.	full-width or no-break characters to ASCII
+WK	WK 725 note	Classify works on methyldopa in QV 150 or with the disorder being treated.	Classify works on methyldopa in QV 150 or with the disorder being treated.	full-width or no-break characters to ASCII
+WK	WK 750 note	Classify works on neoplasms in WK 780; on surgery, in WK 790; on the pituitary-adrenal system, in WK 510.	Classify works on neoplasms in WK 780; on surgery, in WK 790; on the pituitary-adrenal system, in WK 510.	full-width or no-break characters to ASCII
+WK	WK 755 note	Classify works on glucocorticoids used as dermatologic agents in QV 60.	Classify works on glucocorticoids used as dermatologic agents in QV 60.	full-width or no-break characters to ASCII
+WK	WK 757 note	Classify with adrenal cortex hormones in WK 755.	Classify with adrenal cortex hormones in WK 755.	full-width or no-break characters to ASCII
+WK	WK 840 note	Classify works on diabetes in pregnancy in WQ 248.	Classify works on diabetes in pregnancy in WQ 248.	full-width or no-break characters to ASCII
+WK	WK 900 note	Cf. WJ 830 Testis; WP 320 Ovary; WJ 875 Androgens; WP 522 Estrogens; WK 515 Pituitary gonadotropins; WP 530 Corpus luteum hormones.	Cf. WJ 830 Testis; WP 320 Ovary; WJ 875 Androgens; WP 522 Estrogens; WK 515 Pituitary gonadotropins; WP 530 Corpus luteum hormones.	full-width or no-break characters to ASCII
+WL	WL note	•Classify general works on the nervous system and its diseases in children in WS 340.	Classify general works on the nervous system and its diseases in children in WS 340.	leading bullet removed
+WL	WL note	•Classify works on neurological nursing and nursing of patients with specific neurologic diseases in WY 160.5.	Classify works on neurological nursing and nursing of patients with specific neurologic diseases in WY 160.5.	leading bullet removed
+WM	WM note	•Classify material on medicolegal psychiatry in W 740.	Classify material on medicolegal psychiatry in W 740.	leading bullet removed
+WM	WM note	•Classify general works on child psychiatry in WS 350.	Classify general works on child psychiatry in WS 350.	leading bullet removed
+WM	WM note	•Classify general works on adolescent psychiatry in WS 463.	Classify general works on adolescent psychiatry in WS 463.	leading bullet removed
+WM	WM note	•Classify general works on geriatric psychiatry in WT 150.	Classify general works on geriatric psychiatry in WT 150.	leading bullet removed
+WM	WM note	•Classify works on psychiatric nursing in general and on specific psychiatric diseases in WY 160.	Classify works on psychiatric nursing in general and on specific psychiatric diseases in WY 160.	leading bullet removed
+WM	WM 610 caption	Paraphilic disorders  (General or not elsewhere classified)	Paraphilic disorders (General or not elsewhere classified)	repeated spaces to one
+WN	WN note	•Classify material on ionizing radiation used in the diagnosis and treatment of a specific disease, organ or system with the disease, organ or system.	Classify material on ionizing radiation used in the diagnosis and treatment of a specific disease, organ or system with the disease, organ or system.	leading bullet removed
+WN	WN note	•Classify material on non-ionizing radiation in WB or other appropriate numbers.	Classify material on non-ionizing radiation in WB or other appropriate numbers.	leading bullet removed
+WP	WP note	•Classify general works on pediatric gynecology in WS 360.	Classify general works on pediatric gynecology in WS 360.	leading bullet removed
+WP	WP note	•Classify gynecological nursing and nursing of gynecological diseases in WY 156.7.	Classify gynecological nursing and nursing of gynecological diseases in WY 156.7.	leading bullet removed
+WP	WP note	•Classify works on male and female reproductive organs treated together in WJ 700-702.	Classify works on male and female reproductive organs treated together in WJ 700-702.	leading bullet removed
+WP	WP note	•Classify human reproduction in WQ 205, etc.	Classify human reproduction in WQ 205, etc.	leading bullet removed
+WQ	WQ note	•Classify works on obstetrical nursing in WY 157.	Classify works on obstetrical nursing in WY 157.	leading bullet removed
+WR	WR note	•Classify general works on dermatology in children in WS 260.	Classify general works on dermatology in children in WS 260.	leading bullet removed
+WR	WR note	•Classify works on dermatologic nursing and nursing of patients with specific skin diseases in WY 154.5.	Classify works on dermatologic nursing and nursing of patients with specific skin diseases in WY 154.5.	leading bullet removed
+WS	WS note	•Classify works on anatomy and physiology of the child in QS or QT.	Classify works on anatomy and physiology of the child in QS or QT.	leading bullet removed
+WS	WS note	•Classify pediatric works on topics other than body systems with the topic, e.g., surgery of the child in WO 925.	Classify pediatric works on topics other than body systems with the topic, e.g., surgery of the child in WO 925.	leading bullet removed
+WS	WS note	•Classify works on specific diseases with the disease unless otherwise instructed.	Classify works on specific diseases with the disease unless otherwise instructed.	leading bullet removed
+WS	WS 260-342 note	•Classify works on particular diseases with the disease except for the three disease numbers in WS 312, WS 322, and WS 342.	Classify works on particular diseases with the disease except for the three disease numbers in WS 312, WS 322, and WS 342.	leading bullet removed
+WS	WS 260-342 note	•Classify works on diseases in premature infants in WS 410.	Classify works on diseases in premature infants in WS 410.	leading bullet removed
+WS	WS 260-342 note	•Classify works on diseases in newborn infants in WS 421.	Classify works on diseases in newborn infants in WS 421.	leading bullet removed
+WT	WT note	•Classify works on geriatric nursing in WY 152.	Classify works on geriatric nursing in WY 152.	leading bullet removed
+WV	WV note	•Classify works on otolaryngological nursing and nursing of patients with specific diseases of the ear, nose, or throat in WY 158.5.	Classify works on otolaryngological nursing and nursing of patients with specific diseases of the ear, nose, or throat in WY 158.5.	leading bullet removed
+WW	WW note	•Classify works on ophthalmic nursing and nursing of patients with specific ophthalmic diseases in WY 158.	Classify works on ophthalmic nursing and nursing of patients with specific ophthalmic diseases in WY 158.	leading bullet removed
+WY	WY note	•Classify background materials on specific subjects prepared for a nursing audience by subject, e.g., surgery for nurses, WO 100; bacteriology for nurses, QW 50. Classify works which include the nurse's role in WY.	Classify background materials on specific subjects prepared for a nursing audience by subject, e.g., surgery for nurses, WO 100; bacteriology for nurses, QW 50. Classify works which include the nurse's role in WY.	leading bullet removed
+WZ	WZ note	·Classify history of a particular subject with the subject, e.g., History of surgery WO 11.	Classify history of a particular subject with the subject, e.g., History of surgery WO 11.	leading bullet removed

@@ -1,0 +1,7 @@
+# Original inputs (the 2016 workbooks and PDF, pages fetched from NLM). Never commit.
+raw/
+# Working output
+out/
+__pycache__/
+*.pyc
+.venv/
