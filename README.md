@@ -19,13 +19,22 @@ from complete snapshots of all schedules.
 
 ## Comparing two editions
 
-On GitHub: `https://github.com/hellboy84/NLMClassification_History/compare/2016-base..2026-winter`
-(two dots: the direct difference between the two tags).
+On GitHub, an edition commit changes `schedules/` only, so its page shows the
+changes from the previous edition and nothing else:
 
-In a clone:
+- 2016 edition → 2026 Winter Edition:
+  <https://github.com/hellboy84/NLMClassification_History/commit/2026-winter>
+- all editions, each with its changes:
+  <https://github.com/hellboy84/NLMClassification_History/commits/main/schedules>
+
+The compare page (`compare/<tag>..<tag>`) also works for editions that are
+not next to each other, but it lists every file changed between the two tags,
+scripts and documentation included; it cannot be limited to `schedules/`.
+
+In a clone (`-- schedules/` limits the output to the data):
 
 ```
-git diff 2016-base 2026-winter --stat                       # which schedules changed
+git diff 2016-base 2026-winter --stat -- schedules/         # which schedules changed
 git diff 2016-base 2026-winter -- schedules/WA.tsv          # one schedule
 git diff 2016-base 2026-winter --word-diff -- schedules/WA.tsv   # changed words only
 git log -p -- schedules/WA.tsv                              # every change to WA, edition by edition
