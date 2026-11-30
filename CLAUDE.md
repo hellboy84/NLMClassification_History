@@ -175,6 +175,14 @@ Add the trailer `Added: <date>` and record the edition in `editions.tsv` with
 - Look at the saved HTML before writing or changing a parser. Write the
   parser's assumptions in comments, so a change in NLM's pages shows up as a
   clear failure, not as silently wrong data.
+- `scripts/fetch_nlm.py` downloads the 35 schedule pages, the Outline and
+  the lists of added and canceled numbers to `raw/nlm/<date>/`, with a
+  `manifest.tsv` (URL, status, size, SHA-256, time, edition on the page). The
+  cloud session cannot reach the NLM site; the owner runs the script on their
+  own computer and makes `raw/nlm/<date>/` available to the session.
+- The contact in the User-Agent comes only from the environment variable
+  `NLMC_CONTACT`, set by the owner when running the script. Never write an
+  e-mail address into the repository.
 
 ## Checks
 
