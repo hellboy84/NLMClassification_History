@@ -12,7 +12,8 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HEADER = ["number", "element", "en"]
-FIXED = {"table_g": {"Table G", "Not Table G"}, "usage": {"Monographs and Serials"}}
+FIXED = {"table_g": {"Table G", "Not Table G"},
+         "usage": {"Monographs and Serials", "Serials and serial analytics only"}}
 # order of the elements of one class number
 CAPTION_ORDER = ["caption", "cutter", "table_g", "usage"]
 ELEMENT = re.compile(r"(schedule|range|subheading)(\.note[1-9]\d*)?|caption|cutter|table_g|usage|note[1-9]\d*")
