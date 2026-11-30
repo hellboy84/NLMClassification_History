@@ -1,0 +1,21 @@
+tag	edition	change_type	published	state	source	retrieved	tech_bulletin	notes
+2016-base	2016 edition	annual	2016-05-03	imported	NLM 2016 PDF schedules (classschedules_2016.pdf, created 2016-05-23); row structure from the 2016 translation workbooks		NLM Tech Bull. 2016 May-Jun;(410):e1 https://www.nlm.nih.gov/pubs/techbull/mj16/mj16_nlm_classification_2016.html	text checked number by number against the PDF; see sources/2016/
+2017-winter	2017 Winter Edition	mesh		not-imported				needs a complete snapshot of all schedules
+2017-summer	2017 Summer Edition	review		not-imported				needs a complete snapshot of all schedules
+2018-winter	2018 Winter Edition	mesh		not-imported				needs a complete snapshot of all schedules
+2018-summer	2018 Summer Edition	review		not-imported				needs a complete snapshot of all schedules
+2019-winter	2019 Winter Edition	mesh		not-imported				needs a complete snapshot of all schedules
+2019-summer	2019 Summer Edition	review		not-imported				needs a complete snapshot of all schedules
+2020-winter	2020 Winter Edition	mesh		not-imported				needs a complete snapshot of all schedules
+2020-summer	2020 Summer Edition	review		not-imported				needs a complete snapshot of all schedules
+2021-winter	2021 Winter Edition	mesh	2021-02-16	not-imported			NLM Tech Bull. 2021 Jan-Feb;(438):e3 https://www.nlm.nih.gov/pubs/techbull/jf21/jf21_nlm_classification_winter_2021.html	needs a complete snapshot of all schedules
+2021-summer	2021 Summer Edition	review	2021-09-21	not-imported			NLM Tech Bull. 2021 Sep-Oct;(442):e1 https://www.nlm.nih.gov/pubs/techbull/so21/so21_nlm_classification_summer_2021.html	needs a complete snapshot of all schedules
+2022-winter	2022 Winter Edition	mesh	2022-02-10	not-imported			NLM Tech Bull. 2022 Jan-Feb;(444):e2 https://www.nlm.nih.gov/pubs/techbull/jf22/jf22_nlm_classification_winter_2022.html	needs a complete snapshot of all schedules
+2022-summer	2022 Summer Edition	review	2022-08-31	not-imported			NLM Tech Bull. 2022 Sep-Oct;(448):e1 https://www.nlm.nih.gov/pubs/techbull/so22/so22_nlm_classification.html	needs a complete snapshot of all schedules
+2023-winter	2023 Winter Edition	mesh	2023-02-01	not-imported			NLM Tech Bull. 2023 Jan-Feb;(450):e5 https://www.nlm.nih.gov/pubs/techbull/jf23/jf23_nlm_classification_2023_winter_edition.html	needs a complete snapshot of all schedules
+2023-summer	2023 Summer Edition	review	2023-09-05	not-imported			NLM Tech Bull. 2023 Sep-Oct;(452):e1 https://www.nlm.nih.gov/pubs/techbull/so23/so23_summer_classification_available.html	needs a complete snapshot of all schedules
+2024-winter	2024 Winter Edition	mesh	2024-01-31	not-imported			NLM Tech Bull. 2024 Jan-Feb;(456):e2 https://www.nlm.nih.gov/pubs/techbull/jf24/jf24_nlm_classification_2024_winter_edition.html	needs a complete snapshot of all schedules
+2024-summer	2024 Summer Edition	review	2024-09-12	not-imported			NLM Tech Bull. 2024 Sep-Oct;(460):e1 https://www.nlm.nih.gov/pubs/techbull/so24/so24_nlm_classification_summer_edition.html	needs a complete snapshot of all schedules
+2025-winter	2025 Winter Edition	mesh		not-imported				needs a complete snapshot of all schedules
+2025-summer	2025 Summer Edition	review	2025-09-02	not-imported			NLM Tech Bull. 2025 Sep-Oct;(466):e1 https://www.nlm.nih.gov/pubs/techbull/so25/so25_classification_summer.html	needs a complete snapshot of all schedules
+2026-winter	2026 Winter Edition	mesh	2026-01-21	planned	https://classification.nlm.nih.gov/schedules/<schedule>		NLM Tech Bull. 2026 Jan-Feb;(468):e4 https://www.nlm.nih.gov/pubs/techbull/jf26/jf26_NLM_Classification_2026_WinterEd.html	current edition on the NLM site
