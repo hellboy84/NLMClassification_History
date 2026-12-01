@@ -66,7 +66,6 @@ NLMC の[日本語翻訳版](https://kw.maruzen.co.jp/nfc/featurePage.html?reque
 
 - Table G や usage の文言は，内容的には同じ意味でも版によって書き方が異なるので，（ "Table G" → "Table-G", "Used for both monographs and serials" → "Monographs and Serials"）決まった値（`Table G`，`Monographs and Serials` など）で記録した。
 - 範囲の見出しの番号（`QS 1-132` など）は，2016年版は元データにあるものを利用している。ただ，いつの頃からかこの範囲表示は本家ではされなくなってしまったので，2026年冬版では，実際の見出しが表す範囲を分類番号に基づいて作った。
-- 使われていない記号は角括弧なしで書き，キャプションを `[This number not used]` とした。
 - 段落の中の改行は空白に置き換え，行頭の黒丸や連続した空白は除いた。
 
 ## git で比べる
