@@ -19,7 +19,8 @@
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--fg);
-  font: 15px/1.6 system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans JP", sans-serif; }
+  font: 15px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN",
+    "Yu Gothic UI", "Yu Gothic", Meiryo, "Noto Sans JP", "Noto Sans CJK JP", "IPAPGothic", sans-serif; }
 main { max-width: 960px; margin: 0 auto; padding: 16px; }
 h1 { font-size: 1.4rem; margin: 8px 0 4px; }
 a { color: var(--link); }
@@ -89,7 +90,7 @@ footer { margin: 32px 0 16px; color: var(--muted); font-size: .85rem; }
   <p>判定は文字列の比較だけによる。</p>
   <ul>
     <li><b>新規</b>: 旧版になく，新版にある分類記号。</li>
-    <li><b>廃止</b>: 旧版で使われていて，新版で「[This number not used]」になった（または新版にない）分類記号。新版に NLM の注記があれば添える（移し先が書かれていることが多い）。</li>
+    <li><b>廃止</b>: 旧版で使われていて，新版で「[This number not used]」になった（または新版にない）分類記号。新版の注記があれば添える（移し先が書かれていることが多い）。</li>
     <li><b>変更</b>: 両方の版にあり，キャプション・Cutter・Table G・用途・注記のどれかの文言が違う分類記号。表示の仕方が変わっただけのもの（2016年版の番号のない見出しがキャプションに取り込まれた，など）も変更として出る。</li>
   </ul>
   <p>比べるのは分類記号の行だけで，範囲の見出しと表の冒頭の注記は対象外。範囲の見出しは新版のものを区切りとして表示する（2026年冬版の範囲の記号はこのリポジトリで付けたもの）。データ: <a href="https://github.com/hellboy84/NLMClassification_History">NLMClassification_History</a>。Courtesy of the U.S. National Library of Medicine.</p>
@@ -233,7 +234,7 @@ function details(it) {
     b.notes.forEach(v => add("注記", esc(v)));
   } else if (it.kind === "canceled") {
     add("新版", esc(it.b ? it.b.el.caption : "（新版になし）"));
-    if (it.b) it.b.notes.forEach(v => add("NLM の注記", esc(v)));
+    if (it.b) it.b.notes.forEach(v => add("注記", esc(v)));
   } else {
     const { a, b } = it;
     for (const k of ["cutter", "table_g", "usage"]) {
