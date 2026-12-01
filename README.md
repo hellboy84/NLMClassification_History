@@ -1,118 +1,143 @@
 # NLM Classification History
 
-The English text of the NLM Classification schedules, one git commit per
-edition, so that any two editions can be compared row by row.
+Unofficial git history of the English text of the NLM Classification
+schedules (QS–QZ, W–WZ), one commit per edition, so that any two editions can
+be compared. It now holds the 2016 edition and the 2026 Winter Edition. The
+text is NLM's; it is stored one element per row (caption, notes, Table G, …),
+with a few notational differences normalized (listed in Japanese under
+「元データとの違い」). Not affiliated with or endorsed by the U.S. National
+Library of Medicine; the authoritative NLM Classification is at
+<https://classification.nlm.nih.gov/>. Courtesy of the U.S. National Library
+of Medicine.
 
-Unofficial. Not affiliated with or endorsed by the U.S. National Library of
-Medicine. The authoritative NLM Classification is at
-<https://classification.nlm.nih.gov/>.
+医学分野の代表的な分類法である米国国立医学図書館分類法（National Library of Medicine Classification，NLMC）の本表（QS–QZ，W–WZ）の英語原文を，版ごとに1コミットとして記録したリポジトリ。任意の2つの版の違いを git で確かめられる。現在は2016年版と2026年冬版を収録している。非公式のもので，NLM とは関係がない。正式な NLMC は <https://classification.nlm.nih.gov/> を参照のこと。
 
-## Editions
+| タグ | 版 | 公開 |
+|---|---|---|
+| `2016-base` | 2016年版 | 2016年5月 |
+| `2026-winter` | 2026年冬版（2026 Winter Edition） | 2026年1月 |
 
-| tag | edition | published | state |
-|---|---|---|---|
-| `2016-base` | 2016 edition | 2016-05-03 | in the repository |
-| `2026-winter` | 2026 Winter Edition | 2026-01-21 | in the repository (pages retrieved 2026-11-30) |
+## 経緯
 
-The editions in between are listed in `editions.tsv`. They will be added only
-from complete snapshots of all schedules.
+2026年11月1日に，「[日本の全法令を git の履歴にしてみた](https://zenn.dev/koheiwada/articles/houritsu-japanese-laws-as-git)」という投稿が話題になっていた（リポジトリは <https://github.com/Kohei-Wada/houritsu>）。これを見て，あーなるほど，と思い，似たようなことを NLMC についてやってみたのがこのリポジトリである。
 
-## Comparing two editions
+NLMC の[日本語版](https://kw.maruzen.co.jp/nfc/featurePage.html?requestUrl=nlmc2016_jp/)は，英語版の2016年版をもとに翻訳された（翻訳したのは私です）。本家 NLMC はその後も改訂を続けているが，翻訳は2016年以降行われていないので，それらの変更は日本語版には反映されていない。このリポジトリを作成した2026年の段階では2026年冬版（2026年1月公開）が本家の最新版で，[2016年版と比べると本表だけでも2000以上の変更が行われていることが報告されている](https://doi.org/10.6084/m9.figshare.32908997)（報告したのは私です……）。
 
-On GitHub, an edition commit changes `schedules/` only, so its page shows the
-changes from the previous edition and nothing else:
+そこで，最新版が2016年版からどう変わったのかなどを確かめられるように，原版の本表を版ごとに1コミットで記録した。2026年12月時点では，2016年版と2026年冬版しか入っていないが……。
 
-- 2016 edition → 2026 Winter Edition:
-  <https://github.com/hellboy84/NLMClassification_History/commit/2026-winter>
-- all editions, each with its changes:
-  <https://github.com/hellboy84/NLMClassification_History/commits/main/schedules>
+## 2016年版と2026年冬版の差を見る
 
-To see one schedule, open the 2026 Winter commit page above and go to its file
-in the list of changed files. The page is long (35 files), so GitHub loads the
-diffs as you scroll. To see a schedule's whole history, open its file under
-`schedules/` and click History. The file itself shows the latest edition as a
-table.
+- 全35表の差: <https://github.com/hellboy84/NLMClassification_History/commit/2026-winter>
+  - 表ごとに見るには，左のファイル一覧（表示されていなければメニューから開く）で表をクリックする。大きな表は「Load diff」を押すと表示される。
+- 各表のファイル（`schedules/` の下，例: [`schedules/WA.tsv`](schedules/WA.tsv)）を開くと，最新の版が表の形で表示される。「History」からその表の版ごとの変更をたどれる。
 
-The compare page (`compare/<tag>..<tag>`) also works for editions that are
-not next to each other, but it lists every file changed between the two tags,
-scripts and documentation included; it cannot be limited to `schedules/`.
+## データの構成
 
-In a clone (`-- schedules/` limits the output to the data):
+`schedules/<表の記号>.tsv` に1表1ファイル（`QS.tsv` … `WZ.tsv`）。UTF-8，タブ区切りで，1行目は列名（`number`，`element`，`en`）。
 
-```
-git diff 2016-base 2026-winter --stat -- schedules/         # which schedules changed
-git diff 2016-base 2026-winter -- schedules/WA.tsv          # one schedule
-git diff 2016-base 2026-winter --word-diff -- schedules/WA.tsv   # changed words only
-git log -p -- schedules/WA.tsv                              # every change to WA, edition by edition
-```
+1つの分類記号の情報（キャプション，注記，Table G など）を要素ごとに別の行に分けた縦持ちの形にしている。注記の1段落が変われば，diff でもその1行だけが変わる。`number` と `element` の組でファイル内の行が1つに決まり，行は原版の表の順に並んでいる。
 
-## Data
+| number | element | en |
+|---|---|---|
+| WA | schedule | Public Health |
+| WA 1-106 | range | Reference Works. General Works |
+| WA 1 | caption | Organizations. Societies (General or not elsewhere classified) |
+| WA 1 | cutter | (Cutter from name of organization or society) |
+| WA 1 | table_g | Table G |
+| WA 1 | usage | Monographs and Serials |
+| WA 1 | note1 | Includes membership lists and administrative reports … |
 
-`schedules/<code>.tsv`, one file per schedule (QS–QZ, W–WZ): UTF-8,
-tab-separated, with the columns `number`, `element` and `en`. `number` and
-`element` together identify a row; rows follow the order of the schedule.
-
-| element | what |
+| element | 内容 |
 |---|---|
-| `schedule`, `schedule.note1` … | schedule name and its notes |
-| `range`, `range.note1` … | range header and its notes (number: the range; see below) |
-| `subheading`, `subheading.note1` … | heading without a number (number: the range of the numbers under it) |
-| `caption` | caption of a class number |
-| `cutter` | "(Cutter from …)" instruction |
-| `table_g` | `Table G` or `Not Table G` |
-| `usage` | `Monographs and Serials` or `Serials and serial analytics only` |
-| `note1` … | note paragraphs |
+| `schedule`，`schedule.note1` … | 表の名前，表の冒頭の注記 |
+| `range`，`range.note1` … | 範囲の見出し（`number` は範囲），その注記 |
+| `subheading`，`subheading.note1` … | 記号のない見出し（`number` はその下の記号の範囲。2016年版のみ），その注記 |
+| `caption` | 分類記号のキャプション |
+| `cutter` | 「(Cutter from …)」の指示 |
+| `table_g` | `Table G` または `Not Table G` |
+| `usage` | `Monographs and Serials` または `Serials and serial analytics only` |
+| `note1` … | 注記（1段落1行） |
 
-The files open in any spreadsheet program and in R, Python or DuckDB as they
-are; no field contains a tab, a line break or a double quote.
+フィールドの中にタブ，改行，二重引用符は含まないので，表計算ソフト，R，Python，DuckDB などでそのまま読める。
 
-## Sources and modifications
+## 元データとの違い
 
-- 2016 edition: the text of NLM's 2016 PDF schedules ("2016 National Library
-  of Medicine Classification Schedule", 2016-05-23). The division into rows and
-  note paragraphs follows the workbooks made for the 2016 Japanese translation;
-  every row was checked against the PDF, and where the workbooks differed the
-  PDF text was used (`sources/2016/corrections.tsv`).
-- Later editions: the schedule pages of the NLM Classification website.
+文言は NLM の表示のまま（NLM 側の誤字なども直していない）。形式は次の点を変えている。
 
-The current site does not show the numbers of range headers. In 2016 they come
-from the schedule outline; later, a header keeps the previous edition's range
-when its text is the same and its class numbers lie inside that range, and
-otherwise gets the span of the class numbers under it
-(`sources/<tag>/ranges.tsv`).
+- キャプション末尾の「(Table G)」「(Cutter from …)」などは別の行に分けた。
+- Table G と用途の表示は，版による書き方の違い（2016年版は "(Table G)" "(Used for both monographs and serials)"，現行サイトは "(Table-G)" "(Monographs and Serials)"）が差に出ないよう，決まった値（`Table G`，`Monographs and Serials` など）で記録した。
+- 範囲の見出しの記号（`QS 1-132` など）は，2016年版は表のアウトラインのもの。現行サイトには範囲の記号が表示されないので，2026年冬版では，見出しの文言が2016年版と同じでその範囲に収まれば2016年版の記号を引き継ぎ，そうでなければ見出しの下の分類記号から範囲を作った（`sources/2026-winter/ranges.tsv`）。
+- 使われていない記号は角括弧なしで書き，キャプションを `[This number not used]` とした。
+- 現行サイトの "W 1" … "W 9" は，PDF版の表記に合わせて W1 … W9 と書いた。
+- 段落の中の改行は空白に置き換え，行頭の黒丸や連続した空白は除いた。
 
-Modifications made to NLM's data:
+## git で比べる
 
-- "(Table G)", "(Not Table G)" and "(Cutter from …)" at the end of a caption are
-  stored in rows of their own; Table G and the usage line "(Used for both
-  monographs and serials)" / "(Monographs and Serials)" are stored as the
-  fixed values `Table G`, `Not Table G` and `Monographs and Serials`.
-- Line breaks inside a caption or note are replaced by a space; bullets at the
-  start of a note and repeated spaces are removed.
-- Unused numbers are written without brackets in the `number` column.
-- The current site's "W 1" … "W 9" are written W1 … W9, as in the PDF schedules.
-- A note paragraph that the 2016 workbooks had split at a line break of the PDF
-  is joined again (12 places).
+```bash
+git clone https://github.com/hellboy84/NLMClassification_History.git
+cd NLMClassification_History
 
-Courtesy of the U.S. National Library of Medicine.
+git diff 2016-base 2026-winter --stat -- schedules/              # 変わった表と行数
+git diff 2016-base 2026-winter -- schedules/WA.tsv               # 1つの表の差
+git diff 2016-base 2026-winter --word-diff -- schedules/WA.tsv   # 変わった語だけを示す
+git log -p -- schedules/WA.tsv                                   # 1つの表の版ごとの変更
+git show 2016-base:schedules/WA.tsv                              # ある版の表の中身
+git grep -n -i covid 2026-winter -- schedules/                   # ある版の中を検索
+```
 
-## 日本語での概要
+`-- schedules/` を付けると表のデータだけに絞れる。GitHub の比較ページ（`compare/2016-base...2026-winter`）でも任意の2つの版を比べられるが，スクリプトや文書の変更も一緒に表示される。
 
-2026年11月1日に，「[日本の全法令を git の履歴にしてみた](https://zenn.dev/koheiwada/articles/houritsu-japanese-laws-as-git)」という投稿が話題になっていた。  
-その実際のリポジトリはこちら → https://github.com/Kohei-Wada/houritsu  
-これを見て，あーなるほど，と思い，似たようなことを米国国立医学図書館分類法についてやってみたのがこのリポジトリである。  
+## DuckDB で使う
 
-医学分野の資料向けの代表的な分類法である米国国立医学図書館分類法(National Library of Medicine Classification:NLMC)の[日本語版](https://kw.maruzen.co.jp/nfc/featurePage.html?requestUrl=nlmc2016_jp/)は，英語版の2016年版をもとに翻訳された。(翻訳したのは私です。)  
-本家NLMCはその後も改訂を続けているが，翻訳は2016年以降行われていないので，それらの変更は翻訳版には反映されていない。  
-このリポジトリを作成した2026年の段階では，2026年冬版(2026年1月公開)が本家の最新版で，[2016年版と比較すると，本表だけでも2000以上の変更が行われていることが報告されている。](https://doi.org/10.6084/m9.figshare.32908997)(報告したのは私です......)   
+リポジトリのフォルダで [DuckDB](https://duckdb.org/) を起動する。
 
-そこで，最新版が2016年版からどう変わったのか，などを確かめられるように，原版の本表を版ごとに1コミットで記録したのがこのリポジトリである。  
-(2026年12月時点では，2016年版と2026年冬版しかコミットされていないが......)  
+```sql
+-- 全35表を1つの表として読み込む
+CREATE TABLE nlmc AS
+SELECT * FROM read_csv('schedules/*.tsv', delim = '\t');
 
-本リポジトリ上で，任意の版同士の差を確認することができる。あるいは，ローカルにcloneすれば git diff でより自由に変化を確認することができる。  
+-- キャプションを語で探す
+SELECT number, en FROM nlmc
+WHERE element = 'caption' AND en ILIKE '%covid%';
 
-- 各表のファイル（`schedules/` の下）を開くと最新の版が表の形で表示される。「History」からその表の変更の履歴をたどることができる。
-- 2016年版と2026年冬版の全部の表の差はこちら → <https://github.com/hellboy84/NLMClassification_History/commit/2026-winter>
-  - 各分類表の差を見たい場合は，左のメニューを表示し，各分類表をクリックする。  
+-- 横持ち（1分類記号1行）にする
+SELECT number,
+       any_value(en) FILTER (element = 'caption') AS caption,
+       any_value(en) FILTER (element = 'table_g') AS table_g,
+       any_value(en) FILTER (element = 'usage')   AS usage,
+       string_agg(en, ' | ' ORDER BY rowid) FILTER (element LIKE 'note%') AS notes
+FROM nlmc
+WHERE element IN ('caption', 'table_g', 'usage') OR element LIKE 'note%'
+GROUP BY number
+ORDER BY min(rowid);
+```
 
-本リポジトリはNLMCの公式のものではない。NLMC本家はこちら → <https://classification.nlm.nih.gov/> 
+2つの版を比べるには，それぞれの版を別のフォルダに取り出してから読み込む。git を使わない場合は，GitHub の Tags から各版の ZIP をダウンロードして展開してもよい。
+
+```bash
+git worktree add ../nlmc-2016 2016-base
+git worktree add ../nlmc-2026w 2026-winter
+```
+
+```sql
+CREATE TABLE v2016 AS SELECT * FROM read_csv('../nlmc-2016/schedules/*.tsv', delim = '\t');
+CREATE TABLE v2026 AS SELECT * FROM read_csv('../nlmc-2026w/schedules/*.tsv', delim = '\t');
+
+-- 追加・削除・変更された行（en_2016 が NULL なら追加，en_2026 が NULL なら削除）
+SELECT number, element, a.en AS en_2016, b.en AS en_2026
+FROM v2016 a FULL JOIN v2026 b USING (number, element)
+WHERE a.en IS DISTINCT FROM b.en
+ORDER BY number, element;
+```
+
+## 元データと注意点
+
+- 2016年版: NLM が公開した2016年版の PDF の本表。行や注記の段落の分け方は，日本語版の翻訳に使ったワークブックによる（このリポジトリに日本語訳は含まない）。全行を PDF と照合している。
+- 2026年冬版: NLMC のウェブサイトの各表のページ（2026年11月30日に取得）。
+
+注意点:
+
+- 非公式のデータである。正式な内容は NLM のサイトで確認すること。
+- 2017年〜2025年の版は入っていない。2016年版と2026年冬版の差は約10年分の改訂をまとめたもので，どの版で変わったかはここからは分からない（NLM の Technical Bulletin や，記号の追加・廃止の一覧を参照）。
+- 差には，改訂ではなく表示の仕方の違いによるものも含まれる。たとえば2016年版の記号のない見出し（`QS 5-7` "Collected works (General)" の下の "By several authors" など）は現行サイトにはなく，キャプションに含まれている（"Collected works by several authors"）。範囲の見出しの記号の変化（`QS 1-132` → `QS 1-133` など）は，上記のとおりこのリポジトリで付けた記号によるもので，行の削除と追加として現れる。
+- 索引，Table G の本体，19世紀の分類表は含まない。
