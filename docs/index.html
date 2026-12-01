@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NLMC 版の比較</title>
+<style>
+:root {
+  --bg: #ffffff; --fg: #1f2328; --muted: #656d76; --line: #d0d7de; --soft: #f6f8fa;
+  --new: #1a7f37; --new-bg: #dafbe1; --gone: #cf222e; --gone-bg: #ffebe9;
+  --chg: #9a6700; --chg-bg: #fff8c5; --link: #0969da;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117; --fg: #e6edf3; --muted: #9198a1; --line: #30363d; --soft: #161b22;
+    --new: #3fb950; --new-bg: #12361f; --gone: #f85149; --gone-bg: #3d1417;
+    --chg: #d29922; --chg-bg: #3a2d0a; --link: #4493f8;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg);
+  font: 15px/1.6 system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans JP", sans-serif; }
+main { max-width: 960px; margin: 0 auto; padding: 16px; }
+h1 { font-size: 1.4rem; margin: 8px 0 4px; }
+a { color: var(--link); }
+.lead { color: var(--muted); margin: 0 0 16px; font-size: .9rem; }
+form { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: end; padding: 12px;
+  background: var(--soft); border: 1px solid var(--line); border-radius: 8px; }
+label.sel { display: flex; flex-direction: column; font-size: .8rem; color: var(--muted); }
+select { font: inherit; padding: 4px 6px; border: 1px solid var(--line); border-radius: 6px;
+  background: var(--bg); color: var(--fg); min-width: 10em; }
+.filters { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.filters label { white-space: nowrap; }
+#status { margin: 12px 0; color: var(--muted); }
+table.sum { border-collapse: collapse; width: 100%; margin: 8px 0 24px; font-variant-numeric: tabular-nums; }
+table.sum th, table.sum td { border-bottom: 1px solid var(--line); padding: 4px 8px; text-align: right; }
+table.sum th:first-child, table.sum td:first-child, table.sum td:nth-child(2) { text-align: left; }
+table.sum tfoot td { font-weight: 600; }
+table.sum td.z { color: var(--muted); }
+.badge { display: inline-block; font-size: .75rem; padding: 0 6px; border-radius: 10px; font-weight: 600;
+  white-space: nowrap; vertical-align: 1px; }
+.b-new { color: var(--new); background: var(--new-bg); }
+.b-canceled { color: var(--gone); background: var(--gone-bg); }
+.b-changed { color: var(--chg); background: var(--chg-bg); }
+.b-same { color: var(--muted); background: var(--soft); }
+h2 { font-size: 1.15rem; margin: 20px 0 4px; }
+h3.range { font-size: .95rem; margin: 20px 0 4px; padding-bottom: 2px; border-bottom: 1px solid var(--line); }
+h3.range .rk { color: var(--muted); font-weight: normal; margin-left: 6px; font-size: .85rem; }
+.item { display: grid; grid-template-columns: 9.5em 1fr; gap: 0 12px; padding: 6px 0;
+  border-bottom: 1px dashed var(--line); }
+.num { font-weight: 600; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.num .badge { display: block; width: max-content; margin-top: 2px; }
+.cap { font-weight: 600; }
+.det { margin: 2px 0 0; padding: 0; list-style: none; font-size: .92rem; }
+.det li { margin: 2px 0; }
+.det .k { color: var(--muted); font-size: .8rem; margin-right: 6px; }
+del { background: var(--gone-bg); color: var(--gone); text-decoration: line-through; }
+ins { background: var(--new-bg); color: var(--new); text-decoration: none; }
+del + ins { margin-left: 3px; }
+.none { color: var(--muted); font-style: italic; }
+footer { margin: 32px 0 16px; color: var(--muted); font-size: .85rem; }
+@media (max-width: 560px) {
+  .item { grid-template-columns: 1fr; }
+  .num .badge { display: inline-block; margin: 0 0 0 6px; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>NLMC 版の比較</h1>
+<p class="lead">NLM Classification の本表（英語原文）について，2つの版のあいだで新規・廃止・変更された分類記号を示す。非公式。正式な内容は <a href="https://classification.nlm.nih.gov/">NLM のサイト</a>で確認のこと。</p>
+
+<form id="f" onsubmit="return false">
+  <label class="sel">比べる版（旧）<select id="a"></select></label>
+  <label class="sel">比べる版（新）<select id="b"></select></label>
+  <label class="sel">表<select id="s"><option value="">全表の件数</option></select></label>
+  <div class="filters" id="filters">
+    <label><input type="checkbox" value="new" checked> 新規</label>
+    <label><input type="checkbox" value="canceled" checked> 廃止</label>
+    <label><input type="checkbox" value="changed" checked> 変更</label>
+    <label><input type="checkbox" value="same"> 変更なし</label>
+  </div>
+</form>
+
+<div id="status">読み込み中…</div>
+<div id="out"></div>
+
+<footer>
+  <p>判定は文字列の比較だけによる。</p>
+  <ul>
+    <li><b>新規</b>: 旧版になく，新版にある分類記号。</li>
+    <li><b>廃止</b>: 旧版で使われていて，新版で「[This number not used]」になった（または新版にない）分類記号。新版に NLM の注記があれば添える（移し先が書かれていることが多い）。</li>
+    <li><b>変更</b>: 両方の版にあり，キャプション・Cutter・Table G・用途・注記のどれかの文言が違う分類記号。表示の仕方が変わっただけのもの（2016年版の番号のない見出しがキャプションに取り込まれた，など）も変更として出る。</li>
+  </ul>
+  <p>比べるのは分類記号の行だけで，範囲の見出しと表の冒頭の注記は対象外。範囲の見出しは新版のものを区切りとして表示する（2026年冬版の範囲の記号はこのリポジトリで付けたもの）。データ: <a href="https://github.com/hellboy84/NLMClassification_History">NLMClassification_History</a>。Courtesy of the U.S. National Library of Medicine.</p>
+</footer>
+</main>
+
+<script>
+"use strict";
+const UNUSED = "[This number not used]";
+const ITEM_EL = /^(caption|cutter|table_g|usage|note\d+)$/;
+const LABEL = { caption: "キャプション", cutter: "Cutter", table_g: "Table G", usage: "用途" };
+const KIND = { new: "新規", canceled: "廃止", changed: "変更", same: "変更なし" };
+const $ = id => document.getElementById(id);
+const cache = {};
+let editions = [];
+
+function esc(s) {
+  return s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+}
+
+async function load(tag) {
+  if (!cache[tag]) {
+    cache[tag] = fetch(`data/${encodeURIComponent(tag)}.json`).then(r => {
+      if (!r.ok) throw new Error(`data/${tag}.json: ${r.status}`);
+      return r.json();
+    });
+  }
+  return cache[tag];
+}
+
+// rows of one schedule -> { nums: Map(number -> {el: {caption, ...}, notes: []}), order: [...], ranges, name }
+function index(rows) {
+  const nums = new Map(), order = [];
+  let name = "";
+  for (const [number, element, en] of rows || []) {
+    if (element === "schedule") name = en;
+    if (element === "range") order.push({ range: number, en });
+    if (!ITEM_EL.test(element)) continue;
+    let n = nums.get(number);
+    if (!n) { n = { el: {}, notes: [] }; nums.set(number, n); order.push({ number }); }
+    if (element.startsWith("note")) n.notes.push(en); else n.el[element] = en;
+  }
+  return { nums, order, name };
+}
+
+const used = n => n && n.el.caption !== undefined && n.el.caption !== UNUSED;
+
+function sameItem(x, y) {
+  for (const k of ["caption", "cutter", "table_g", "usage"]) if (x.el[k] !== y.el[k]) return false;
+  return x.notes.length === y.notes.length && x.notes.every((v, i) => v === y.notes[i]);
+}
+
+function kindOf(x, y) {
+  if (!x) return "new";
+  if (used(x) && !used(y)) return "canceled";
+  if (!y) return "same"; // unused in the old edition and absent in the new one
+  return sameItem(x, y) ? "same" : "changed";
+}
+
+// compare two schedules -> list of { number, kind, a, b } in the new edition's order (with range headers)
+function compare(rowsA, rowsB) {
+  const A = index(rowsA), B = index(rowsB);
+  const out = [];
+  for (const o of B.order) {
+    if (o.range !== undefined) { out.push(o); continue; }
+    const a = A.nums.get(o.number), b = B.nums.get(o.number);
+    out.push({ number: o.number, kind: kindOf(a, b), a, b });
+  }
+  const gone = [...A.nums.keys()].filter(k => !B.nums.has(k));
+  if (gone.length) {
+    out.push({ range: "", en: "新版にない分類記号" });
+    for (const k of gone) out.push({ number: k, kind: kindOf(A.nums.get(k), undefined), a: A.nums.get(k) });
+  }
+  return { items: out, name: B.name || A.name };
+}
+
+function count(items) {
+  const c = { new: 0, canceled: 0, changed: 0, same: 0 };
+  for (const it of items) if (it.kind) c[it.kind]++;
+  return c;
+}
+
+// word-level diff (LCS over words and spaces)
+function wordDiff(s, t) {
+  const a = s.split(/(\s+)/), b = t.split(/(\s+)/);
+  const n = a.length, m = b.length;
+  const L = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));
+  for (let i = n - 1; i >= 0; i--)
+    for (let j = m - 1; j >= 0; j--)
+      L[i][j] = a[i] === b[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  let i = 0, j = 0, html = "", del = "", ins = "";
+  const flush = () => {
+    if (del) html += `<del>${esc(del)}</del>`;
+    if (ins) html += `<ins>${esc(ins)}</ins>`;
+    del = ins = "";
+  };
+  while (i < n || j < m) {
+    if (i < n && j < m && a[i] === b[j]) { flush(); html += esc(a[i]); i++; j++; }
+    else if (j < m && (i === n || L[i][j + 1] >= L[i + 1][j])) { ins += b[j++]; }
+    else { del += a[i++]; }
+  }
+  flush();
+  return html;
+}
+
+// paragraph-level alignment of two note lists: unchanged paragraphs are skipped,
+// removed and added paragraphs between them are paired in order and diffed word by word
+function noteDiff(p, q) {
+  const n = p.length, m = q.length;
+  const L = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));
+  for (let i = n - 1; i >= 0; i--)
+    for (let j = m - 1; j >= 0; j--)
+      L[i][j] = p[i] === q[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  const out = [];
+  let i = 0, j = 0, dels = [], inss = [];
+  const flush = () => {
+    const k = Math.max(dels.length, inss.length);
+    for (let x = 0; x < k; x++) {
+      const d = dels[x], s = inss[x];
+      if (d !== undefined && s !== undefined) out.push(["注記", wordDiff(d, s)]);
+      else if (d !== undefined) out.push(["注記（削除）", `<del>${esc(d)}</del>`]);
+      else out.push(["注記（追加）", `<ins>${esc(s)}</ins>`]);
+    }
+    dels = []; inss = [];
+  };
+  while (i < n || j < m) {
+    if (i < n && j < m && p[i] === q[j]) { flush(); i++; j++; }
+    else if (j < m && (i === n || L[i][j + 1] >= L[i + 1][j])) inss.push(q[j++]);
+    else dels.push(p[i++]);
+  }
+  flush();
+  return out;
+}
+
+function details(it) {
+  const li = [];
+  const add = (k, html) => li.push(`<li><span class="k">${k}</span>${html}</li>`);
+  if (it.kind === "new" || it.kind === "same") {
+    const b = it.b || it.a;
+    for (const k of ["cutter", "table_g", "usage"]) if (b.el[k]) add(LABEL[k], esc(b.el[k]));
+    b.notes.forEach(v => add("注記", esc(v)));
+  } else if (it.kind === "canceled") {
+    add("新版", esc(it.b ? it.b.el.caption : "（新版になし）"));
+    if (it.b) it.b.notes.forEach(v => add("NLM の注記", esc(v)));
+  } else {
+    const { a, b } = it;
+    for (const k of ["cutter", "table_g", "usage"]) {
+      if (a.el[k] === b.el[k]) continue;
+      if (a.el[k] === undefined) add(LABEL[k] + "（追加）", `<ins>${esc(b.el[k])}</ins>`);
+      else if (b.el[k] === undefined) add(LABEL[k] + "（削除）", `<del>${esc(a.el[k])}</del>`);
+      else add(LABEL[k], wordDiff(a.el[k], b.el[k]));
+    }
+    for (const [k, html] of noteDiff(a.notes, b.notes)) add(k, html);
+  }
+  return li.length ? `<ul class="det">${li.join("")}</ul>` : "";
+}
+
+function caption(it) {
+  if (it.kind === "changed" && it.a.el.caption !== it.b.el.caption) return wordDiff(it.a.el.caption, it.b.el.caption);
+  if (it.kind === "canceled") return esc(it.a.el.caption);
+  return esc((it.b || it.a).el.caption);
+}
+
+function renderSchedule(sc, res, show) {
+  const c = count(res.items);
+  let html = `<h2>${esc(sc)} ${esc(res.name)}</h2>
+    <p>新規 ${c.new} ／ 廃止 ${c.canceled} ／ 変更 ${c.changed} ／ 変更なし ${c.same}</p>`;
+  let pendingRange = null, shown = 0;
+  for (const it of res.items) {
+    if (it.range !== undefined) { pendingRange = it; continue; }
+    if (!show.has(it.kind)) continue;
+    if (pendingRange) {
+      html += `<h3 class="range">${esc(pendingRange.en)}<span class="rk">${esc(pendingRange.range)}</span></h3>`;
+      pendingRange = null;
+    }
+    html += `<div class="item"><div class="num">${esc(it.number)}<span class="badge b-${it.kind}">${KIND[it.kind]}</span></div>
+      <div><div class="cap">${caption(it)}</div>${details(it)}</div></div>`;
+    shown++;
+  }
+  if (!shown) html += `<p class="none">該当する分類記号はない。</p>`;
+  return html;
+}
+
+function renderSummary(A, B) {
+  const tot = { new: 0, canceled: 0, changed: 0 };
+  let rows = "";
+  const codes = [...new Set([...Object.keys(A.schedules), ...Object.keys(B.schedules)])];
+  for (const sc of codes) {
+    const res = compare(A.schedules[sc], B.schedules[sc]);
+    const c = count(res.items);
+    for (const k in tot) tot[k] += c[k];
+    const td = v => `<td${v ? "" : ' class="z"'}>${v.toLocaleString()}</td>`;
+    rows += `<tr><td><a href="#" data-s="${esc(sc)}">${esc(sc)}</a></td><td>${esc(res.name)}</td>
+      ${td(c.new)}${td(c.canceled)}${td(c.changed)}${td(c.new + c.canceled + c.changed)}</tr>`;
+  }
+  const all = tot.new + tot.canceled + tot.changed;
+  return `<table class="sum"><thead><tr><th>表</th><th></th><th>新規</th><th>廃止</th><th>変更</th><th>計</th></tr></thead>
+    <tbody>${rows}</tbody><tfoot><tr><td>計</td><td></td><td>${tot.new.toLocaleString()}</td>
+    <td>${tot.canceled.toLocaleString()}</td><td>${tot.changed.toLocaleString()}</td><td>${all.toLocaleString()}</td></tr></tfoot></table>`;
+}
+
+function state() {
+  const show = [...$("filters").querySelectorAll("input:checked")].map(x => x.value);
+  return { a: $("a").value, b: $("b").value, s: $("s").value, show };
+}
+
+async function render() {
+  const st = state();
+  const q = new URLSearchParams({ a: st.a, b: st.b });
+  if (st.s) q.set("s", st.s);
+  q.set("show", st.show.join(","));
+  history.replaceState(null, "", "?" + q);
+  $("filters").style.display = st.s ? "" : "none";
+  if (st.a === st.b) { $("status").textContent = "違う版を2つ選ぶこと。"; $("out").innerHTML = ""; return; }
+  $("status").textContent = "読み込み中…";
+  try {
+    const [A, B] = await Promise.all([load(st.a), load(st.b)]);
+    const name = t => editions.find(e => e.tag === t).edition;
+    $("status").textContent = `${name(st.a)} → ${name(st.b)}`;
+    $("out").innerHTML = st.s
+      ? renderSchedule(st.s, compare(A.schedules[st.s], B.schedules[st.s]), new Set(st.show))
+      : renderSummary(A, B);
+  } catch (e) {
+    $("status").textContent = "データを読み込めなかった: " + e.message;
+  }
+}
+
+async function init() {
+  try {
+    editions = await (await fetch("data/editions.json")).json();
+  } catch (e) {
+    $("status").textContent = "データを読み込めなかった: " + e.message;
+    return;
+  }
+  const opts = editions.map(e => `<option value="${esc(e.tag)}">${esc(e.edition)}（${esc(e.published)}）</option>`).join("");
+  $("a").innerHTML = opts; $("b").innerHTML = opts;
+  const q = new URLSearchParams(location.search);
+  const has = t => editions.some(e => e.tag === t);
+  $("a").value = has(q.get("a")) ? q.get("a") : editions[0].tag;
+  $("b").value = has(q.get("b")) ? q.get("b") : editions[editions.length - 1].tag;
+  const B = await load($("b").value).catch(() => null);
+  if (B) $("s").innerHTML += Object.keys(B.schedules).map(sc => `<option>${esc(sc)}</option>`).join("");
+  if (q.get("s") && [...$("s").options].some(o => o.value === q.get("s"))) $("s").value = q.get("s");
+  if (q.has("show")) {
+    const show = new Set(q.get("show").split(","));
+    for (const x of $("filters").querySelectorAll("input")) x.checked = show.has(x.value);
+  }
+  $("f").addEventListener("change", render);
+  $("out").addEventListener("click", ev => {
+    const s = ev.target.closest("a[data-s]");
+    if (!s) return;
+    ev.preventDefault();
+    $("s").value = s.dataset.s;
+    render();
+    window.scrollTo(0, 0);
+  });
+  render();
+}
+init();
+</script>
+</body>
+</html>
