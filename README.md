@@ -10,7 +10,7 @@ Library of Medicine; the authoritative NLM Classification is at
 <https://classification.nlm.nih.gov/>. Courtesy of the U.S. National Library
 of Medicine.
 
-医学分野の代表的な分類法である米国国立医学図書館分類法（National Library of Medicine Classification，NLMC）の本表（QS–QZ，W–WZ）の英語原文を，版ごとに1コミットとして記録したリポジトリ。任意の2つの版の違いを git で確かめられる。現在は2016年版と2026年冬版を収録している。非公式のもので，NLM とは関係がない。正式な NLMC は <https://classification.nlm.nih.gov/> を参照のこと。
+医学分野の代表的な資料の分類法である米国国立医学図書館分類法（National Library of Medicine Classification，NLMC）の本表（QS–QZ，W–WZ）の英語原文を，版ごとに1コミットとして記録したリポジトリ。任意の2つの版の違いを git で確かめられる。現時点(2026年11月)では2016年版と2026年冬版を収録している。非公式のもので，NLM とは関係がない。本家 NLMC は <https://classification.nlm.nih.gov/> 参照。
 
 | タグ | 版 | 公開 |
 |---|---|---|
@@ -19,11 +19,11 @@ of Medicine.
 
 ## 経緯
 
-NLMC の[日本語翻訳版](https://kw.maruzen.co.jp/nfc/featurePage.html?requestUrl=nlmc2016_jp/)は，英語版(原版)の2016年版をもとにしている。本家 NLMC はその後も改訂を続けているが，翻訳は2016年以降行われていないので，それらの変更は日本語版には反映されていない。2026年の段階では2026年冬版（2026年1月公開）が本家の最新版で，[2016年版と比べると本表だけでも2,000以上の変更が行われていることが報告されている](https://doi.org/10.6084/m9.figshare.32908997)。今後も広がり続けるこのギャップに対してなにかできないかと思っていた。
+NLMC の[日本語翻訳版](https://kw.maruzen.co.jp/nfc/featurePage.html?requestUrl=nlmc2016_jp/)は，英語版(原版)の2016年版をもとにしている。本家 NLMC はその後も改訂を続けているが，翻訳は2016年以降行われていないので，それらの変更は日本語版には反映されていない。2026年の段階では2026年冬版(2026年1月公開)が本家の最新版で，[2016年版と比べると本表だけでも2,000以上の変更が行われていることが報告されている](https://doi.org/10.6084/m9.figshare.32908997)。今後も広がり続けるこのギャップに対してなにかできないかと思っていた。
 
-そんな折，2026年11月1日に，「[日本の全法令を git の履歴にしてみた](https://zenn.dev/koheiwada/articles/houritsu-japanese-laws-as-git)」という投稿が話題になっていた（[リポジトリはこちら](https://github.com/Kohei-Wada/houritsu)）。これを見て，これでいいじゃん，と思い，似たようなことを NLMC についてやってみたのがこのリポジトリである。
+そんな折，2026年11月1日に，「[日本の全法令を git の履歴にしてみた](https://zenn.dev/koheiwada/articles/houritsu-japanese-laws-as-git)」という投稿が話題になっていた([リポジトリはこちら](https://github.com/Kohei-Wada/houritsu))。これを見て，似たようなことを NLMC についてやってみたのがこのリポジトリである。
 
-日本では現行の2016年版と，その後の版とを比較できるように，まずは2026年冬版の本表をコミットした。なお英語版を収録しており，日本語版は収録していない(日本語版の権利は日本医学図書館協会にある？と思われるので)。(2026年11月)
+日本では現行の2016年版と，その後の版とを比較できるように，まずは2016年版と2026年冬版を収録した。なお英語版を収録しており，日本語版は収録していない(日本語版の権利は日本医学図書館協会にある？と思われるので)。(2026年11月)
 
 ## 2016年版と2026年冬版の差を見る
 
@@ -33,9 +33,9 @@ NLMC の[日本語翻訳版](https://kw.maruzen.co.jp/nfc/featurePage.html?reque
 
 ## データの構成
 
-`schedules/<表の記号>.tsv` に1表1ファイル（`QS.tsv` … `WZ.tsv`）。UTF-8，タブ区切りで，1行目は列名（`number`，`element`，`en`）。
+`schedules/<分類記号>.tsv` に1表1ファイル（`QS.tsv` … `WZ.tsv`）。UTF-8，タブ区切りで，1行目は列名（`number`，`element`，`en`）。
 
-1つの分類記号の情報（キャプション，注記，Table G など）を要素ごとに別の行に分けた縦持ちの形にしている。注記の1段落が変われば，diff でもその1行だけが変わる。`number` と `element` の組でファイル内の行が1つに決まり，行は原版の表の順に並んでいる。
+分類番号ごとに並んでいる。分類番号に紐づく情報（キャプション，注記，Table G など）を各1行で表した**縦持ち**の形にしている。差分(diff)として，分類番号のどの情報が変化したかがすぐ分かるようにである。また，横持ちにすると，沢山の情報が紐づいている少数の分類番号に引きづられて，空白ばかりの表が右に長く広がってしまうためである。
 
 | number | element | en |
 |---|---|---|
@@ -58,17 +58,16 @@ NLMC の[日本語翻訳版](https://kw.maruzen.co.jp/nfc/featurePage.html?reque
 | `usage` | `Monographs and Serials` または `Serials and serial analytics only` |
 | `note1` … | 注記（1段落1行） |
 
-フィールドの中にタブ，改行，二重引用符は含まないので，表計算ソフト，R，Python，DuckDB などでそのまま読める。
+フィールドの中にタブ，改行，二重引用符は含まないので，表計算ソフト，R，Python，DuckDB などでそのまま扱うことができる。
 
 ## 元データとの違い
 
 文言は NLM の表示のまま（NLM 側の誤字なども直していない）。形式は次の点を変えている。
 
-- キャプション末尾の「(Table G)」「(Cutter from …)」などは別の行に分けた。
-- Table G と用途の表示は，版による書き方の違い（2016年版は "(Table G)" "(Used for both monographs and serials)"，現行サイトは "(Table-G)" "(Monographs and Serials)"）が差に出ないよう，決まった値（`Table G`，`Monographs and Serials` など）で記録した。
-- 範囲の見出しの記号（`QS 1-132` など）は，2016年版は表のアウトラインのもの。現行サイトには範囲の記号が表示されないので，2026年冬版では，見出しの文言が2016年版と同じでその範囲に収まれば2016年版の記号を引き継ぎ，そうでなければ見出しの下の分類記号から範囲を作った（`sources/2026-winter/ranges.tsv`）。
+- キャプション末尾の「(Table G)」「(Cutter from …)」などは別の行に分けている。
+- Table G や usage の文言は，内容的には同じ意味でも版によって書き方が異なるので，（ "Table G" → "Table-G", "Used for both monographs and serials" → "Monographs and Serials"）決まった値（`Table G`，`Monographs and Serials` など）で記録した。
+- 範囲の見出しの番号（`QS 1-132` など）は，2016年版は元データにあるものを利用している。ただ，いつの頃からかこの範囲表示は本家ではされなくなってしまったので，2026年冬版では，実際の見出しが表す範囲を分類番号に基づいて作った（`sources/2026-winter/ranges.tsv`）。
 - 使われていない記号は角括弧なしで書き，キャプションを `[This number not used]` とした。
-- 現行サイトの "W 1" … "W 9" は，PDF版の表記に合わせて W1 … W9 と書いた。
 - 段落の中の改行は空白に置き換え，行頭の黒丸や連続した空白は除いた。
 
 ## git で比べる
@@ -132,12 +131,12 @@ ORDER BY number, element;
 
 ## 元データと注意点
 
-- 2016年版: NLM が公開した2016年版の PDF の本表。行や注記の段落の分け方は，日本語版の翻訳に使ったワークブックによる（このリポジトリに日本語訳は含まない）。全行を PDF と照合している。
+元データ: 
+
+- 2016年版: NLM が公開した2016年版の PDF の本表。
 - 2026年冬版: NLMC のウェブサイトの各表のページ（2026年11月30日に取得）。
 
 注意点:
 
-- 非公式のデータである。正式な内容は NLM のサイトで確認すること。
-- 2017年〜2025年の版は入っていない。2016年版と2026年冬版の差は約10年分の改訂をまとめたもので，どの版で変わったかはここからは分からない（NLM の Technical Bulletin や，記号の追加・廃止の一覧を参照）。
-- 差には，改訂ではなく表示の仕方の違いによるものも含まれる。たとえば2016年版の記号のない見出し（`QS 5-7` "Collected works (General)" の下の "By several authors" など）は現行サイトにはなく，キャプションに含まれている（"Collected works by several authors"）。範囲の見出しの記号の変化（`QS 1-132` → `QS 1-133` など）は，上記のとおりこのリポジトリで付けた記号によるもので，行の削除と追加として現れる。
+- 非公式の取り組みである。正式な内容は NLM のサイトで確認すること。
 - 索引，Table G の本体，19世紀の分類表は含まない。
