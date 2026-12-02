@@ -94,10 +94,9 @@ footer { margin: 32px 0 16px; color: var(--muted); font-size: .85rem; }
   <p>判定は文字列の比較による。</p>
   <ul>
     <li><b>新規</b>: 新版で新しく使われるようになった分類記号。</li>
-    <li><b>廃止</b>: 新版で使われなくなった分類記号。移し先は新版の注記に書かれていることが多い。</li>
+    <li><b>廃止</b>: 新版で使われなくなった分類記号。移動先は注記に書かれていることが多い。</li>
     <li><b>変更</b>: キャプションや注記などの文言が変わった分類記号。見せ方が変わっただけのものも含む。</li>
   </ul>
-  <p>キャプションの下の小さな文字は，上位の分類記号のキャプション（直上のものから順）。</p>
   <p>データ: <a href="https://github.com/hellboy84/NLMClassification_History">NLMClassification_History</a>。Courtesy of the U.S. National Library of Medicine.</p>
 </footer>
 </main>
@@ -281,7 +280,7 @@ function upLine(it) {
   const x = it.kind === "canceled" ? it.a : (it.b || it.a);
   if (!x.up.length) return "";
   const one = u => u.en === UNUSED ? `${esc(u.number)} ${esc(u.en)}` : `<span title="${esc(u.number)}">${esc(u.en)}</span>`;
-  return `<div class="up">${x.up.map(one).join(" &lt; ")}</div>`;
+  return `<div class="up">${x.up.map(u => "&lt; " + one(u)).join(" ")}</div>`;
 }
 
 function renderSchedule(sc, res, show) {
