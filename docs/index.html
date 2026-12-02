@@ -5,16 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NLMC 版の比較</title>
 <style>
+/* Colours: added = blue, removed = red with strike-through, changed = yellow; no green,
+   so that red-green colour blindness does not hide the difference. */
 :root {
   --bg: #ffffff; --fg: #1f2328; --muted: #656d76; --line: #d0d7de; --soft: #f6f8fa;
-  --new: #1a7f37; --new-bg: #dafbe1; --gone: #cf222e; --gone-bg: #ffebe9;
-  --chg: #9a6700; --chg-bg: #fff8c5; --link: #0969da;
+  --new: #0a4f8f; --new-bg: #d6ebff; --gone: #cf222e; --gone-bg: #ffebe9;
+  --chg: #3d3300; --chg-bg: #fbe76a; --link: #0969da;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #0d1117; --fg: #e6edf3; --muted: #9198a1; --line: #30363d; --soft: #161b22;
-    --new: #3fb950; --new-bg: #12361f; --gone: #f85149; --gone-bg: #3d1417;
-    --chg: #d29922; --chg-bg: #3a2d0a; --link: #4493f8;
+    --new: #9ccfff; --new-bg: #0e3157; --gone: #f85149; --gone-bg: #3d1417;
+    --chg: #1f1a00; --chg-bg: #e3cf4a; --link: #4493f8;
   }
 }
 * { box-sizing: border-box; }
