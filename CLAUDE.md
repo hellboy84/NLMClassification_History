@@ -277,10 +277,11 @@ Add the trailer `Added: <date>` and record the edition in `editions.tsv` with
   force pushing, or creating releases or tags other than edition tags.
 - If a source cannot be fetched or does not pass the checks, stop and report
   instead of guessing.
-- Never tell things apart by colour alone, and never by red against green (or
-  brown), in the comparison page, charts or images. In diffs, added text is
-  blue and removed text red with a strike-through; give every colour a
-  non-colour cue as well (strike-through, a label).
+- Keep the comparison page, charts and images readable for people with
+  red-green colour vision deficiency: never tell things apart by colour alone,
+  and never by red against green (or brown). Any colours will do (for example,
+  added text blue and removed text red with a strike-through), as long as each
+  has a non-colour cue as well (strike-through, a label).
 
 ## Rights and credit
 
