@@ -36,6 +36,8 @@ Edition). The parser stops with an error when one of them does not hold.
   Outline page) and no headings without a number.
 
 Mapping to rows (CLAUDE.md, "Data format"):
+- Columns: number, element, level, content. level is set on caption rows only:
+  the indentation class of the caption's div ("" = 1, ml-3 = 2, ... ml-11 = 6).
 - Text is taken as a browser shows it: tags dropped (link text kept), all
   whitespace (including no-break spaces) collapsed to one space. Each <p>, list
   item or line break (<br>) ends a paragraph; empty paragraphs are skipped.
@@ -63,6 +65,8 @@ USAGE = {"(Monographs and Serials)": "Monographs and Serials",
          "(Serials and serial analytics only)": "Serials and serial analytics only"}
 TABLE_G = re.compile(r"\s*\(\s*(Not\s+)?Table[\s-]*G\s*\)$")
 CUTTER = re.compile(r"\s*(\(Cutter [^()]*\))$")
+HEADER = ["number", "element", "level", "content"]
+# indentation class of the caption's div -> level (caption rows only)
 LEVELS = {"": 1, "ml-3": 2, "ml-5": 3, "ml-7": 4, "ml-9": 5, "ml-11": 6}
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
 BLOCK = {"p", "li", "ul", "ol", "div", "br", "h1", "h2", "h3", "h4", "h5", "h6", "table", "tr", "td"}
@@ -227,19 +231,19 @@ def class_entry(sc, row):
     if "Table" in caption and re.search(r"Table[\s-]*G", caption):
         raise PageError(f"{number}: Table G inside the caption: {caption!r}")
     number = nlm_number(sc, number)
-    rows.append((number, "caption", caption))
-    rows += [(number, e, v) for e, v in extra]
+    rows.append((number, "caption", str(LEVELS[" ".join(inner[0].classes)]), caption))
+    rows += [(number, e, "", v) for e, v in extra]
     for lab in labels:
         if lab not in USAGE:
             raise PageError(f"{number}: unknown label {lab!r} under the caption")
-        rows.append((number, "usage", USAGE[lab]))
+        rows.append((number, "usage", "", USAGE[lab]))
     k = 0
     for o in others:
         if o.tag != "small":
             raise PageError(f"{number}: <{o.tag}> after the caption, expected <small>")
         for p in blocks(o):
             k += 1
-            rows.append((number, f"note{k}", p))
+            rows.append((number, f"note{k}", "", p))
     return number, rows
 
 
@@ -339,10 +343,14 @@ def assign_range_keys(sc, items, previous):
 
 
 def read_tsv(path):
+    """The previous edition's rows as (number, element, content)."""
     if not os.path.exists(path):
         return []
     with open(path, encoding="utf-8") as f:
-        return [tuple(r) for r in csv.reader(f, delimiter="\t")][1:]
+        rows = list(csv.reader(f, delimiter="\t", quoting=csv.QUOTE_NONE))
+    if rows[0] != HEADER:
+        sys.exit(f"{path}: unexpected header {rows[0]}")
+    return [(r[0], r[1], r[3]) for r in rows[1:]]
 
 
 def write_tsv(path, header, rows):
@@ -369,11 +377,11 @@ def main(argv):
         rows = []
         for kind, key, a, b in items:
             if kind == "schedule":
-                rows.append((sc, "schedule", a))
-                rows += [(sc, f"schedule.note{k}", p) for k, p in enumerate(b, 1)]
+                rows.append((sc, "schedule", "", a))
+                rows += [(sc, f"schedule.note{k}", "", p) for k, p in enumerate(b, 1)]
             elif kind == "range":
-                rows.append((key, "range", a))
-                rows += [(key, f"range.note{k}", p) for k, p in enumerate(b, 1)]
+                rows.append((key, "range", "", a))
+                rows += [(key, f"range.note{k}", "", p) for k, p in enumerate(b, 1)]
             else:
                 rows += a
         keys = [(r[0], r[1]) for r in rows]
@@ -384,7 +392,7 @@ def main(argv):
     if len(editions) != 1:
         sys.exit(f"the pages name different editions: {sorted(editions)}")
     for sc, rows in out.items():
-        write_tsv(os.path.join(ROOT, "schedules", f"{sc}.tsv"), ["number", "element", "en"], rows)
+        write_tsv(os.path.join(ROOT, "schedules", f"{sc}.tsv"), HEADER, rows)
     if tag:
         d = os.path.join(ROOT, "sources", tag)
         os.makedirs(d, exist_ok=True)

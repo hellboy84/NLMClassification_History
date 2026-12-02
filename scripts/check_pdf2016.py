@@ -95,8 +95,8 @@ def main(pdf):
     for f in sorted(glob.glob(os.path.join(ROOT, "schedules", "*.tsv"))):
         sc = os.path.basename(f)[:-4]
         rows = list(csv.DictReader(open(f, encoding="utf-8"), delimiter="\t"))
-        headings = [r["en"] for r in rows if r["element"].split(".")[0] in ("range", "subheading")]
-        heading_notes = [r["en"] for r in rows if r["element"].startswith(("range.", "subheading.", "schedule."))]
+        headings = [r["content"] for r in rows if r["element"].split(".")[0] in ("range", "subheading")]
+        heading_notes = [r["content"] for r in rows if r["element"].startswith(("range.", "subheading.", "schedule."))]
 
         hb = blocks.get("@" + sc)
         if hb is None:
@@ -105,10 +105,10 @@ def main(pdf):
             rest = hb
             for r in rows:
                 if r["element"].startswith("schedule"):
-                    if r["en"] in rest:
-                        rest = rest.replace(r["en"], " ", 1)
+                    if r["content"] in rest:
+                        rest = rest.replace(r["content"], " ", 1)
                     else:
-                        problems.append((sc, r["number"], r["element"], "schedule header text differs", r["en"], ""))
+                        problems.append((sc, r["number"], r["element"], "schedule header text differs", r["content"], ""))
             for h in sorted(headings, key=len, reverse=True):
                 rest = rest.replace(h, " ")
             rest = norm(re.sub(r"\b" + SC + r" ?\d+(?:\.\d+)?(?:-\d+(?:\.\d+)?)?", " ", rest))
@@ -116,12 +116,12 @@ def main(pdf):
                 problems.append((sc, sc, "-", "text at the start of the schedule not in the data", "", rest[:300]))
 
         for r in rows:
-            if r["element"].split(".")[0] in ("range", "subheading") and r["en"] not in whole.get(sc, ""):
-                problems.append((sc, r["number"], r["element"], "header or header note not in the PDF", r["en"], ""))
+            if r["element"].split(".")[0] in ("range", "subheading") and r["content"] not in whole.get(sc, ""):
+                problems.append((sc, r["number"], r["element"], "header or header note not in the PDF", r["content"], ""))
 
         by = {}
         for r in rows:
-            by.setdefault(r["number"], {})[r["element"]] = r["en"]
+            by.setdefault(r["number"], {})[r["element"]] = r["content"]
         for n, els in by.items():
             if "caption" not in els:
                 continue

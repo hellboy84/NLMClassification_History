@@ -11,7 +11,9 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-HEADER = ["number", "element", "en"]
+HEADER = ["number", "element", "level", "content"]
+# rows that carry a level (a positive integer); every other row leaves it empty
+LEVELLED = {"caption", "subheading"}
 FIXED = {"table_g": {"Table G", "Not Table G"},
          "usage": {"Monographs and Serials", "Serials and serial analytics only"}}
 # order of the elements of one class number
@@ -35,10 +37,14 @@ def check_file(path):
     seen, groups, order = set(), {}, []
     for i, line in enumerate(lines[1:], 2):
         f = line.split("\t")
-        if len(f) != 3:
+        if len(f) != 4:
             errors.append(f"line {i}: {len(f)} fields")
             continue
-        number, element, en = f
+        number, element, level, en = f
+        if element in LEVELLED and not re.fullmatch(r"[1-9]\d*", level):
+            errors.append(f"line {i}: {element} needs a level (1, 2, ...), not {level!r}")
+        if element not in LEVELLED and level:
+            errors.append(f"line {i}: level set on a {element} row")
         if not en or en != en.strip() or "  " in en:
             errors.append(f"line {i}: empty text or extra spaces")
         if not re.fullmatch(re.escape(sc) + r"( ?\S+)?", number):

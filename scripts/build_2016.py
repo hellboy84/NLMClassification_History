@@ -11,7 +11,7 @@ Usage (from the repository root):
     python3 -I scripts/build_2016.py raw/2016/xlsx
 
 Writes:
-    schedules/<schedule>.tsv         number, element, en
+    schedules/<schedule>.tsv         number, element, level, content
     sources/2016/structure.tsv       structural fixes made while reading the workbooks
     sources/2016/characters.tsv      characters tidied in the English text (before/after)
 
@@ -287,7 +287,10 @@ def read_workbook(path):
         extra = []
         if it["kind"] == "caption":
             text, extra = split_caption(text)
-        recs = [[it["key"], it["kind"], text]] + [[it["key"], e, v] for e, v in extra]
+        # level: the indentation of a caption or subheading, from the column
+        # holding its English (B = 1 ... H = 7); empty for every other row
+        lv = str(it["lv"]) if it["kind"] in ("caption", "subheading") else ""
+        recs = [[it["key"], it["kind"], lv, text]] + [[it["key"], e, "", v] for e, v in extra]
         pre = "" if it["kind"] == "caption" else it["kind"] + "."
         k = 0
         notes = list(it["notes"])
@@ -307,11 +310,11 @@ def read_workbook(path):
                 joined.append(p)
         for p in joined:
             p = tidy(p, sc, f"{it['key']} note")
-            if p == USAGE_2016 and k == 0 and not any(e == "usage" for _, e, _ in recs):
-                recs.append([it["key"], "usage", USAGE])
+            if p == USAGE_2016 and k == 0 and not any(r[1] == "usage" for r in recs):
+                recs.append([it["key"], "usage", "", USAGE])
             else:
                 k += 1
-                recs.append([it["key"], f"{pre}note{k}", p])
+                recs.append([it["key"], f"{pre}note{k}", "", p])
         rows += recs
     return sc, rows, issues
 
@@ -321,7 +324,10 @@ def schedule_of(number):
 
 
 def apply_corrections(data, path):
-    """Apply sources/2016/corrections.tsv. Every line must apply exactly once."""
+    """Apply sources/2016/corrections.tsv. Every line must apply exactly once.
+
+    Actions: set (the content), level (the level), delete, add (a row with
+    the given level and content after the anchor row)."""
     lines = open(path, encoding="utf-8").read().splitlines()
     head = lines[0].split("\t")
     for line in lines[1:]:
@@ -331,9 +337,15 @@ def apply_corrections(data, path):
         if c["action"] == "set":
             if len(idx) != 1:
                 raise SystemExit(f"correction: no single row {c['number']} {c['element']}")
-            if rows[idx[0]][2] == c["en"]:
+            if rows[idx[0]][3] == c["content"]:
                 raise SystemExit(f"correction: {c['number']} {c['element']} already has this text")
-            rows[idx[0]][2] = c["en"]
+            rows[idx[0]][3] = c["content"]
+        elif c["action"] == "level":
+            if len(idx) != 1:
+                raise SystemExit(f"correction: no single row {c['number']} {c['element']}")
+            if rows[idx[0]][2] == c["level"] or not c["level"].isdigit():
+                raise SystemExit(f"correction: {c['number']} {c['element']}: level {c['level']!r} already set or not a number")
+            rows[idx[0]][2] = c["level"]
         elif c["action"] == "delete":
             if len(idx) != 1:
                 raise SystemExit(f"correction: no single row {c['number']} {c['element']}")
@@ -345,7 +357,7 @@ def apply_corrections(data, path):
             at = [i for i, r in enumerate(rows) if r[0] == c["after_number"] and r[1] == c["after_element"]]
             if len(at) != 1:
                 raise SystemExit(f"correction: anchor {c['after_number']} {c['after_element']} not found")
-            rows.insert(at[0] + 1, [c["number"], c["element"], c["en"]])
+            rows.insert(at[0] + 1, [c["number"], c["element"], c["level"], c["content"]])
         else:
             raise SystemExit(f"correction: unknown action {c['action']}")
 
@@ -385,7 +397,7 @@ def main(src):
         dup = {k for k in keys if keys.count(k) > 1}
         if dup:
             raise SystemExit(f"{sc}: duplicate keys {sorted(dup)}")
-        write_tsv(os.path.join(ROOT, "schedules", f"{sc}.tsv"), ["number", "element", "en"], rows)
+        write_tsv(os.path.join(ROOT, "schedules", f"{sc}.tsv"), ["number", "element", "level", "content"], rows)
         total += len(rows)
     write_tsv(os.path.join(ROOT, "sources", "2016", "structure.tsv"), ["schedule", "where", "text", "what"],
               [[str(c).replace("\t", " ") for c in x] for x in issues])

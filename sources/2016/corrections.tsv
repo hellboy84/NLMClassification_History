@@ -1,47 +1,53 @@
-number	element	action	en	after_number	after_element	reason
-QS	schedule.note1	set	Classify here general works on normal human anatomy. Works that treat men, women, or children separately are classed here.			workbook: "classified here"
-QV 722.1	caption	set	General Coverage			workbook: "General coverage"
-QX 565	caption	set	Hymenoptera (Bees. Wasps. Ants)			workbook: "c (Bees. Wasps. Ants)"
-QZ 21	caption	set	Pathology and oncology as professions. Ethics. Peer review			workbook: "as a profession"
-QZ 42	caption	set	Iatrogenic disease (General). Medication errors			workbook lacks ". Medication errors"
-QZ 42	note1	delete				not in the 2016 PDF (workbook: "Classify works with emphasis on drug action in QV 38.")
-QZ 140	caption	set	Pathologic processes (General)			workbook: "Pathologic Processes"
-QZ 160	caption	set	Physiological stress			workbook: "Stress, Physiological"
-QZ 180	caption	set	Degenerative processes			workbook has a final period
-W 20.55.T7	caption	set	Translational medical research			workbook: "Translational research"
-W 32	caption	set	Laws (General)			workbook lacks "(General)"
-WA 295	note1	set	Works on preparedness, response, and rescue in major public health emergencies are classified here. Classify disaster planning in hospitals in WX 185. Classify hospital emergency service in WX 215.			workbook: "WX 186"
-WA 305	note1	set	Classify works on particular diseases in WM. Cf. WM 105 for general works on mental health.			workbook: "WM 101"
-WA 400-495	range	set	Occupational Medicine, Health, and Hygiene			workbook lacks the comma after "Health"
-WA 475	caption	set	Occupational fatigue			workbook adds "and its prevention"
-WA 485	caption	set	Occupational accidents and injuries. Safety equipment (General or not elsewhere classified)			workbook: "Occupational accidents. Safety equipment"
-WA 485	note1	add	Classify works on particular injuries by system.	WA 485	caption	note missing in the workbook
-WB 346	caption	add	Cutaneous	WB 344	caption	number missing in the workbook
-WB 480	caption	set	Ultraviolet therapy. Heliotherapy. Light therapy			workbook: "Hellotherapy"
-WB 495	caption	set	Electric stimulation therapy. Magnetic field therapy			workbook lacks ". Magnetic field therapy"
-WD	schedule.note1	set	The WD schedule consists of a series of sections which deal with subjects that cannot be readily integrated into other schedules because of the underlying framework of the Classification.			workbook: "small tables"
-WD	schedule.note2	set	Classify works on history of societies in the general number for each section.			workbook: "history or societies ... each table"
-WD 210	note1	set	Classify works on weight reduction diets here or in WD 212 below.			workbook: "weight reducing diets"
-WE 700	caption	set	Head and neck			workbook: "Head and Neck"
-WE 730	caption	set	Congenital abnormalities			workbook: "Congenital anomalies"
-WF	schedule.note1	set	Classify general works on the respiratory system and its diseases in children in WS 280			the PDF has no final period
-WF 1	note1	set	Includes membership lists issued serially or separately. Classify directories in WF 22; Classify annual reports, journals, etc. in W1. For academies and institutes, see WF 23-24.			punctuation as in the PDF ("WF 22;")
-WF 18.2	note1	set	Classify here educational materials, e.g., outlines, questions and answers, programmed instruction, computer-assisted instruction, etc., regardless of format. Classify textbooks, regardless of format, by subject.			workbook: "e. g. ," and "etc. ,"
-WF 19	note1	set	Include here works on the history of schools. Classify courses of study, college catalogs, etc., in W 19.5.			workbook: "etc. ,"
-WF 150	note1	set	Classify localized reactions with organs affected, e.g., Hay fever in WV 335.			workbook: "e. g. ,"
-WF 250	note1	set	(e.g., BCG vaccine)			workbook: "e. g. ,"
-WF 668	note1	set	(e.g., Pneumonectomy)			workbook: "e. g. ,"
-WF 805	note1	set	(e.g., Hiccup)			workbook: "e. g. ,"
-WF 970	note1	set	Classify here works on two or more systems within the thoracic cavity, e.g., on respiratory and cardiovascular systems. Classify works on the skeletal portion of the thorax in WE 715.			workbook: "e. g. ,"
-WG 1	note1	set	Includes membership lists issued serially or separately. Classify directories in WG 22.; Classify annual reports, journals, etc. in W1. For academies and institutes, see WG 23-24.			punctuation as in the PDF ("WG 22.;")
-WG 120-170	range	set	Cardiovascular Diseases, Diagnosis, and Therapeutics			workbook lacks the comma after "Diagnosis"
-WG 280	note1	set	Classify material on myocardial infarction in WG 310.			workbook: "myocardial infarct"
-WJ 141	caption	set	Examination. Diagnosis. Diagnostic methods. Monitoring(General)			no space before "(General)" in the PDF and in the 2015 HTML
-WL 19	table_g	add	Table G	WL 19	caption	workbook lacks "(Table G)"
-WL 141.5.M22	caption	add	Magnetic resonance spectroscopy	WL 141.5.M2	caption	number missing in the workbook
-WL 348	caption	set	Brain diseases (General or not elsewhere classified)			workbook lacks "(General or not elsewhere classified)"
-WS 115	note1	set	Classify here general works on nutritional requirements and nutrition disorders of children covering the full age range from birth through adolescence, and on adolescents alone. Classify works on infants alone in WS 120-125, and on children ages 2-12 in WS 130. Classify eating disorders regardless of age group in WM 175.			workbook lacks "in" before "WS 130"
-WV 19	table_g	add	Table G	WV 19	caption	workbook lacks "(Table G)"
-WW	schedule.note1	set	Classify works on ophthalmic nursing and nursing of patients with specific ophthalmic diseases in WY 157.6.			workbook: "WY 158"
-WX 19	table_g	add	Table G	WX 19	caption	workbook lacks "(Table G)"
-WZ 313	caption	set	Biographical clinics (Diagnosis of diseases or psychological conditions of famous persons)			workbook has a period before the Cutter instruction
+number	element	action	level	content	after_number	after_element	reason
+QS	schedule.note1	set		Classify here general works on normal human anatomy. Works that treat men, women, or children separately are classed here.			workbook: "classified here"
+QV 722.1	caption	set		General Coverage			workbook: "General coverage"
+QX 565	caption	set		Hymenoptera (Bees. Wasps. Ants)			workbook: "c (Bees. Wasps. Ants)"
+QZ 21	caption	set		Pathology and oncology as professions. Ethics. Peer review			workbook: "as a profession"
+QZ 42	caption	set		Iatrogenic disease (General). Medication errors			workbook lacks ". Medication errors"
+QZ 42	note1	delete					not in the 2016 PDF (workbook: "Classify works with emphasis on drug action in QV 38.")
+QZ 140	caption	set		Pathologic processes (General)			workbook: "Pathologic Processes"
+QZ 160	caption	set		Physiological stress			workbook: "Stress, Physiological"
+QZ 180	caption	set		Degenerative processes			workbook has a final period
+W 20.55.T7	caption	set		Translational medical research			workbook: "Translational research"
+W 32	caption	set		Laws (General)			workbook lacks "(General)"
+WA 295	note1	set		Works on preparedness, response, and rescue in major public health emergencies are classified here. Classify disaster planning in hospitals in WX 185. Classify hospital emergency service in WX 215.			workbook: "WX 186"
+WA 305	note1	set		Classify works on particular diseases in WM. Cf. WM 105 for general works on mental health.			workbook: "WM 101"
+WA 400-495	range	set		Occupational Medicine, Health, and Hygiene			workbook lacks the comma after "Health"
+WA 475	caption	set		Occupational fatigue			workbook adds "and its prevention"
+WA 485	caption	set		Occupational accidents and injuries. Safety equipment (General or not elsewhere classified)			workbook: "Occupational accidents. Safety equipment"
+WA 485	note1	add		Classify works on particular injuries by system.	WA 485	caption	note missing in the workbook
+WB 346	caption	add	2	Cutaneous	WB 344	caption	number missing in the workbook
+WB 480	caption	set		Ultraviolet therapy. Heliotherapy. Light therapy			workbook: "Hellotherapy"
+WB 495	caption	set		Electric stimulation therapy. Magnetic field therapy			workbook lacks ". Magnetic field therapy"
+WD	schedule.note1	set		The WD schedule consists of a series of sections which deal with subjects that cannot be readily integrated into other schedules because of the underlying framework of the Classification.			workbook: "small tables"
+WD	schedule.note2	set		Classify works on history of societies in the general number for each section.			workbook: "history or societies ... each table"
+WD 210	note1	set		Classify works on weight reduction diets here or in WD 212 below.			workbook: "weight reducing diets"
+WE 700	caption	set		Head and neck			workbook: "Head and Neck"
+WE 730	caption	set		Congenital abnormalities			workbook: "Congenital anomalies"
+WF	schedule.note1	set		Classify general works on the respiratory system and its diseases in children in WS 280			the PDF has no final period
+WF 1	note1	set		Includes membership lists issued serially or separately. Classify directories in WF 22; Classify annual reports, journals, etc. in W1. For academies and institutes, see WF 23-24.			punctuation as in the PDF ("WF 22;")
+WF 18.2	note1	set		Classify here educational materials, e.g., outlines, questions and answers, programmed instruction, computer-assisted instruction, etc., regardless of format. Classify textbooks, regardless of format, by subject.			workbook: "e. g. ," and "etc. ,"
+WF 19	note1	set		Include here works on the history of schools. Classify courses of study, college catalogs, etc., in W 19.5.			workbook: "etc. ,"
+WF 150	note1	set		Classify localized reactions with organs affected, e.g., Hay fever in WV 335.			workbook: "e. g. ,"
+WF 250	note1	set		(e.g., BCG vaccine)			workbook: "e. g. ,"
+WF 668	note1	set		(e.g., Pneumonectomy)			workbook: "e. g. ,"
+WF 805	note1	set		(e.g., Hiccup)			workbook: "e. g. ,"
+WF 970	note1	set		Classify here works on two or more systems within the thoracic cavity, e.g., on respiratory and cardiovascular systems. Classify works on the skeletal portion of the thorax in WE 715.			workbook: "e. g. ,"
+WG 1	note1	set		Includes membership lists issued serially or separately. Classify directories in WG 22.; Classify annual reports, journals, etc. in W1. For academies and institutes, see WG 23-24.			punctuation as in the PDF ("WG 22.;")
+WG 120-170	range	set		Cardiovascular Diseases, Diagnosis, and Therapeutics			workbook lacks the comma after "Diagnosis"
+WG 280	note1	set		Classify material on myocardial infarction in WG 310.			workbook: "myocardial infarct"
+WJ 141	caption	set		Examination. Diagnosis. Diagnostic methods. Monitoring(General)			no space before "(General)" in the PDF and in the 2015 HTML
+WL 19	table_g	add		Table G	WL 19	caption	workbook lacks "(Table G)"
+WL 141.5.M22	caption	add	3	Magnetic resonance spectroscopy	WL 141.5.M2	caption	number missing in the workbook
+WL 348	caption	set		Brain diseases (General or not elsewhere classified)			workbook lacks "(General or not elsewhere classified)"
+WS 115	note1	set		Classify here general works on nutritional requirements and nutrition disorders of children covering the full age range from birth through adolescence, and on adolescents alone. Classify works on infants alone in WS 120-125, and on children ages 2-12 in WS 130. Classify eating disorders regardless of age group in WM 175.			workbook lacks "in" before "WS 130"
+WV 19	table_g	add		Table G	WV 19	caption	workbook lacks "(Table G)"
+WW	schedule.note1	set		Classify works on ophthalmic nursing and nursing of patients with specific ophthalmic diseases in WY 157.6.			workbook: "WY 158"
+WX 19	table_g	add		Table G	WX 19	caption	workbook lacks "(Table G)"
+WZ 313	caption	set		Biographical clinics (Diagnosis of diseases or psychological conditions of famous persons)			workbook has a period before the Cutter instruction
+QU 22.1	caption	level	2				workbook level differs from the indentation in the PDF
+WG 22.1	caption	level	2				workbook level differs from the indentation in the PDF
+WU 19.1	caption	level	2				workbook level differs from the indentation in the PDF
+WV 19.1	caption	level	2				workbook level differs from the indentation in the PDF
+WB 55.F3	caption	level	1				workbook level differs from the indentation in the PDF
+WB 55.U5	caption	level	1				workbook level differs from the indentation in the PDF
