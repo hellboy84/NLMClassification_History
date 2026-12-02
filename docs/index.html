@@ -59,6 +59,7 @@ del { background: var(--gone-bg); color: var(--gone); text-decoration: line-thro
 ins { background: var(--new-bg); color: var(--new); text-decoration: none; }
 del + ins { margin-left: 3px; }
 .none { color: var(--muted); font-style: italic; }
+.up { color: var(--muted); font-size: .8rem; line-height: 1.4; margin-top: 1px; }
 footer { margin: 32px 0 16px; color: var(--muted); font-size: .85rem; }
 @media (max-width: 560px) {
   .item { grid-template-columns: 1fr; }
@@ -93,6 +94,7 @@ footer { margin: 32px 0 16px; color: var(--muted); font-size: .85rem; }
     <li><b>廃止</b>: 旧版で使われていて，新版で「[This number not used]」になった（または新版にない）分類記号。新版の注記があれば添える（移し先が書かれていることが多い）。</li>
     <li><b>変更</b>: 両方の版にあり，キャプション・Cutter・Table G・用途・注記のどれかの文言が違う分類記号。表示の仕方が変わっただけのもの（2016年版の番号のない見出しがキャプションに取り込まれた，など）も変更として出る。</li>
   </ul>
+  <p>キャプションの下の小さな文字は上位の分類記号のキャプションで，直上のものから順に「&lt;」でつないだもの。字下げの段数から機械的に求めた（廃止は旧版，それ以外は新版による）。使われていない記号が上位にある場合は記号を添える。</p>
   <p>比べるのは分類記号の行だけで，範囲の見出しと表の冒頭の注記は対象外。範囲の見出しは新版のものを区切りとして表示する（2026年冬版の範囲の記号はこのリポジトリで付けたもの）。データ: <a href="https://github.com/hellboy84/NLMClassification_History">NLMClassification_History</a>。Courtesy of the U.S. National Library of Medicine.</p>
 </footer>
 </main>
@@ -121,16 +123,25 @@ async function load(tag) {
   return cache[tag];
 }
 
-// rows of one schedule -> { nums: Map(number -> {el: {caption, ...}, notes: []}), order: [...], ranges, name }
+// rows of one schedule -> { nums: Map(number -> {el: {caption, ...}, notes: [], up: [...]}), order: [...], name }
+// up: the captions above a class number, nearest first. The parent of a caption is the nearest
+// preceding caption or subheading with a smaller level; range headers are not part of it
+// (NLM's indentation runs on across them).
 function index(rows) {
   const nums = new Map(), order = [];
-  let name = "";
-  for (const [number, element, , en] of rows || []) {
+  let name = "", stack = [], up = [];
+  for (const [number, element, level, en] of rows || []) {
     if (element === "schedule") name = en;
     if (element === "range") order.push({ range: number, en });
+    if (element === "caption" || element === "subheading") {
+      const lv = Number(level);
+      stack = stack.filter(s => s.lv < lv);
+      up = stack.slice().reverse();
+      stack.push({ number, en, lv });
+    }
     if (!ITEM_EL.test(element)) continue;
     let n = nums.get(number);
-    if (!n) { n = { el: {}, notes: [] }; nums.set(number, n); order.push({ number }); }
+    if (!n) { n = { el: {}, notes: [], up }; nums.set(number, n); order.push({ number }); }
     if (element.startsWith("note")) n.notes.push(en); else n.el[element] = en;
   }
   return { nums, order, name };
@@ -254,6 +265,13 @@ function caption(it) {
   return esc((it.b || it.a).el.caption);
 }
 
+function upLine(it) {
+  const x = it.kind === "canceled" ? it.a : (it.b || it.a);
+  if (!x.up.length) return "";
+  const one = u => u.en === UNUSED ? `${esc(u.number)} ${esc(u.en)}` : `<span title="${esc(u.number)}">${esc(u.en)}</span>`;
+  return `<div class="up">${x.up.map(one).join(" &lt; ")}</div>`;
+}
+
 function renderSchedule(sc, res, show) {
   const c = count(res.items);
   let html = `<h2>${esc(sc)} ${esc(res.name)}</h2>
@@ -267,7 +285,7 @@ function renderSchedule(sc, res, show) {
       pendingRange = null;
     }
     html += `<div class="item"><div class="num">${esc(it.number)}<span class="badge b-${it.kind}">${KIND[it.kind]}</span></div>
-      <div><div class="cap">${caption(it)}</div>${details(it)}</div></div>`;
+      <div><div class="cap">${caption(it)}</div>${upLine(it)}${details(it)}</div></div>`;
     shown++;
   }
   if (!shown) html += `<p class="none">該当する分類記号はない。</p>`;
