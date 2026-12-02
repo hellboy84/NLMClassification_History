@@ -35,12 +35,18 @@ PDF. Pages fetched from NLM go to `raw/nlm/<retrieved-date>/`.
 
 ## Data format: `schedules/<code>.tsv`
 
-UTF-8, tab-separated, LF line endings, one header row `number element en`. No
+UTF-8, tab-separated, LF line endings, one header row `number element level content`. No
 tabs, line breaks or double quotes inside a field. GitHub shows the file as a
 searchable table; keep it readable as one.
 
 `number` + `element` identifies a row and is unique within the file. Rows
 follow the order of the schedule as NLM presents it. Do not sort.
+
+`content` is the text (or fixed value) of the row. `level` is the indentation
+of a `caption` or `subheading` row as NLM shows it: 1 for an entry directly
+under a range header, 2 for one indented under it, and so on. It is empty on
+every other row. It is the only record of the hierarchy: class numbers do not
+show it (a decimal is often a sibling inserted between two numbers).
 
 | element | what | `number` |
 |---|---|---|
@@ -78,6 +84,11 @@ Rules:
   row.
 - Lines with no number of their own under a class number (the table of
   closing dates under WZ 270) are further notes of that number.
+- `level` follows the source: in 2016 the column of the workbook holding the
+  English (B = 1 … H = 7, subheadings included), in later editions the
+  indentation class of the caption on the site (`""` = 1, `ml-3` = 2 …
+  `ml-11` = 6). The site has no subheadings, so a caption that was under a
+  2016 subheading is usually one level higher later.
 
 ### Range header keys
 
@@ -108,8 +119,13 @@ Built by `scripts/build_2016.py` from two sources:
 `scripts/check_pdf2016.py` compares the result with the PDF number by number,
 in both directions. Against the PDF, the workbooks had 39 rows with different
 text and one note that is not in the PDF, and lacked 2 class numbers, one note
-and three "(Table G)". `sources/2016/corrections.tsv` (46 lines) sets all of
-these to the PDF. After the corrections the check reports no difference.
+and three "(Table G)". `sources/2016/corrections.tsv` (actions `set`, `level`,
+`delete`, `add`) sets all of these to the PDF. After the corrections the check
+reports no difference.
+The levels were compared with the indentation of neighbouring numbers in the
+PDF (`pdftotext -layout`, not part of the check): 6 workbook levels differ from
+the PDF (QU 22.1, WG 22.1, WU 19.1, WV 19.1, WB 55.F3, WB 55.U5) and are set
+to it by `level` lines in corrections.tsv.
 In 12 places a note paragraph of the PDF had been pasted into the workbook
 with its line breaks (W2, WB 18.2 ...); the build joins a paragraph that does
 not end a sentence with a following one that starts with a lower-case letter

@@ -33,19 +33,19 @@ NLMC の[日本語翻訳版](https://kw.maruzen.co.jp/nfc/featurePage.html?reque
 
 ## データの構成
 
-`schedules/<分類記号>.tsv` に1表1ファイル（`QS.tsv` … `WZ.tsv`）。UTF-8，タブ区切りで，1行目は列名（`number`，`element`，`en`）。
+`schedules/<分類記号>.tsv` に1表1ファイル（`QS.tsv` … `WZ.tsv`）。UTF-8，タブ区切りで，1行目は列名（`number`，`element`，`level`，`content`）。
 
 分類番号ごとに並んでいる。分類番号に紐づく情報（キャプション，注記，Table G など）を各1行で表した**縦持ち**の形にしている。差分(diff)として，分類番号のどの情報が変化したかがすぐ分かるようにである。また，横持ちにすると，沢山の情報が紐づいている少数の分類番号に引きずられて，空白ばかりの表が右に長く広がってしまうためである。
 
-| number | element | en |
-|---|---|---|
-| WA | schedule | Public Health |
-| WA 1-106 | range | Reference Works. General Works |
-| WA 1 | caption | Organizations. Societies (General or not elsewhere classified) |
-| WA 1 | cutter | (Cutter from name of organization or society) |
-| WA 1 | table_g | Table G |
-| WA 1 | usage | Monographs and Serials |
-| WA 1 | note1 | Includes membership lists and administrative reports … |
+| number | element | level | content |
+|---|---|---|---|
+| WA | schedule | | Public Health |
+| WA 1-106 | range | | Reference Works. General Works |
+| WA 1 | caption | 1 | Organizations. Societies (General or not elsewhere classified) |
+| WA 1 | cutter | | (Cutter from name of organization or society) |
+| WA 1 | table_g | | Table G |
+| WA 1 | usage | | Monographs and Serials |
+| WA 1 | note1 | | Includes membership lists and administrative reports … |
 
 | element | 内容 |
 |---|---|
@@ -57,6 +57,8 @@ NLMC の[日本語翻訳版](https://kw.maruzen.co.jp/nfc/featurePage.html?reque
 | `table_g` | `Table G` または `Not Table G` |
 | `usage` | `Monographs and Serials` または `Serials and serial analytics only` |
 | `note1` … | 注記（1段落1行） |
+
+`level` はキャプションと記号のない見出しの字下げの段数で，範囲の見出しの直下が1，その下に字下げされたものが2，… となる。分類記号の形（小数など）は上下関係を表さないことが多いので，上下関係はこの列で見る。2016年版はワークブック（PDF と照合して6か所を修正），2026年冬版はウェブサイトの字下げによる。現行サイトには記号のない見出しがないので，2016年版でその下にあった記号は，2026年冬版では1段浅くなっていることが多い。
 
 フィールドの中にタブ，改行，二重引用符は含まないので，表計算ソフト，R，Python，DuckDB などでそのまま扱うことができる。
 
@@ -94,15 +96,16 @@ CREATE TABLE nlmc AS
 SELECT * FROM read_csv('schedules/*.tsv', delim = '\t');
 
 -- キャプションを語で探す
-SELECT number, en FROM nlmc
-WHERE element = 'caption' AND en ILIKE '%covid%';
+SELECT number, content FROM nlmc
+WHERE element = 'caption' AND content ILIKE '%covid%';
 
 -- 横持ち（1分類記号1行）にする
 SELECT number,
-       any_value(en) FILTER (element = 'caption') AS caption,
-       any_value(en) FILTER (element = 'table_g') AS table_g,
-       any_value(en) FILTER (element = 'usage')   AS usage,
-       string_agg(en, ' | ' ORDER BY rowid) FILTER (element LIKE 'note%') AS notes
+       any_value(level)   FILTER (element = 'caption') AS level,
+       any_value(content) FILTER (element = 'caption') AS caption,
+       any_value(content) FILTER (element = 'table_g') AS table_g,
+       any_value(content) FILTER (element = 'usage')   AS usage,
+       string_agg(content, ' | ' ORDER BY rowid) FILTER (element LIKE 'note%') AS notes
 FROM nlmc
 WHERE element IN ('caption', 'table_g', 'usage') OR element LIKE 'note%'
 GROUP BY number
@@ -120,10 +123,10 @@ git worktree add ../nlmc-2026w 2026-winter
 CREATE TABLE v2016 AS SELECT * FROM read_csv('../nlmc-2016/schedules/*.tsv', delim = '\t');
 CREATE TABLE v2026 AS SELECT * FROM read_csv('../nlmc-2026w/schedules/*.tsv', delim = '\t');
 
--- 追加・削除・変更された行（en_2016 が NULL なら追加，en_2026 が NULL なら削除）
-SELECT number, element, a.en AS en_2016, b.en AS en_2026
+-- 追加・削除・変更された行（content_2016 が NULL なら追加，content_2026 が NULL なら削除）
+SELECT number, element, a.content AS content_2016, b.content AS content_2026
 FROM v2016 a FULL JOIN v2026 b USING (number, element)
-WHERE a.en IS DISTINCT FROM b.en
+WHERE a.content IS DISTINCT FROM b.content
 ORDER BY number, element;
 ```
 
