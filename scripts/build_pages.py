@@ -7,7 +7,7 @@ For every edition in editions.tsv whose state is not "not-imported" and whose
 tag exists, reads schedules/*.tsv as of that tag (git show <tag>:schedules/...)
 and writes docs/data/<tag>.json:
 
-    {"tag": ..., "schedules": {"QS": [[number, element, en], ...], ...}}
+    {"tag": ..., "schedules": {"QS": [[number, element, level, content], ...], ...}}
 
 Rows keep the order of the TSV files. docs/data/editions.json lists those
 editions (tag, edition name, publication date), oldest first. Run it again
@@ -47,7 +47,7 @@ def main():
         for name in names:
             text = git("show", f"{tag}:schedules/{name}")
             rows = list(csv.reader(io.StringIO(text), delimiter="\t", quoting=csv.QUOTE_NONE))
-            if rows[0] != ["number", "element", "en"]:
+            if rows[0] != ["number", "element", "level", "content"]:
                 sys.exit(f"{tag}:schedules/{name}: unexpected header {rows[0]}")
             schedules[name[:-4]] = rows[1:]
         with open(os.path.join(OUT, f"{tag}.json"), "w", encoding="utf-8", newline="\n") as f:

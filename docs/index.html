@@ -125,7 +125,7 @@ async function load(tag) {
 function index(rows) {
   const nums = new Map(), order = [];
   let name = "";
-  for (const [number, element, en] of rows || []) {
+  for (const [number, element, , en] of rows || []) {
     if (element === "schedule") name = en;
     if (element === "range") order.push({ range: number, en });
     if (!ITEM_EL.test(element)) continue;
