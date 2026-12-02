@@ -95,7 +95,7 @@ footer { margin: 32px 0 16px; color: var(--muted); font-size: .85rem; }
     <li><b>変更</b>: 両方の版にあり，キャプション・Cutter・Table G・用途・注記のどれかの文言が違う分類記号。表示の仕方が変わっただけのもの（2016年版の番号のない見出しがキャプションに取り込まれた，など）も変更として出る。</li>
   </ul>
   <p>キャプションの下の小さな文字は上位の分類記号のキャプションで，直上のものから順に「&lt;」でつないだもの。字下げの段数から機械的に求めた（廃止は旧版，それ以外は新版による）。使われていない記号が上位にある場合は記号を添える。</p>
-  <p>比べるのは分類記号の行だけで，範囲の見出しと表の冒頭の注記は対象外。範囲の見出しは新版のものを区切りとして表示する（2026年冬版の範囲の記号はこのリポジトリで付けたもの）。データ: <a href="https://github.com/hellboy84/NLMClassification_History">NLMClassification_History</a>。Courtesy of the U.S. National Library of Medicine.</p>
+  <p>比べるのは分類記号の行だけで，範囲の見出しと表の冒頭の注記は対象外。範囲の見出しは新版のものを区切りとして表示する。新版で範囲の見出しがない位置では，旧版のものに「（旧版）」と添えて表示する（2026年冬版の範囲の記号はこのリポジトリで付けたもの）。データ: <a href="https://github.com/hellboy84/NLMClassification_History">NLMClassification_History</a>。Courtesy of the U.S. National Library of Medicine.</p>
 </footer>
 </main>
 
@@ -129,10 +129,10 @@ async function load(tag) {
 // (NLM's indentation runs on across them).
 function index(rows) {
   const nums = new Map(), order = [];
-  let name = "", stack = [], up = [];
+  let name = "", stack = [], up = [], rng = null;
   for (const [number, element, level, en] of rows || []) {
     if (element === "schedule") name = en;
-    if (element === "range") order.push({ range: number, en });
+    if (element === "range") { rng = { range: number, en }; order.push(rng); }
     if (element === "caption" || element === "subheading") {
       const lv = Number(level);
       stack = stack.filter(s => s.lv < lv);
@@ -141,7 +141,7 @@ function index(rows) {
     }
     if (!ITEM_EL.test(element)) continue;
     let n = nums.get(number);
-    if (!n) { n = { el: {}, notes: [], up }; nums.set(number, n); order.push({ number }); }
+    if (!n) { n = { el: {}, notes: [], up, range: rng }; nums.set(number, n); order.push({ number }); }
     if (element.startsWith("note")) n.notes.push(en); else n.el[element] = en;
   }
   return { nums, order, name };
@@ -161,13 +161,20 @@ function kindOf(x, y) {
   return sameItem(x, y) ? "same" : "changed";
 }
 
-// compare two schedules -> list of { number, kind, a, b } in the new edition's order (with range headers)
+// compare two schedules -> list of { number, kind, a, b } in the new edition's order (with range headers).
+// Before the new edition's first range header (e.g. WD in 2026 Winter, whose first ranges were
+// dropped), the old edition's range header of each number is used instead, marked old.
 function compare(rowsA, rowsB) {
   const A = index(rowsA), B = index(rowsB);
   const out = [];
+  let inRange = false, last = null;
   for (const o of B.order) {
-    if (o.range !== undefined) { out.push(o); continue; }
+    if (o.range !== undefined) { inRange = true; out.push(o); continue; }
     const a = A.nums.get(o.number), b = B.nums.get(o.number);
+    if (!inRange) {
+      const r = a && a.range ? a.range : null;
+      if (r !== last) { out.push(r ? { ...r, old: true } : { range: "", en: "範囲の見出しなし" }); last = r; }
+    }
     out.push({ number: o.number, kind: kindOf(a, b), a, b });
   }
   const gone = [...A.nums.keys()].filter(k => !B.nums.has(k));
@@ -281,7 +288,7 @@ function renderSchedule(sc, res, show) {
     if (it.range !== undefined) { pendingRange = it; continue; }
     if (!show.has(it.kind)) continue;
     if (pendingRange) {
-      html += `<h3 class="range">${esc(pendingRange.en)}<span class="rk">${esc(pendingRange.range)}</span></h3>`;
+      html += `<h3 class="range">${esc(pendingRange.en)}<span class="rk">${esc(pendingRange.range)}${pendingRange.old ? "（旧版）" : ""}</span></h3>`;
       pendingRange = null;
     }
     html += `<div class="item"><div class="num">${esc(it.number)}<span class="badge b-${it.kind}">${KIND[it.kind]}</span></div>
