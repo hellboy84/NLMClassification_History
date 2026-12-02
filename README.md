@@ -34,7 +34,7 @@ NLMC の[日本語翻訳版](https://kw.maruzen.co.jp/nfc/featurePage.html?reque
 
 ## データの構成
 
-`schedules/<分類記号>.tsv` に1表1ファイル（`QS.tsv` … `WZ.tsv`）。UTF-8，タブ区切りで，1行目は列名（`number`，`element`，`level`，`content`）。
+`schedules/<表>.tsv` に1表1ファイル（`QS.tsv` … `WZ.tsv`）。UTF-8，タブ区切りで，1行目は列名（`number`，`element`，`level`，`content`）。
 
 分類番号ごとに並んでいる。分類番号に紐づく情報（キャプション，注記，Table G など）を各1行で表した**縦持ち**の形にしている。差分(diff)として，分類番号のどの情報が変化したかがすぐ分かるようにである。また，横持ちにすると，沢山の情報が紐づいている少数の分類番号に引きずられて，空白ばかりの表が右に長く広がってしまうためである。
 
@@ -52,8 +52,8 @@ NLMC の[日本語翻訳版](https://kw.maruzen.co.jp/nfc/featurePage.html?reque
 |---|---|
 | `schedule`，`schedule.note1` … | 表の名前，表の冒頭の注記 |
 | `range`，`range.note1` … | 範囲の見出し（`number` は範囲），その注記 |
-| `subheading`，`subheading.note1` … | 記号のない見出し（`number` はその下の記号の範囲。2016年版のみ），その注記 |
-| `caption` | 分類記号のキャプション |
+| `subheading`，`subheading.note1` … | 番号のない見出し（`number` はその下の分類番号の範囲。2016年版のみ），その注記 |
+| `caption` | 分類番号のキャプション |
 | `cutter` | 「(Cutter from …)」の指示 |
 | `table_g` | `Table G` または `Not Table G` |
 | `usage` | `Monographs and Serials` または `Serials and serial analytics only` |
@@ -100,7 +100,7 @@ SELECT * FROM read_csv('schedules/*.tsv', delim = '\t');
 SELECT number, content FROM nlmc
 WHERE element = 'caption' AND content ILIKE '%covid%';
 
--- 横持ち（1分類記号1行）にする
+-- 横持ち（1分類番号1行）にする
 SELECT number,
        any_value(level)   FILTER (element = 'caption') AS level,
        any_value(content) FILTER (element = 'caption') AS caption,

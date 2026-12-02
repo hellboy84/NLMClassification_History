@@ -74,7 +74,7 @@ footer { margin: 32px 0 16px; color: var(--muted); font-size: .85rem; }
 <body>
 <main>
 <h1>NLMC 版の比較</h1>
-<p class="lead">NLM Classification の本表（英語原文）について，2つの版のあいだで新規・廃止・変更された分類記号を示す。非公式。正式な内容は <a href="https://classification.nlm.nih.gov/">NLM のサイト</a>で確認のこと。</p>
+<p class="lead">NLM Classification の本表（英語原文）について，2つの版のあいだで新規・廃止・変更された分類番号を示す。非公式。正式な内容は <a href="https://classification.nlm.nih.gov/">NLM のサイト</a>で確認のこと。</p>
 
 <form id="f" onsubmit="return false">
   <label class="sel">比べる版（旧）<select id="a"></select></label>
@@ -93,9 +93,9 @@ footer { margin: 32px 0 16px; color: var(--muted); font-size: .85rem; }
 
 <footer>
   <ul>
-    <li><b>新規</b>: 新版で新しく使われるようになった分類記号。</li>
-    <li><b>廃止</b>: 新版で使われなくなった分類記号。移動先は注記に書かれていることが多い。</li>
-    <li><b>変更</b>: キャプションや注記などの文言が変わった分類記号。見せ方が変わっただけのものも含む。</li>
+    <li><b>新規</b>: 新版で新しく使われるようになった分類番号。</li>
+    <li><b>廃止</b>: 新版で使われなくなった分類番号。移動先は注記に書かれていることが多い。</li>
+    <li><b>変更</b>: キャプションや注記などの文言が変わった分類番号。見せ方が変わっただけのものも含む。</li>
   </ul>
   <p>データ: <a href="https://github.com/hellboy84/NLMClassification_History">NLMClassification_History</a>。Courtesy of the U.S. National Library of Medicine.</p>
 </footer>
@@ -182,7 +182,7 @@ function compare(rowsA, rowsB) {
   }
   const gone = [...A.nums.keys()].filter(k => !B.nums.has(k));
   if (gone.length) {
-    out.push({ range: "", en: "新版にない分類記号" });
+    out.push({ range: "", en: "新版にない分類番号" });
     for (const k of gone) out.push({ number: k, kind: kindOf(A.nums.get(k), undefined), a: A.nums.get(k) });
   }
   return { items: out, name: B.name || A.name };
@@ -305,7 +305,7 @@ function renderSchedule(sc, res, show) {
       <div><div class="cap">${caption(it)}</div>${upLine(it)}${details(it)}</div></div>`;
     shown++;
   }
-  if (!shown) html += `<p class="none">該当する分類記号はない。</p>`;
+  if (!shown) html += `<p class="none">該当する分類番号はない。</p>`;
   return html;
 }
 
