@@ -45,10 +45,20 @@ searchable table; keep it readable as one.
 follow the order of the schedule as NLM presents it. Do not sort.
 
 `content` is the text (or fixed value) of the row. `level` is the indentation
-of a `caption` or `subheading` row as NLM shows it: 1 for an entry directly
-under a range header, 2 for one indented under it, and so on. It is empty on
+of a `caption` or `subheading` row as NLM shows it: 1 for the outermost
+entries, 2 for one indented under such an entry, and so on. It is empty on
 every other row. It is the only record of the hierarchy: class numbers do not
 show it (a decimal is often a sibling inserted between two numbers).
+
+The indentation runs on across range headers; it does not start again at 1
+under each one. WC 505, the first number under the range header `WC 505-520`,
+is at level 2, under WC 500 "Virus diseases" (level 1) in the range before.
+So range headers are not part of the hierarchy: the parent of an entry is the
+nearest preceding `caption` or `subheading` with a smaller level. NLM skips a
+level in 10 places (QV 102 at level 3 right after QV 100 at level 1, …; the
+same in 2016 and 2026 Winter); the rule still gives the nearest entry above.
+An unused number keeps its indentation, so it can be the parent of numbers
+still in use (QV 86 above QV 87 and QV 88).
 
 | element | what | `number` |
 |---|---|---|
