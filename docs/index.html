@@ -52,6 +52,7 @@ h3.range .rk { color: var(--muted); font-weight: normal; margin-left: 6px; font-
 .num { font-weight: 600; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
 .num .badge { display: block; width: max-content; margin-top: 2px; }
 .cap { font-weight: 600; }
+.attrs { font-size: .92rem; margin-top: 2px; }
 .det { margin: 2px 0 0; padding: 0; list-style: none; font-size: .92rem; }
 .det li { margin: 2px 0; }
 .det .k { color: var(--muted); font-size: .8rem; margin-right: 6px; }
@@ -105,7 +106,6 @@ footer { margin: 32px 0 16px; color: var(--muted); font-size: .85rem; }
 "use strict";
 const UNUSED = "[This number not used]";
 const ITEM_EL = /^(caption|cutter|table_g|usage|note\d+)$/;
-const LABEL = { caption: "キャプション", cutter: "Cutter", table_g: "Table G", usage: "用途" };
 const KIND = { new: "新規", canceled: "廃止", changed: "変更", same: "変更なし" };
 const $ = id => document.getElementById(id);
 const cache = {};
@@ -247,27 +247,34 @@ function noteDiff(p, q) {
   return out;
 }
 
+// Cutter, Table G and usage are shown without a label, as NLM shows them: "(Cutter from ...)",
+// "(Table G)", "(Monographs and Serials)". For a changed number only those that differ are shown.
+const ATTRS = ["cutter", "table_g", "usage"];
+const paren = (k, v) => esc(k === "cutter" ? v : `(${v})`);
+
 function details(it) {
-  const li = [];
+  const at = [], li = [];
   const add = (k, html) => li.push(`<li><span class="k">${k}</span>${html}</li>`);
   if (it.kind === "new" || it.kind === "same") {
     const b = it.b || it.a;
-    for (const k of ["cutter", "table_g", "usage"]) if (b.el[k]) add(LABEL[k], esc(b.el[k]));
+    for (const k of ATTRS) if (b.el[k]) at.push(paren(k, b.el[k]));
     b.notes.forEach(v => add("注記", esc(v)));
   } else if (it.kind === "canceled") {
     add("新版", esc(it.b ? it.b.el.caption : "（新版になし）"));
     if (it.b) it.b.notes.forEach(v => add("注記", esc(v)));
   } else {
     const { a, b } = it;
-    for (const k of ["cutter", "table_g", "usage"]) {
-      if (a.el[k] === b.el[k]) continue;
-      if (a.el[k] === undefined) add(LABEL[k] + "（追加）", `<ins>${esc(b.el[k])}</ins>`);
-      else if (b.el[k] === undefined) add(LABEL[k] + "（削除）", `<del>${esc(a.el[k])}</del>`);
-      else add(LABEL[k], wordDiff(a.el[k], b.el[k]));
+    for (const k of ATTRS) {
+      const x = a.el[k], y = b.el[k];
+      if (x === y) continue;
+      if (x === undefined) at.push(`<ins>${paren(k, y)}</ins>`);
+      else if (y === undefined) at.push(`<del>${paren(k, x)}</del>`);
+      else at.push(`<del>${paren(k, x)}</del> → <ins>${paren(k, y)}</ins>`);
     }
     for (const [k, html] of noteDiff(a.notes, b.notes)) add(k, html);
   }
-  return li.length ? `<ul class="det">${li.join("")}</ul>` : "";
+  return (at.length ? `<div class="attrs">${at.join("　")}</div>` : "") +
+         (li.length ? `<ul class="det">${li.join("")}</ul>` : "");
 }
 
 function caption(it) {
