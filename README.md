@@ -27,6 +27,7 @@ NLMC の[日本語翻訳版](https://kw.maruzen.co.jp/nfc/featurePage.html?reque
 
 ## 2016年版と2026年冬版の差を見る
 
+- 比較ページ（表ごとに新規・廃止・変更を見る）: <https://hellboy84.github.io/NLMClassification_History/>
 - 全35表の差: <https://github.com/hellboy84/NLMClassification_History/commit/2026-winter>
   - 表ごとに見るには，左のファイル一覧（表示されていなければメニューから開く）で表をクリックする。大きな表は「Load diff」を押すと表示される。
 - 各表のファイル（`schedules/` の下，例: [`schedules/WA.tsv`](schedules/WA.tsv)）を開くと，最新の版が表の形で表示される。「History」からその表の版ごとの変更をたどれる。
